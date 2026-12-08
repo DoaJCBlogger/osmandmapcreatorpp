@@ -383,6 +383,7 @@ int main(int argc, char** argv) {
 			wc.hInstance = hInstance;
 			wc.hbrBackground = (HBRUSH)(COLOR_BTNFACE + 1);
 			wc.lpfnWndProc = WndProc;
+			wc.hCursor = LoadCursor(NULL, IDC_ARROW);
 			RegisterClass(&wc);
 			screenWidth = GetSystemMetrics(SM_CXSCREEN);
 			screenHeight = GetSystemMetrics(SM_CYSCREEN);
@@ -440,10 +441,11 @@ int main(int argc, char** argv) {
 			thread t;
 			if (!inputFilename.empty()) t = thread(createOBFFile, (void*)nullptr);
 
-			while (GetMessage(&msg, NULL, 0, 0)) {
+			while (GetMessage(&msg, NULL, 0, 0) > 0) {
 				TranslateMessage(&msg);
 				DispatchMessage(&msg);
 			}
+			if (t.joinable()) t.join();
 			delete[] progressBitmapPtr;
 		#elif defined(__linux__)
 			createOBFFile(nullptr);
@@ -621,9 +623,6 @@ void calculateTotalRectanglesForGUI() {
 				{
 					//Apply the correct (non-bold) font to all the UI elements
 					EnumChildWindows(hwndMainWin, (WNDENUMPROC)SetFont, (LPARAM)GetStockObject(DEFAULT_GUI_FONT));
-
-					//Set the default cursor
-					SetCursor(LoadCursor(0, IDC_ARROW));
 					
 					lightGrayOuterBorderColor = CreatePen(PS_SOLID, 1, RGB(208, 208, 208));
 					lightGrayMiddleBorderColor = CreatePen(PS_SOLID, 1, RGB(128, 128, 128));
@@ -632,6 +631,7 @@ void calculateTotalRectanglesForGUI() {
 					graySkippedDataBrush = CreateSolidBrush(RGB(160, 160, 160));
 					redBrush = CreateSolidBrush(RGB(255, 0, 0));
 				}
+				return 0;
 				break;
 			case WM_PAINT:
 				{
@@ -744,6 +744,7 @@ void calculateTotalRectanglesForGUI() {
 						EndPaint(hwndMainWin, &ps);
 					}
 				}
+				return 0;
 				break;
 			case WM_SIZE:
 				{
@@ -775,6 +776,7 @@ void calculateTotalRectanglesForGUI() {
 					InvalidateRect(hwndMainWin, NULL, TRUE);
 					UpdateWindow(hwndMainWin);
 				}
+				return 0;
 				break;
 			case WM_COMMAND:
 				{
@@ -839,6 +841,7 @@ void calculateTotalRectanglesForGUI() {
 						calculateTotalRectanglesForGUI();
 					}
 				}
+				return 0;
 				break;
 			case WM_USER_REDRAW:
 				{
@@ -861,6 +864,7 @@ void calculateTotalRectanglesForGUI() {
 					InvalidateRect(hwndMainWin, NULL, TRUE);
 					UpdateWindow(hwndMainWin);
 				}
+				return 0;
 				break;
 			case WM_DESTROY:
 				DeleteObject(lightGrayOuterBorderColor);
@@ -870,6 +874,7 @@ void calculateTotalRectanglesForGUI() {
 				DeleteObject(graySkippedDataBrush);
 				DeleteObject(redBrush);
 				PostQuitMessage(0);
+				return 0;
 				break;
 		}
 		return DefWindowProc(hwndMainWin, msg, wParam, lParam);

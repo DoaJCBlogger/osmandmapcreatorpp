@@ -45,4 +45,4 @@ Build the program
 - Add route and address indexes (currently it only generates vector maps)
 
 #### AI Usage Disclosure
-I used Claude Sonnet to find bugs, optimize some of the SQL queries, get advice about the overall design, disassemble and explain OBF structures, and make a UI mockup but the code is written by myself and not vibe coded
+I used Claude Sonnet and Qwen4 to find bugs, optimize some of the SQL queries, get advice about the overall design, disassemble and explain OBF structures, and make a UI mockup but the code is written by myself and not vibe coded

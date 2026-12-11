@@ -30,8 +30,8 @@ You can control how much memory is used with the **--cache-size** and **--mmap-s
 Install the build environment
 ```
 bash -c "$(wget -O - https://apt.llvm.org/llvm.sh)"
-sudo update-alternatives --install /usr/bin/clang clang /usr/bin/clang-22 100
-sudo update-alternatives --install /usr/bin/clang++ clang++ /usr/bin/clang++-22 100
+sudo update-alternatives --install /usr/bin/clang clang /usr/bin/clang-23 100
+sudo update-alternatives --install /usr/bin/clang++ clang++ /usr/bin/clang++-23 100
 sudo apt install libgtk-4-dev libprotobuf-dev
 ```
 

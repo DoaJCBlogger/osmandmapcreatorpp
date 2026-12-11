@@ -8,10 +8,7 @@
 #include <google/protobuf/io/coded_stream.h>
 #include <google/protobuf/extension_set.h>
 #include <google/protobuf/wire_format_lite.h>
-#include <google/protobuf/descriptor.h>
-#include <google/protobuf/generated_message_reflection.h>
-#include <google/protobuf/reflection_ops.h>
-#include <google/protobuf/wire_format.h>
+#include <google/protobuf/io/zero_copy_stream_impl_lite.h>
 // @@protoc_insertion_point(includes)
 #include <google/protobuf/port_def.inc>
 
@@ -1070,1343 +1067,8 @@ struct OsmAndOwnerDefaultTypeInternal {
 PROTOBUF_ATTRIBUTE_NO_DESTROY PROTOBUF_CONSTINIT PROTOBUF_ATTRIBUTE_INIT_PRIORITY1 OsmAndOwnerDefaultTypeInternal _OsmAndOwner_default_instance_;
 }  // namespace OBF
 }  // namespace OsmAnd
-static ::_pb::Metadata file_level_metadata_OBF_2eproto[57];
-static const ::_pb::EnumDescriptor* file_level_enum_descriptors_OBF_2eproto[1];
-static constexpr ::_pb::ServiceDescriptor const** file_level_service_descriptors_OBF_2eproto = nullptr;
-
-const uint32_t TableStruct_OBF_2eproto::offsets[] PROTOBUF_SECTION_VARIABLE(protodesc_cold) = {
-  PROTOBUF_FIELD_OFFSET(::OsmAnd::OBF::OsmAndStructure, _impl_._has_bits_),
-  PROTOBUF_FIELD_OFFSET(::OsmAnd::OBF::OsmAndStructure, _internal_metadata_),
-  ~0u,  // no _extensions_
-  ~0u,  // no _oneof_case_
-  ~0u,  // no _weak_field_map_
-  ~0u,  // no _inlined_string_donated_
-  PROTOBUF_FIELD_OFFSET(::OsmAnd::OBF::OsmAndStructure, _impl_.version_),
-  PROTOBUF_FIELD_OFFSET(::OsmAnd::OBF::OsmAndStructure, _impl_.datecreated_),
-  PROTOBUF_FIELD_OFFSET(::OsmAnd::OBF::OsmAndStructure, _impl_.owner_),
-  PROTOBUF_FIELD_OFFSET(::OsmAnd::OBF::OsmAndStructure, _impl_.addressindex_),
-  PROTOBUF_FIELD_OFFSET(::OsmAnd::OBF::OsmAndStructure, _impl_.transportindex_),
-  PROTOBUF_FIELD_OFFSET(::OsmAnd::OBF::OsmAndStructure, _impl_.poiindex_),
-  PROTOBUF_FIELD_OFFSET(::OsmAnd::OBF::OsmAndStructure, _impl_.mapindex_),
-  PROTOBUF_FIELD_OFFSET(::OsmAnd::OBF::OsmAndStructure, _impl_.routingindex_),
-  PROTOBUF_FIELD_OFFSET(::OsmAnd::OBF::OsmAndStructure, _impl_.hhroutingindex_),
-  PROTOBUF_FIELD_OFFSET(::OsmAnd::OBF::OsmAndStructure, _impl_.versionconfirm_),
-  1,
-  3,
-  0,
-  ~0u,
-  ~0u,
-  ~0u,
-  ~0u,
-  ~0u,
-  ~0u,
-  2,
-  PROTOBUF_FIELD_OFFSET(::OsmAnd::OBF::OsmAndTileBox, _impl_._has_bits_),
-  PROTOBUF_FIELD_OFFSET(::OsmAnd::OBF::OsmAndTileBox, _internal_metadata_),
-  ~0u,  // no _extensions_
-  ~0u,  // no _oneof_case_
-  ~0u,  // no _weak_field_map_
-  ~0u,  // no _inlined_string_donated_
-  PROTOBUF_FIELD_OFFSET(::OsmAnd::OBF::OsmAndTileBox, _impl_.left_),
-  PROTOBUF_FIELD_OFFSET(::OsmAnd::OBF::OsmAndTileBox, _impl_.right_),
-  PROTOBUF_FIELD_OFFSET(::OsmAnd::OBF::OsmAndTileBox, _impl_.top_),
-  PROTOBUF_FIELD_OFFSET(::OsmAnd::OBF::OsmAndTileBox, _impl_.bottom_),
-  0,
-  1,
-  2,
-  3,
-  ~0u,  // no _has_bits_
-  PROTOBUF_FIELD_OFFSET(::OsmAnd::OBF::StringTable, _internal_metadata_),
-  ~0u,  // no _extensions_
-  ~0u,  // no _oneof_case_
-  ~0u,  // no _weak_field_map_
-  ~0u,  // no _inlined_string_donated_
-  PROTOBUF_FIELD_OFFSET(::OsmAnd::OBF::StringTable, _impl_.s_),
-  PROTOBUF_FIELD_OFFSET(::OsmAnd::OBF::IndexedStringTable, _impl_._has_bits_),
-  PROTOBUF_FIELD_OFFSET(::OsmAnd::OBF::IndexedStringTable, _internal_metadata_),
-  ~0u,  // no _extensions_
-  ~0u,  // no _oneof_case_
-  ~0u,  // no _weak_field_map_
-  ~0u,  // no _inlined_string_donated_
-  PROTOBUF_FIELD_OFFSET(::OsmAnd::OBF::IndexedStringTable, _impl_.prefix_),
-  PROTOBUF_FIELD_OFFSET(::OsmAnd::OBF::IndexedStringTable, _impl_.key_),
-  PROTOBUF_FIELD_OFFSET(::OsmAnd::OBF::IndexedStringTable, _impl_.val_),
-  PROTOBUF_FIELD_OFFSET(::OsmAnd::OBF::IndexedStringTable, _impl_.subtables_),
-  0,
-  ~0u,
-  ~0u,
-  ~0u,
-  PROTOBUF_FIELD_OFFSET(::OsmAnd::OBF::OsmAndMapIndex_MapEncodingRule, _impl_._has_bits_),
-  PROTOBUF_FIELD_OFFSET(::OsmAnd::OBF::OsmAndMapIndex_MapEncodingRule, _internal_metadata_),
-  ~0u,  // no _extensions_
-  ~0u,  // no _oneof_case_
-  ~0u,  // no _weak_field_map_
-  ~0u,  // no _inlined_string_donated_
-  PROTOBUF_FIELD_OFFSET(::OsmAnd::OBF::OsmAndMapIndex_MapEncodingRule, _impl_.tag_),
-  PROTOBUF_FIELD_OFFSET(::OsmAnd::OBF::OsmAndMapIndex_MapEncodingRule, _impl_.value_),
-  PROTOBUF_FIELD_OFFSET(::OsmAnd::OBF::OsmAndMapIndex_MapEncodingRule, _impl_.id_),
-  PROTOBUF_FIELD_OFFSET(::OsmAnd::OBF::OsmAndMapIndex_MapEncodingRule, _impl_.minzoom_),
-  PROTOBUF_FIELD_OFFSET(::OsmAnd::OBF::OsmAndMapIndex_MapEncodingRule, _impl_.type_),
-  0,
-  1,
-  2,
-  3,
-  4,
-  PROTOBUF_FIELD_OFFSET(::OsmAnd::OBF::OsmAndMapIndex_MapRootLevel, _impl_._has_bits_),
-  PROTOBUF_FIELD_OFFSET(::OsmAnd::OBF::OsmAndMapIndex_MapRootLevel, _internal_metadata_),
-  ~0u,  // no _extensions_
-  ~0u,  // no _oneof_case_
-  ~0u,  // no _weak_field_map_
-  ~0u,  // no _inlined_string_donated_
-  PROTOBUF_FIELD_OFFSET(::OsmAnd::OBF::OsmAndMapIndex_MapRootLevel, _impl_.maxzoom_),
-  PROTOBUF_FIELD_OFFSET(::OsmAnd::OBF::OsmAndMapIndex_MapRootLevel, _impl_.minzoom_),
-  PROTOBUF_FIELD_OFFSET(::OsmAnd::OBF::OsmAndMapIndex_MapRootLevel, _impl_.left_),
-  PROTOBUF_FIELD_OFFSET(::OsmAnd::OBF::OsmAndMapIndex_MapRootLevel, _impl_.right_),
-  PROTOBUF_FIELD_OFFSET(::OsmAnd::OBF::OsmAndMapIndex_MapRootLevel, _impl_.top_),
-  PROTOBUF_FIELD_OFFSET(::OsmAnd::OBF::OsmAndMapIndex_MapRootLevel, _impl_.bottom_),
-  PROTOBUF_FIELD_OFFSET(::OsmAnd::OBF::OsmAndMapIndex_MapRootLevel, _impl_.boxes_),
-  PROTOBUF_FIELD_OFFSET(::OsmAnd::OBF::OsmAndMapIndex_MapRootLevel, _impl_.blocks_),
-  0,
-  1,
-  2,
-  3,
-  4,
-  5,
-  ~0u,
-  ~0u,
-  PROTOBUF_FIELD_OFFSET(::OsmAnd::OBF::OsmAndMapIndex_MapDataBox, _impl_._has_bits_),
-  PROTOBUF_FIELD_OFFSET(::OsmAnd::OBF::OsmAndMapIndex_MapDataBox, _internal_metadata_),
-  ~0u,  // no _extensions_
-  ~0u,  // no _oneof_case_
-  ~0u,  // no _weak_field_map_
-  ~0u,  // no _inlined_string_donated_
-  PROTOBUF_FIELD_OFFSET(::OsmAnd::OBF::OsmAndMapIndex_MapDataBox, _impl_.left_),
-  PROTOBUF_FIELD_OFFSET(::OsmAnd::OBF::OsmAndMapIndex_MapDataBox, _impl_.right_),
-  PROTOBUF_FIELD_OFFSET(::OsmAnd::OBF::OsmAndMapIndex_MapDataBox, _impl_.top_),
-  PROTOBUF_FIELD_OFFSET(::OsmAnd::OBF::OsmAndMapIndex_MapDataBox, _impl_.bottom_),
-  PROTOBUF_FIELD_OFFSET(::OsmAnd::OBF::OsmAndMapIndex_MapDataBox, _impl_.shifttomapdata_),
-  PROTOBUF_FIELD_OFFSET(::OsmAnd::OBF::OsmAndMapIndex_MapDataBox, _impl_.ocean_),
-  PROTOBUF_FIELD_OFFSET(::OsmAnd::OBF::OsmAndMapIndex_MapDataBox, _impl_.boxes_),
-  0,
-  1,
-  2,
-  3,
-  4,
-  5,
-  ~0u,
-  PROTOBUF_FIELD_OFFSET(::OsmAnd::OBF::OsmAndMapIndex, _impl_._has_bits_),
-  PROTOBUF_FIELD_OFFSET(::OsmAnd::OBF::OsmAndMapIndex, _internal_metadata_),
-  ~0u,  // no _extensions_
-  ~0u,  // no _oneof_case_
-  ~0u,  // no _weak_field_map_
-  ~0u,  // no _inlined_string_donated_
-  PROTOBUF_FIELD_OFFSET(::OsmAnd::OBF::OsmAndMapIndex, _impl_.name_),
-  PROTOBUF_FIELD_OFFSET(::OsmAnd::OBF::OsmAndMapIndex, _impl_.rules_),
-  PROTOBUF_FIELD_OFFSET(::OsmAnd::OBF::OsmAndMapIndex, _impl_.levels_),
-  0,
-  ~0u,
-  ~0u,
-  PROTOBUF_FIELD_OFFSET(::OsmAnd::OBF::MapDataBlock, _impl_._has_bits_),
-  PROTOBUF_FIELD_OFFSET(::OsmAnd::OBF::MapDataBlock, _internal_metadata_),
-  ~0u,  // no _extensions_
-  ~0u,  // no _oneof_case_
-  ~0u,  // no _weak_field_map_
-  ~0u,  // no _inlined_string_donated_
-  PROTOBUF_FIELD_OFFSET(::OsmAnd::OBF::MapDataBlock, _impl_.baseid_),
-  PROTOBUF_FIELD_OFFSET(::OsmAnd::OBF::MapDataBlock, _impl_.dataobjects_),
-  PROTOBUF_FIELD_OFFSET(::OsmAnd::OBF::MapDataBlock, _impl_.stringtable_),
-  1,
-  ~0u,
-  0,
-  PROTOBUF_FIELD_OFFSET(::OsmAnd::OBF::MapData, _impl_._has_bits_),
-  PROTOBUF_FIELD_OFFSET(::OsmAnd::OBF::MapData, _internal_metadata_),
-  ~0u,  // no _extensions_
-  ~0u,  // no _oneof_case_
-  ~0u,  // no _weak_field_map_
-  ~0u,  // no _inlined_string_donated_
-  PROTOBUF_FIELD_OFFSET(::OsmAnd::OBF::MapData, _impl_.coordinates_),
-  PROTOBUF_FIELD_OFFSET(::OsmAnd::OBF::MapData, _impl_.areacoordinates_),
-  PROTOBUF_FIELD_OFFSET(::OsmAnd::OBF::MapData, _impl_.polygoninnercoordinates_),
-  PROTOBUF_FIELD_OFFSET(::OsmAnd::OBF::MapData, _impl_.additionaltypes_),
-  PROTOBUF_FIELD_OFFSET(::OsmAnd::OBF::MapData, _impl_.types_),
-  PROTOBUF_FIELD_OFFSET(::OsmAnd::OBF::MapData, _impl_.labelcoordinates_),
-  PROTOBUF_FIELD_OFFSET(::OsmAnd::OBF::MapData, _impl_.stringnames_),
-  PROTOBUF_FIELD_OFFSET(::OsmAnd::OBF::MapData, _impl_.id_),
-  PROTOBUF_FIELD_OFFSET(::OsmAnd::OBF::MapData, _impl_.rasterbytes_),
-  0,
-  1,
-  ~0u,
-  2,
-  3,
-  4,
-  5,
-  7,
-  6,
-  PROTOBUF_FIELD_OFFSET(::OsmAnd::OBF::OsmAndAddressIndex_CitiesIndex, _impl_._has_bits_),
-  PROTOBUF_FIELD_OFFSET(::OsmAnd::OBF::OsmAndAddressIndex_CitiesIndex, _internal_metadata_),
-  ~0u,  // no _extensions_
-  ~0u,  // no _oneof_case_
-  ~0u,  // no _weak_field_map_
-  ~0u,  // no _inlined_string_donated_
-  PROTOBUF_FIELD_OFFSET(::OsmAnd::OBF::OsmAndAddressIndex_CitiesIndex, _impl_.type_),
-  PROTOBUF_FIELD_OFFSET(::OsmAnd::OBF::OsmAndAddressIndex_CitiesIndex, _impl_.cities_),
-  PROTOBUF_FIELD_OFFSET(::OsmAnd::OBF::OsmAndAddressIndex_CitiesIndex, _impl_.blocks_),
-  0,
-  ~0u,
-  ~0u,
-  PROTOBUF_FIELD_OFFSET(::OsmAnd::OBF::OsmAndAddressIndex, _impl_._has_bits_),
-  PROTOBUF_FIELD_OFFSET(::OsmAnd::OBF::OsmAndAddressIndex, _internal_metadata_),
-  ~0u,  // no _extensions_
-  ~0u,  // no _oneof_case_
-  ~0u,  // no _weak_field_map_
-  ~0u,  // no _inlined_string_donated_
-  PROTOBUF_FIELD_OFFSET(::OsmAnd::OBF::OsmAndAddressIndex, _impl_.name_),
-  PROTOBUF_FIELD_OFFSET(::OsmAnd::OBF::OsmAndAddressIndex, _impl_.name_en_),
-  PROTOBUF_FIELD_OFFSET(::OsmAnd::OBF::OsmAndAddressIndex, _impl_.boundaries_),
-  PROTOBUF_FIELD_OFFSET(::OsmAnd::OBF::OsmAndAddressIndex, _impl_.attributetagstable_),
-  PROTOBUF_FIELD_OFFSET(::OsmAnd::OBF::OsmAndAddressIndex, _impl_.cities_),
-  PROTOBUF_FIELD_OFFSET(::OsmAnd::OBF::OsmAndAddressIndex, _impl_.nameindex_),
-  0,
-  1,
-  2,
-  3,
-  ~0u,
-  4,
-  ~0u,  // no _has_bits_
-  PROTOBUF_FIELD_OFFSET(::OsmAnd::OBF::OsmAndAddressNameIndexData_AddressNameIndexData, _internal_metadata_),
-  ~0u,  // no _extensions_
-  ~0u,  // no _oneof_case_
-  ~0u,  // no _weak_field_map_
-  ~0u,  // no _inlined_string_donated_
-  PROTOBUF_FIELD_OFFSET(::OsmAnd::OBF::OsmAndAddressNameIndexData_AddressNameIndexData, _impl_.suffixesdictionary_),
-  PROTOBUF_FIELD_OFFSET(::OsmAnd::OBF::OsmAndAddressNameIndexData_AddressNameIndexData, _impl_.atom_),
-  PROTOBUF_FIELD_OFFSET(::OsmAnd::OBF::OsmAndAddressNameIndexData, _impl_._has_bits_),
-  PROTOBUF_FIELD_OFFSET(::OsmAnd::OBF::OsmAndAddressNameIndexData, _internal_metadata_),
-  ~0u,  // no _extensions_
-  ~0u,  // no _oneof_case_
-  ~0u,  // no _weak_field_map_
-  ~0u,  // no _inlined_string_donated_
-  PROTOBUF_FIELD_OFFSET(::OsmAnd::OBF::OsmAndAddressNameIndexData, _impl_.table_),
-  PROTOBUF_FIELD_OFFSET(::OsmAnd::OBF::OsmAndAddressNameIndexData, _impl_.atom_),
-  0,
-  ~0u,
-  PROTOBUF_FIELD_OFFSET(::OsmAnd::OBF::AddressNameIndexDataAtom, _impl_._has_bits_),
-  PROTOBUF_FIELD_OFFSET(::OsmAnd::OBF::AddressNameIndexDataAtom, _internal_metadata_),
-  ~0u,  // no _extensions_
-  ~0u,  // no _oneof_case_
-  ~0u,  // no _weak_field_map_
-  ~0u,  // no _inlined_string_donated_
-  PROTOBUF_FIELD_OFFSET(::OsmAnd::OBF::AddressNameIndexDataAtom, _impl_.name_),
-  PROTOBUF_FIELD_OFFSET(::OsmAnd::OBF::AddressNameIndexDataAtom, _impl_.nameen_),
-  PROTOBUF_FIELD_OFFSET(::OsmAnd::OBF::AddressNameIndexDataAtom, _impl_.type_),
-  PROTOBUF_FIELD_OFFSET(::OsmAnd::OBF::AddressNameIndexDataAtom, _impl_.suffixesbitset_),
-  PROTOBUF_FIELD_OFFSET(::OsmAnd::OBF::AddressNameIndexDataAtom, _impl_.suffixesbitsetindex_),
-  PROTOBUF_FIELD_OFFSET(::OsmAnd::OBF::AddressNameIndexDataAtom, _impl_.extrasuffix_),
-  PROTOBUF_FIELD_OFFSET(::OsmAnd::OBF::AddressNameIndexDataAtom, _impl_.shifttoindex_),
-  PROTOBUF_FIELD_OFFSET(::OsmAnd::OBF::AddressNameIndexDataAtom, _impl_.shifttocityindex_),
-  PROTOBUF_FIELD_OFFSET(::OsmAnd::OBF::AddressNameIndexDataAtom, _impl_.xy16_),
-  0,
-  1,
-  3,
-  ~0u,
-  ~0u,
-  2,
-  ~0u,
-  ~0u,
-  ~0u,
-  PROTOBUF_FIELD_OFFSET(::OsmAnd::OBF::CityIndex, _impl_._has_bits_),
-  PROTOBUF_FIELD_OFFSET(::OsmAnd::OBF::CityIndex, _internal_metadata_),
-  ~0u,  // no _extensions_
-  ~0u,  // no _oneof_case_
-  ~0u,  // no _weak_field_map_
-  ~0u,  // no _inlined_string_donated_
-  PROTOBUF_FIELD_OFFSET(::OsmAnd::OBF::CityIndex, _impl_.city_type_),
-  PROTOBUF_FIELD_OFFSET(::OsmAnd::OBF::CityIndex, _impl_.name_),
-  PROTOBUF_FIELD_OFFSET(::OsmAnd::OBF::CityIndex, _impl_.name_en_),
-  PROTOBUF_FIELD_OFFSET(::OsmAnd::OBF::CityIndex, _impl_.id_),
-  PROTOBUF_FIELD_OFFSET(::OsmAnd::OBF::CityIndex, _impl_.x_),
-  PROTOBUF_FIELD_OFFSET(::OsmAnd::OBF::CityIndex, _impl_.y_),
-  PROTOBUF_FIELD_OFFSET(::OsmAnd::OBF::CityIndex, _impl_.attributetagids_),
-  PROTOBUF_FIELD_OFFSET(::OsmAnd::OBF::CityIndex, _impl_.attributevalues_),
-  PROTOBUF_FIELD_OFFSET(::OsmAnd::OBF::CityIndex, _impl_.shifttocityblockindex_),
-  PROTOBUF_FIELD_OFFSET(::OsmAnd::OBF::CityIndex, _impl_.boundary_),
-  3,
-  0,
-  1,
-  5,
-  4,
-  6,
-  ~0u,
-  ~0u,
-  7,
-  2,
-  PROTOBUF_FIELD_OFFSET(::OsmAnd::OBF::CityBlockIndex, _impl_._has_bits_),
-  PROTOBUF_FIELD_OFFSET(::OsmAnd::OBF::CityBlockIndex, _internal_metadata_),
-  ~0u,  // no _extensions_
-  ~0u,  // no _oneof_case_
-  ~0u,  // no _weak_field_map_
-  ~0u,  // no _inlined_string_donated_
-  PROTOBUF_FIELD_OFFSET(::OsmAnd::OBF::CityBlockIndex, _impl_.shifttocityindex_),
-  PROTOBUF_FIELD_OFFSET(::OsmAnd::OBF::CityBlockIndex, _impl_.buildings_),
-  PROTOBUF_FIELD_OFFSET(::OsmAnd::OBF::CityBlockIndex, _impl_.streets_),
-  0,
-  ~0u,
-  ~0u,
-  PROTOBUF_FIELD_OFFSET(::OsmAnd::OBF::StreetIndex, _impl_._has_bits_),
-  PROTOBUF_FIELD_OFFSET(::OsmAnd::OBF::StreetIndex, _internal_metadata_),
-  ~0u,  // no _extensions_
-  ~0u,  // no _oneof_case_
-  ~0u,  // no _weak_field_map_
-  ~0u,  // no _inlined_string_donated_
-  PROTOBUF_FIELD_OFFSET(::OsmAnd::OBF::StreetIndex, _impl_.name_),
-  PROTOBUF_FIELD_OFFSET(::OsmAnd::OBF::StreetIndex, _impl_.name_en_),
-  PROTOBUF_FIELD_OFFSET(::OsmAnd::OBF::StreetIndex, _impl_.x_),
-  PROTOBUF_FIELD_OFFSET(::OsmAnd::OBF::StreetIndex, _impl_.y_),
-  PROTOBUF_FIELD_OFFSET(::OsmAnd::OBF::StreetIndex, _impl_.intersections_),
-  PROTOBUF_FIELD_OFFSET(::OsmAnd::OBF::StreetIndex, _impl_.id_),
-  PROTOBUF_FIELD_OFFSET(::OsmAnd::OBF::StreetIndex, _impl_.attributetagids_),
-  PROTOBUF_FIELD_OFFSET(::OsmAnd::OBF::StreetIndex, _impl_.attributevalues_),
-  PROTOBUF_FIELD_OFFSET(::OsmAnd::OBF::StreetIndex, _impl_.buildings_),
-  0,
-  1,
-  2,
-  3,
-  ~0u,
-  4,
-  ~0u,
-  ~0u,
-  ~0u,
-  PROTOBUF_FIELD_OFFSET(::OsmAnd::OBF::StreetIntersection, _impl_._has_bits_),
-  PROTOBUF_FIELD_OFFSET(::OsmAnd::OBF::StreetIntersection, _internal_metadata_),
-  ~0u,  // no _extensions_
-  ~0u,  // no _oneof_case_
-  ~0u,  // no _weak_field_map_
-  ~0u,  // no _inlined_string_donated_
-  PROTOBUF_FIELD_OFFSET(::OsmAnd::OBF::StreetIntersection, _impl_.name_),
-  PROTOBUF_FIELD_OFFSET(::OsmAnd::OBF::StreetIntersection, _impl_.name_en_),
-  PROTOBUF_FIELD_OFFSET(::OsmAnd::OBF::StreetIntersection, _impl_.intersectedx_),
-  PROTOBUF_FIELD_OFFSET(::OsmAnd::OBF::StreetIntersection, _impl_.intersectedy_),
-  PROTOBUF_FIELD_OFFSET(::OsmAnd::OBF::StreetIntersection, _impl_.attributetagids_),
-  PROTOBUF_FIELD_OFFSET(::OsmAnd::OBF::StreetIntersection, _impl_.attributevalues_),
-  0,
-  1,
-  2,
-  3,
-  ~0u,
-  ~0u,
-  PROTOBUF_FIELD_OFFSET(::OsmAnd::OBF::BuildingIndex, _impl_._has_bits_),
-  PROTOBUF_FIELD_OFFSET(::OsmAnd::OBF::BuildingIndex, _internal_metadata_),
-  ~0u,  // no _extensions_
-  ~0u,  // no _oneof_case_
-  ~0u,  // no _weak_field_map_
-  ~0u,  // no _inlined_string_donated_
-  PROTOBUF_FIELD_OFFSET(::OsmAnd::OBF::BuildingIndex, _impl_.name_),
-  PROTOBUF_FIELD_OFFSET(::OsmAnd::OBF::BuildingIndex, _impl_.name_en_),
-  PROTOBUF_FIELD_OFFSET(::OsmAnd::OBF::BuildingIndex, _impl_.name2_),
-  PROTOBUF_FIELD_OFFSET(::OsmAnd::OBF::BuildingIndex, _impl_.name_en2_),
-  PROTOBUF_FIELD_OFFSET(::OsmAnd::OBF::BuildingIndex, _impl_.interpolation_),
-  PROTOBUF_FIELD_OFFSET(::OsmAnd::OBF::BuildingIndex, _impl_.x_),
-  PROTOBUF_FIELD_OFFSET(::OsmAnd::OBF::BuildingIndex, _impl_.y_),
-  PROTOBUF_FIELD_OFFSET(::OsmAnd::OBF::BuildingIndex, _impl_.x2_),
-  PROTOBUF_FIELD_OFFSET(::OsmAnd::OBF::BuildingIndex, _impl_.y2_),
-  PROTOBUF_FIELD_OFFSET(::OsmAnd::OBF::BuildingIndex, _impl_.id_),
-  PROTOBUF_FIELD_OFFSET(::OsmAnd::OBF::BuildingIndex, _impl_.postcode_),
-  PROTOBUF_FIELD_OFFSET(::OsmAnd::OBF::BuildingIndex, _impl_.attributetagids_),
-  PROTOBUF_FIELD_OFFSET(::OsmAnd::OBF::BuildingIndex, _impl_.attributevalues_),
-  PROTOBUF_FIELD_OFFSET(::OsmAnd::OBF::BuildingIndex, _impl_.attributetagids2_),
-  PROTOBUF_FIELD_OFFSET(::OsmAnd::OBF::BuildingIndex, _impl_.attributevalues2_),
-  0,
-  1,
-  2,
-  3,
-  5,
-  6,
-  7,
-  8,
-  10,
-  9,
-  4,
-  ~0u,
-  ~0u,
-  ~0u,
-  ~0u,
-  ~0u,  // no _has_bits_
-  PROTOBUF_FIELD_OFFSET(::OsmAnd::OBF::TransportRoutes, _internal_metadata_),
-  ~0u,  // no _extensions_
-  ~0u,  // no _oneof_case_
-  ~0u,  // no _weak_field_map_
-  ~0u,  // no _inlined_string_donated_
-  PROTOBUF_FIELD_OFFSET(::OsmAnd::OBF::TransportRoutes, _impl_.routes_),
-  PROTOBUF_FIELD_OFFSET(::OsmAnd::OBF::TransportRoute, _impl_._has_bits_),
-  PROTOBUF_FIELD_OFFSET(::OsmAnd::OBF::TransportRoute, _internal_metadata_),
-  ~0u,  // no _extensions_
-  ~0u,  // no _oneof_case_
-  ~0u,  // no _weak_field_map_
-  ~0u,  // no _inlined_string_donated_
-  PROTOBUF_FIELD_OFFSET(::OsmAnd::OBF::TransportRoute, _impl_.id_),
-  PROTOBUF_FIELD_OFFSET(::OsmAnd::OBF::TransportRoute, _impl_.type_),
-  PROTOBUF_FIELD_OFFSET(::OsmAnd::OBF::TransportRoute, _impl_.operator__),
-  PROTOBUF_FIELD_OFFSET(::OsmAnd::OBF::TransportRoute, _impl_.ref_),
-  PROTOBUF_FIELD_OFFSET(::OsmAnd::OBF::TransportRoute, _impl_.name_),
-  PROTOBUF_FIELD_OFFSET(::OsmAnd::OBF::TransportRoute, _impl_.name_en_),
-  PROTOBUF_FIELD_OFFSET(::OsmAnd::OBF::TransportRoute, _impl_.distance_),
-  PROTOBUF_FIELD_OFFSET(::OsmAnd::OBF::TransportRoute, _impl_.color_),
-  PROTOBUF_FIELD_OFFSET(::OsmAnd::OBF::TransportRoute, _impl_.directstops_),
-  PROTOBUF_FIELD_OFFSET(::OsmAnd::OBF::TransportRoute, _impl_.reversestops_),
-  PROTOBUF_FIELD_OFFSET(::OsmAnd::OBF::TransportRoute, _impl_.geometry_),
-  PROTOBUF_FIELD_OFFSET(::OsmAnd::OBF::TransportRoute, _impl_.scheduletrip_),
-  PROTOBUF_FIELD_OFFSET(::OsmAnd::OBF::TransportRoute, _impl_.attributetagids_),
-  PROTOBUF_FIELD_OFFSET(::OsmAnd::OBF::TransportRoute, _impl_.attributetexttagvalues_),
-  2,
-  3,
-  4,
-  0,
-  5,
-  6,
-  7,
-  8,
-  ~0u,
-  ~0u,
-  1,
-  ~0u,
-  ~0u,
-  ~0u,
-  ~0u,  // no _has_bits_
-  PROTOBUF_FIELD_OFFSET(::OsmAnd::OBF::IncompleteTransportRoutes, _internal_metadata_),
-  ~0u,  // no _extensions_
-  ~0u,  // no _oneof_case_
-  ~0u,  // no _weak_field_map_
-  ~0u,  // no _inlined_string_donated_
-  PROTOBUF_FIELD_OFFSET(::OsmAnd::OBF::IncompleteTransportRoutes, _impl_.routes_),
-  PROTOBUF_FIELD_OFFSET(::OsmAnd::OBF::IncompleteTransportRoute, _impl_._has_bits_),
-  PROTOBUF_FIELD_OFFSET(::OsmAnd::OBF::IncompleteTransportRoute, _internal_metadata_),
-  ~0u,  // no _extensions_
-  ~0u,  // no _oneof_case_
-  ~0u,  // no _weak_field_map_
-  ~0u,  // no _inlined_string_donated_
-  PROTOBUF_FIELD_OFFSET(::OsmAnd::OBF::IncompleteTransportRoute, _impl_.id_),
-  PROTOBUF_FIELD_OFFSET(::OsmAnd::OBF::IncompleteTransportRoute, _impl_.type_),
-  PROTOBUF_FIELD_OFFSET(::OsmAnd::OBF::IncompleteTransportRoute, _impl_.operator__),
-  PROTOBUF_FIELD_OFFSET(::OsmAnd::OBF::IncompleteTransportRoute, _impl_.ref_),
-  PROTOBUF_FIELD_OFFSET(::OsmAnd::OBF::IncompleteTransportRoute, _impl_.routeref_),
-  PROTOBUF_FIELD_OFFSET(::OsmAnd::OBF::IncompleteTransportRoute, _impl_.missingstops_),
-  0,
-  1,
-  2,
-  3,
-  4,
-  ~0u,
-  PROTOBUF_FIELD_OFFSET(::OsmAnd::OBF::TransportRouteSchedule, _impl_._has_bits_),
-  PROTOBUF_FIELD_OFFSET(::OsmAnd::OBF::TransportRouteSchedule, _internal_metadata_),
-  ~0u,  // no _extensions_
-  ~0u,  // no _oneof_case_
-  ~0u,  // no _weak_field_map_
-  ~0u,  // no _inlined_string_donated_
-  PROTOBUF_FIELD_OFFSET(::OsmAnd::OBF::TransportRouteSchedule, _impl_.avgstopintervals_),
-  PROTOBUF_FIELD_OFFSET(::OsmAnd::OBF::TransportRouteSchedule, _impl_.avgwaitintervals_),
-  PROTOBUF_FIELD_OFFSET(::OsmAnd::OBF::TransportRouteSchedule, _impl_.tripintervals_),
-  PROTOBUF_FIELD_OFFSET(::OsmAnd::OBF::TransportRouteSchedule, _impl_.exceptions_),
-  0,
-  1,
-  2,
-  ~0u,
-  PROTOBUF_FIELD_OFFSET(::OsmAnd::OBF::TransportRouteScheduleException, _impl_._has_bits_),
-  PROTOBUF_FIELD_OFFSET(::OsmAnd::OBF::TransportRouteScheduleException, _internal_metadata_),
-  ~0u,  // no _extensions_
-  ~0u,  // no _oneof_case_
-  ~0u,  // no _weak_field_map_
-  ~0u,  // no _inlined_string_donated_
-  PROTOBUF_FIELD_OFFSET(::OsmAnd::OBF::TransportRouteScheduleException, _impl_.tripindexes_),
-  PROTOBUF_FIELD_OFFSET(::OsmAnd::OBF::TransportRouteScheduleException, _impl_.stopindexes_),
-  PROTOBUF_FIELD_OFFSET(::OsmAnd::OBF::TransportRouteScheduleException, _impl_.available_),
-  PROTOBUF_FIELD_OFFSET(::OsmAnd::OBF::TransportRouteScheduleException, _impl_.delayarrival_),
-  PROTOBUF_FIELD_OFFSET(::OsmAnd::OBF::TransportRouteScheduleException, _impl_.deltawaitinterval_),
-  PROTOBUF_FIELD_OFFSET(::OsmAnd::OBF::TransportRouteScheduleException, _impl_.dayofweekrestriction_),
-  PROTOBUF_FIELD_OFFSET(::OsmAnd::OBF::TransportRouteScheduleException, _impl_.dayofyearrestriction_),
-  ~0u,
-  ~0u,
-  0,
-  ~0u,
-  ~0u,
-  ~0u,
-  ~0u,
-  PROTOBUF_FIELD_OFFSET(::OsmAnd::OBF::TransportRouteStop, _impl_._has_bits_),
-  PROTOBUF_FIELD_OFFSET(::OsmAnd::OBF::TransportRouteStop, _internal_metadata_),
-  ~0u,  // no _extensions_
-  ~0u,  // no _oneof_case_
-  ~0u,  // no _weak_field_map_
-  ~0u,  // no _inlined_string_donated_
-  PROTOBUF_FIELD_OFFSET(::OsmAnd::OBF::TransportRouteStop, _impl_.id_),
-  PROTOBUF_FIELD_OFFSET(::OsmAnd::OBF::TransportRouteStop, _impl_.dx_),
-  PROTOBUF_FIELD_OFFSET(::OsmAnd::OBF::TransportRouteStop, _impl_.dy_),
-  PROTOBUF_FIELD_OFFSET(::OsmAnd::OBF::TransportRouteStop, _impl_.name_),
-  PROTOBUF_FIELD_OFFSET(::OsmAnd::OBF::TransportRouteStop, _impl_.name_en_),
-  PROTOBUF_FIELD_OFFSET(::OsmAnd::OBF::TransportRouteStop, _impl_.traveltime_),
-  0,
-  1,
-  2,
-  3,
-  4,
-  5,
-  PROTOBUF_FIELD_OFFSET(::OsmAnd::OBF::TransportStop, _impl_._has_bits_),
-  PROTOBUF_FIELD_OFFSET(::OsmAnd::OBF::TransportStop, _internal_metadata_),
-  ~0u,  // no _extensions_
-  ~0u,  // no _oneof_case_
-  ~0u,  // no _weak_field_map_
-  ~0u,  // no _inlined_string_donated_
-  PROTOBUF_FIELD_OFFSET(::OsmAnd::OBF::TransportStop, _impl_.dx_),
-  PROTOBUF_FIELD_OFFSET(::OsmAnd::OBF::TransportStop, _impl_.dy_),
-  PROTOBUF_FIELD_OFFSET(::OsmAnd::OBF::TransportStop, _impl_.id_),
-  PROTOBUF_FIELD_OFFSET(::OsmAnd::OBF::TransportStop, _impl_.name_),
-  PROTOBUF_FIELD_OFFSET(::OsmAnd::OBF::TransportStop, _impl_.name_en_),
-  PROTOBUF_FIELD_OFFSET(::OsmAnd::OBF::TransportStop, _impl_.additionalnamepairs_),
-  PROTOBUF_FIELD_OFFSET(::OsmAnd::OBF::TransportStop, _impl_.exits_),
-  PROTOBUF_FIELD_OFFSET(::OsmAnd::OBF::TransportStop, _impl_.routes_),
-  PROTOBUF_FIELD_OFFSET(::OsmAnd::OBF::TransportStop, _impl_.deletedroutesids_),
-  PROTOBUF_FIELD_OFFSET(::OsmAnd::OBF::TransportStop, _impl_.routesids_),
-  1,
-  2,
-  3,
-  4,
-  5,
-  0,
-  ~0u,
-  ~0u,
-  ~0u,
-  ~0u,
-  PROTOBUF_FIELD_OFFSET(::OsmAnd::OBF::TransportStopExit, _impl_._has_bits_),
-  PROTOBUF_FIELD_OFFSET(::OsmAnd::OBF::TransportStopExit, _internal_metadata_),
-  ~0u,  // no _extensions_
-  ~0u,  // no _oneof_case_
-  ~0u,  // no _weak_field_map_
-  ~0u,  // no _inlined_string_donated_
-  PROTOBUF_FIELD_OFFSET(::OsmAnd::OBF::TransportStopExit, _impl_.dx_),
-  PROTOBUF_FIELD_OFFSET(::OsmAnd::OBF::TransportStopExit, _impl_.dy_),
-  PROTOBUF_FIELD_OFFSET(::OsmAnd::OBF::TransportStopExit, _impl_.ref_),
-  0,
-  1,
-  2,
-  PROTOBUF_FIELD_OFFSET(::OsmAnd::OBF::TransportStopsTree, _impl_._has_bits_),
-  PROTOBUF_FIELD_OFFSET(::OsmAnd::OBF::TransportStopsTree, _internal_metadata_),
-  ~0u,  // no _extensions_
-  ~0u,  // no _oneof_case_
-  ~0u,  // no _weak_field_map_
-  ~0u,  // no _inlined_string_donated_
-  PROTOBUF_FIELD_OFFSET(::OsmAnd::OBF::TransportStopsTree, _impl_.left_),
-  PROTOBUF_FIELD_OFFSET(::OsmAnd::OBF::TransportStopsTree, _impl_.right_),
-  PROTOBUF_FIELD_OFFSET(::OsmAnd::OBF::TransportStopsTree, _impl_.top_),
-  PROTOBUF_FIELD_OFFSET(::OsmAnd::OBF::TransportStopsTree, _impl_.bottom_),
-  PROTOBUF_FIELD_OFFSET(::OsmAnd::OBF::TransportStopsTree, _impl_.subtrees_),
-  PROTOBUF_FIELD_OFFSET(::OsmAnd::OBF::TransportStopsTree, _impl_.leafs_),
-  PROTOBUF_FIELD_OFFSET(::OsmAnd::OBF::TransportStopsTree, _impl_.baseid_),
-  0,
-  1,
-  2,
-  3,
-  ~0u,
-  ~0u,
-  4,
-  PROTOBUF_FIELD_OFFSET(::OsmAnd::OBF::OsmAndTransportIndex, _impl_._has_bits_),
-  PROTOBUF_FIELD_OFFSET(::OsmAnd::OBF::OsmAndTransportIndex, _internal_metadata_),
-  ~0u,  // no _extensions_
-  ~0u,  // no _oneof_case_
-  ~0u,  // no _weak_field_map_
-  ~0u,  // no _inlined_string_donated_
-  PROTOBUF_FIELD_OFFSET(::OsmAnd::OBF::OsmAndTransportIndex, _impl_.name_),
-  PROTOBUF_FIELD_OFFSET(::OsmAnd::OBF::OsmAndTransportIndex, _impl_.routes_),
-  PROTOBUF_FIELD_OFFSET(::OsmAnd::OBF::OsmAndTransportIndex, _impl_.stops_),
-  PROTOBUF_FIELD_OFFSET(::OsmAnd::OBF::OsmAndTransportIndex, _impl_.incompleteroutes_),
-  PROTOBUF_FIELD_OFFSET(::OsmAnd::OBF::OsmAndTransportIndex, _impl_.stringtable_),
-  0,
-  1,
-  2,
-  3,
-  4,
-  PROTOBUF_FIELD_OFFSET(::OsmAnd::OBF::OsmAndPoiIndex, _impl_._has_bits_),
-  PROTOBUF_FIELD_OFFSET(::OsmAnd::OBF::OsmAndPoiIndex, _internal_metadata_),
-  ~0u,  // no _extensions_
-  ~0u,  // no _oneof_case_
-  ~0u,  // no _weak_field_map_
-  ~0u,  // no _inlined_string_donated_
-  PROTOBUF_FIELD_OFFSET(::OsmAnd::OBF::OsmAndPoiIndex, _impl_.name_),
-  PROTOBUF_FIELD_OFFSET(::OsmAnd::OBF::OsmAndPoiIndex, _impl_.boundaries_),
-  PROTOBUF_FIELD_OFFSET(::OsmAnd::OBF::OsmAndPoiIndex, _impl_.categoriestable_),
-  PROTOBUF_FIELD_OFFSET(::OsmAnd::OBF::OsmAndPoiIndex, _impl_.nameindex_),
-  PROTOBUF_FIELD_OFFSET(::OsmAnd::OBF::OsmAndPoiIndex, _impl_.subtypestable_),
-  PROTOBUF_FIELD_OFFSET(::OsmAnd::OBF::OsmAndPoiIndex, _impl_.boxes_),
-  PROTOBUF_FIELD_OFFSET(::OsmAnd::OBF::OsmAndPoiIndex, _impl_.poidata_),
-  0,
-  1,
-  ~0u,
-  2,
-  3,
-  ~0u,
-  ~0u,
-  ~0u,  // no _has_bits_
-  PROTOBUF_FIELD_OFFSET(::OsmAnd::OBF::OsmAndPoiNameIndex_OsmAndPoiNameIndexData, _internal_metadata_),
-  ~0u,  // no _extensions_
-  ~0u,  // no _oneof_case_
-  ~0u,  // no _weak_field_map_
-  ~0u,  // no _inlined_string_donated_
-  PROTOBUF_FIELD_OFFSET(::OsmAnd::OBF::OsmAndPoiNameIndex_OsmAndPoiNameIndexData, _impl_.suffixesdictionary_),
-  PROTOBUF_FIELD_OFFSET(::OsmAnd::OBF::OsmAndPoiNameIndex_OsmAndPoiNameIndexData, _impl_.suffixescommondictionary_),
-  PROTOBUF_FIELD_OFFSET(::OsmAnd::OBF::OsmAndPoiNameIndex_OsmAndPoiNameIndexData, _impl_.atoms_),
-  PROTOBUF_FIELD_OFFSET(::OsmAnd::OBF::OsmAndPoiNameIndex, _impl_._has_bits_),
-  PROTOBUF_FIELD_OFFSET(::OsmAnd::OBF::OsmAndPoiNameIndex, _internal_metadata_),
-  ~0u,  // no _extensions_
-  ~0u,  // no _oneof_case_
-  ~0u,  // no _weak_field_map_
-  ~0u,  // no _inlined_string_donated_
-  PROTOBUF_FIELD_OFFSET(::OsmAnd::OBF::OsmAndPoiNameIndex, _impl_.table_),
-  PROTOBUF_FIELD_OFFSET(::OsmAnd::OBF::OsmAndPoiNameIndex, _impl_.data_),
-  0,
-  ~0u,
-  PROTOBUF_FIELD_OFFSET(::OsmAnd::OBF::OsmAndPoiNameIndexDataAtom, _impl_._has_bits_),
-  PROTOBUF_FIELD_OFFSET(::OsmAnd::OBF::OsmAndPoiNameIndexDataAtom, _internal_metadata_),
-  ~0u,  // no _extensions_
-  ~0u,  // no _oneof_case_
-  ~0u,  // no _weak_field_map_
-  ~0u,  // no _inlined_string_donated_
-  PROTOBUF_FIELD_OFFSET(::OsmAnd::OBF::OsmAndPoiNameIndexDataAtom, _impl_.zoom_),
-  PROTOBUF_FIELD_OFFSET(::OsmAnd::OBF::OsmAndPoiNameIndexDataAtom, _impl_.x_),
-  PROTOBUF_FIELD_OFFSET(::OsmAnd::OBF::OsmAndPoiNameIndexDataAtom, _impl_.y_),
-  PROTOBUF_FIELD_OFFSET(::OsmAnd::OBF::OsmAndPoiNameIndexDataAtom, _impl_.suffixesbitset_),
-  PROTOBUF_FIELD_OFFSET(::OsmAnd::OBF::OsmAndPoiNameIndexDataAtom, _impl_.suffixesbitsetindex_),
-  PROTOBUF_FIELD_OFFSET(::OsmAnd::OBF::OsmAndPoiNameIndexDataAtom, _impl_.extrasuffix_),
-  PROTOBUF_FIELD_OFFSET(::OsmAnd::OBF::OsmAndPoiNameIndexDataAtom, _impl_.poiindinblock_),
-  PROTOBUF_FIELD_OFFSET(::OsmAnd::OBF::OsmAndPoiNameIndexDataAtom, _impl_.shiftto_),
-  1,
-  2,
-  3,
-  ~0u,
-  ~0u,
-  0,
-  ~0u,
-  4,
-  PROTOBUF_FIELD_OFFSET(::OsmAnd::OBF::OsmAndCategoryTable, _impl_._has_bits_),
-  PROTOBUF_FIELD_OFFSET(::OsmAnd::OBF::OsmAndCategoryTable, _internal_metadata_),
-  ~0u,  // no _extensions_
-  ~0u,  // no _oneof_case_
-  ~0u,  // no _weak_field_map_
-  ~0u,  // no _inlined_string_donated_
-  PROTOBUF_FIELD_OFFSET(::OsmAnd::OBF::OsmAndCategoryTable, _impl_.category_),
-  PROTOBUF_FIELD_OFFSET(::OsmAnd::OBF::OsmAndCategoryTable, _impl_.frequency_),
-  PROTOBUF_FIELD_OFFSET(::OsmAnd::OBF::OsmAndCategoryTable, _impl_.subcategories_),
-  PROTOBUF_FIELD_OFFSET(::OsmAnd::OBF::OsmAndCategoryTable, _impl_.subcatfreq_),
-  0,
-  1,
-  ~0u,
-  ~0u,
-  ~0u,  // no _has_bits_
-  PROTOBUF_FIELD_OFFSET(::OsmAnd::OBF::OsmAndSubtypesTable, _internal_metadata_),
-  ~0u,  // no _extensions_
-  ~0u,  // no _oneof_case_
-  ~0u,  // no _weak_field_map_
-  ~0u,  // no _inlined_string_donated_
-  PROTOBUF_FIELD_OFFSET(::OsmAnd::OBF::OsmAndSubtypesTable, _impl_.subtypes_),
-  PROTOBUF_FIELD_OFFSET(::OsmAnd::OBF::OsmAndPoiSubtype, _impl_._has_bits_),
-  PROTOBUF_FIELD_OFFSET(::OsmAnd::OBF::OsmAndPoiSubtype, _internal_metadata_),
-  ~0u,  // no _extensions_
-  ~0u,  // no _oneof_case_
-  ~0u,  // no _weak_field_map_
-  ~0u,  // no _inlined_string_donated_
-  PROTOBUF_FIELD_OFFSET(::OsmAnd::OBF::OsmAndPoiSubtype, _impl_.name_),
-  PROTOBUF_FIELD_OFFSET(::OsmAnd::OBF::OsmAndPoiSubtype, _impl_.tagname_),
-  PROTOBUF_FIELD_OFFSET(::OsmAnd::OBF::OsmAndPoiSubtype, _impl_.istext_),
-  PROTOBUF_FIELD_OFFSET(::OsmAnd::OBF::OsmAndPoiSubtype, _impl_.frequency_),
-  PROTOBUF_FIELD_OFFSET(::OsmAnd::OBF::OsmAndPoiSubtype, _impl_.subtypevaluessize_),
-  PROTOBUF_FIELD_OFFSET(::OsmAnd::OBF::OsmAndPoiSubtype, _impl_.subtypevaluesfreq_),
-  PROTOBUF_FIELD_OFFSET(::OsmAnd::OBF::OsmAndPoiSubtype, _impl_.subtypevalue_),
-  0,
-  1,
-  2,
-  3,
-  4,
-  ~0u,
-  ~0u,
-  PROTOBUF_FIELD_OFFSET(::OsmAnd::OBF::OsmAndPoiTagGroup, _impl_._has_bits_),
-  PROTOBUF_FIELD_OFFSET(::OsmAnd::OBF::OsmAndPoiTagGroup, _internal_metadata_),
-  ~0u,  // no _extensions_
-  ~0u,  // no _oneof_case_
-  ~0u,  // no _weak_field_map_
-  ~0u,  // no _inlined_string_donated_
-  PROTOBUF_FIELD_OFFSET(::OsmAnd::OBF::OsmAndPoiTagGroup, _impl_.id_),
-  PROTOBUF_FIELD_OFFSET(::OsmAnd::OBF::OsmAndPoiTagGroup, _impl_.tagvalues_),
-  0,
-  ~0u,
-  ~0u,  // no _has_bits_
-  PROTOBUF_FIELD_OFFSET(::OsmAnd::OBF::OsmAndPoiTagGroups, _internal_metadata_),
-  ~0u,  // no _extensions_
-  ~0u,  // no _oneof_case_
-  ~0u,  // no _weak_field_map_
-  ~0u,  // no _inlined_string_donated_
-  PROTOBUF_FIELD_OFFSET(::OsmAnd::OBF::OsmAndPoiTagGroups, _impl_.ids_),
-  PROTOBUF_FIELD_OFFSET(::OsmAnd::OBF::OsmAndPoiTagGroups, _impl_.groups_),
-  PROTOBUF_FIELD_OFFSET(::OsmAnd::OBF::OsmAndPoiBox, _impl_._has_bits_),
-  PROTOBUF_FIELD_OFFSET(::OsmAnd::OBF::OsmAndPoiBox, _internal_metadata_),
-  ~0u,  // no _extensions_
-  ~0u,  // no _oneof_case_
-  ~0u,  // no _weak_field_map_
-  ~0u,  // no _inlined_string_donated_
-  PROTOBUF_FIELD_OFFSET(::OsmAnd::OBF::OsmAndPoiBox, _impl_.zoom_),
-  PROTOBUF_FIELD_OFFSET(::OsmAnd::OBF::OsmAndPoiBox, _impl_.left_),
-  PROTOBUF_FIELD_OFFSET(::OsmAnd::OBF::OsmAndPoiBox, _impl_.top_),
-  PROTOBUF_FIELD_OFFSET(::OsmAnd::OBF::OsmAndPoiBox, _impl_.categories_),
-  PROTOBUF_FIELD_OFFSET(::OsmAnd::OBF::OsmAndPoiBox, _impl_.taggroups_),
-  PROTOBUF_FIELD_OFFSET(::OsmAnd::OBF::OsmAndPoiBox, _impl_.subboxes_),
-  PROTOBUF_FIELD_OFFSET(::OsmAnd::OBF::OsmAndPoiBox, _impl_.shifttodata_),
-  2,
-  3,
-  4,
-  0,
-  1,
-  ~0u,
-  5,
-  ~0u,  // no _has_bits_
-  PROTOBUF_FIELD_OFFSET(::OsmAnd::OBF::OsmAndPoiCategories, _internal_metadata_),
-  ~0u,  // no _extensions_
-  ~0u,  // no _oneof_case_
-  ~0u,  // no _weak_field_map_
-  ~0u,  // no _inlined_string_donated_
-  PROTOBUF_FIELD_OFFSET(::OsmAnd::OBF::OsmAndPoiCategories, _impl_.categories_),
-  PROTOBUF_FIELD_OFFSET(::OsmAnd::OBF::OsmAndPoiCategories, _impl_.subcategories_),
-  PROTOBUF_FIELD_OFFSET(::OsmAnd::OBF::OsmAndPoiBoxData, _impl_._has_bits_),
-  PROTOBUF_FIELD_OFFSET(::OsmAnd::OBF::OsmAndPoiBoxData, _internal_metadata_),
-  ~0u,  // no _extensions_
-  ~0u,  // no _oneof_case_
-  ~0u,  // no _weak_field_map_
-  ~0u,  // no _inlined_string_donated_
-  PROTOBUF_FIELD_OFFSET(::OsmAnd::OBF::OsmAndPoiBoxData, _impl_.zoom_),
-  PROTOBUF_FIELD_OFFSET(::OsmAnd::OBF::OsmAndPoiBoxData, _impl_.x_),
-  PROTOBUF_FIELD_OFFSET(::OsmAnd::OBF::OsmAndPoiBoxData, _impl_.y_),
-  PROTOBUF_FIELD_OFFSET(::OsmAnd::OBF::OsmAndPoiBoxData, _impl_.poidata_),
-  0,
-  1,
-  2,
-  ~0u,
-  PROTOBUF_FIELD_OFFSET(::OsmAnd::OBF::OsmAndPoiBoxDataAtom, _impl_._has_bits_),
-  PROTOBUF_FIELD_OFFSET(::OsmAnd::OBF::OsmAndPoiBoxDataAtom, _internal_metadata_),
-  ~0u,  // no _extensions_
-  ~0u,  // no _oneof_case_
-  ~0u,  // no _weak_field_map_
-  ~0u,  // no _inlined_string_donated_
-  PROTOBUF_FIELD_OFFSET(::OsmAnd::OBF::OsmAndPoiBoxDataAtom, _impl_.dx_),
-  PROTOBUF_FIELD_OFFSET(::OsmAnd::OBF::OsmAndPoiBoxDataAtom, _impl_.dy_),
-  PROTOBUF_FIELD_OFFSET(::OsmAnd::OBF::OsmAndPoiBoxDataAtom, _impl_.categories_),
-  PROTOBUF_FIELD_OFFSET(::OsmAnd::OBF::OsmAndPoiBoxDataAtom, _impl_.subcategories_),
-  PROTOBUF_FIELD_OFFSET(::OsmAnd::OBF::OsmAndPoiBoxDataAtom, _impl_.name_),
-  PROTOBUF_FIELD_OFFSET(::OsmAnd::OBF::OsmAndPoiBoxDataAtom, _impl_.nameen_),
-  PROTOBUF_FIELD_OFFSET(::OsmAnd::OBF::OsmAndPoiBoxDataAtom, _impl_.id_),
-  PROTOBUF_FIELD_OFFSET(::OsmAnd::OBF::OsmAndPoiBoxDataAtom, _impl_.openinghours_),
-  PROTOBUF_FIELD_OFFSET(::OsmAnd::OBF::OsmAndPoiBoxDataAtom, _impl_.site_),
-  PROTOBUF_FIELD_OFFSET(::OsmAnd::OBF::OsmAndPoiBoxDataAtom, _impl_.phone_),
-  PROTOBUF_FIELD_OFFSET(::OsmAnd::OBF::OsmAndPoiBoxDataAtom, _impl_.note_),
-  PROTOBUF_FIELD_OFFSET(::OsmAnd::OBF::OsmAndPoiBoxDataAtom, _impl_.textcategories_),
-  PROTOBUF_FIELD_OFFSET(::OsmAnd::OBF::OsmAndPoiBoxDataAtom, _impl_.textvalues_),
-  PROTOBUF_FIELD_OFFSET(::OsmAnd::OBF::OsmAndPoiBoxDataAtom, _impl_.precisionxy_),
-  PROTOBUF_FIELD_OFFSET(::OsmAnd::OBF::OsmAndPoiBoxDataAtom, _impl_.taggroups_),
-  6,
-  7,
-  ~0u,
-  ~0u,
-  0,
-  1,
-  8,
-  2,
-  3,
-  4,
-  5,
-  ~0u,
-  ~0u,
-  9,
-  ~0u,
-  ~0u,  // no _has_bits_
-  PROTOBUF_FIELD_OFFSET(::OsmAnd::OBF::IdTable, _internal_metadata_),
-  ~0u,  // no _extensions_
-  ~0u,  // no _oneof_case_
-  ~0u,  // no _weak_field_map_
-  ~0u,  // no _inlined_string_donated_
-  PROTOBUF_FIELD_OFFSET(::OsmAnd::OBF::IdTable, _impl_.routeid_),
-  PROTOBUF_FIELD_OFFSET(::OsmAnd::OBF::RestrictionData, _impl_._has_bits_),
-  PROTOBUF_FIELD_OFFSET(::OsmAnd::OBF::RestrictionData, _internal_metadata_),
-  ~0u,  // no _extensions_
-  ~0u,  // no _oneof_case_
-  ~0u,  // no _weak_field_map_
-  ~0u,  // no _inlined_string_donated_
-  PROTOBUF_FIELD_OFFSET(::OsmAnd::OBF::RestrictionData, _impl_.type_),
-  PROTOBUF_FIELD_OFFSET(::OsmAnd::OBF::RestrictionData, _impl_.from_),
-  PROTOBUF_FIELD_OFFSET(::OsmAnd::OBF::RestrictionData, _impl_.to_),
-  PROTOBUF_FIELD_OFFSET(::OsmAnd::OBF::RestrictionData, _impl_.via_),
-  0,
-  1,
-  2,
-  3,
-  PROTOBUF_FIELD_OFFSET(::OsmAnd::OBF::RouteData, _impl_._has_bits_),
-  PROTOBUF_FIELD_OFFSET(::OsmAnd::OBF::RouteData, _internal_metadata_),
-  ~0u,  // no _extensions_
-  ~0u,  // no _oneof_case_
-  ~0u,  // no _weak_field_map_
-  ~0u,  // no _inlined_string_donated_
-  PROTOBUF_FIELD_OFFSET(::OsmAnd::OBF::RouteData, _impl_.points_),
-  PROTOBUF_FIELD_OFFSET(::OsmAnd::OBF::RouteData, _impl_.pointtypes_),
-  PROTOBUF_FIELD_OFFSET(::OsmAnd::OBF::RouteData, _impl_.pointnames_),
-  PROTOBUF_FIELD_OFFSET(::OsmAnd::OBF::RouteData, _impl_.types_),
-  PROTOBUF_FIELD_OFFSET(::OsmAnd::OBF::RouteData, _impl_.routeid_),
-  PROTOBUF_FIELD_OFFSET(::OsmAnd::OBF::RouteData, _impl_.stringnames_),
-  0,
-  1,
-  2,
-  3,
-  5,
-  4,
-  PROTOBUF_FIELD_OFFSET(::OsmAnd::OBF::OsmAndRoutingIndex_RouteEncodingRule, _impl_._has_bits_),
-  PROTOBUF_FIELD_OFFSET(::OsmAnd::OBF::OsmAndRoutingIndex_RouteEncodingRule, _internal_metadata_),
-  ~0u,  // no _extensions_
-  ~0u,  // no _oneof_case_
-  ~0u,  // no _weak_field_map_
-  ~0u,  // no _inlined_string_donated_
-  PROTOBUF_FIELD_OFFSET(::OsmAnd::OBF::OsmAndRoutingIndex_RouteEncodingRule, _impl_.tag_),
-  PROTOBUF_FIELD_OFFSET(::OsmAnd::OBF::OsmAndRoutingIndex_RouteEncodingRule, _impl_.value_),
-  PROTOBUF_FIELD_OFFSET(::OsmAnd::OBF::OsmAndRoutingIndex_RouteEncodingRule, _impl_.id_),
-  0,
-  1,
-  2,
-  PROTOBUF_FIELD_OFFSET(::OsmAnd::OBF::OsmAndRoutingIndex_RouteDataBox, _impl_._has_bits_),
-  PROTOBUF_FIELD_OFFSET(::OsmAnd::OBF::OsmAndRoutingIndex_RouteDataBox, _internal_metadata_),
-  ~0u,  // no _extensions_
-  ~0u,  // no _oneof_case_
-  ~0u,  // no _weak_field_map_
-  ~0u,  // no _inlined_string_donated_
-  PROTOBUF_FIELD_OFFSET(::OsmAnd::OBF::OsmAndRoutingIndex_RouteDataBox, _impl_.left_),
-  PROTOBUF_FIELD_OFFSET(::OsmAnd::OBF::OsmAndRoutingIndex_RouteDataBox, _impl_.right_),
-  PROTOBUF_FIELD_OFFSET(::OsmAnd::OBF::OsmAndRoutingIndex_RouteDataBox, _impl_.top_),
-  PROTOBUF_FIELD_OFFSET(::OsmAnd::OBF::OsmAndRoutingIndex_RouteDataBox, _impl_.bottom_),
-  PROTOBUF_FIELD_OFFSET(::OsmAnd::OBF::OsmAndRoutingIndex_RouteDataBox, _impl_.shifttodata_),
-  PROTOBUF_FIELD_OFFSET(::OsmAnd::OBF::OsmAndRoutingIndex_RouteDataBox, _impl_.boxes_),
-  0,
-  1,
-  2,
-  3,
-  4,
-  ~0u,
-  PROTOBUF_FIELD_OFFSET(::OsmAnd::OBF::OsmAndRoutingIndex_RouteDataBlock, _impl_._has_bits_),
-  PROTOBUF_FIELD_OFFSET(::OsmAnd::OBF::OsmAndRoutingIndex_RouteDataBlock, _internal_metadata_),
-  ~0u,  // no _extensions_
-  ~0u,  // no _oneof_case_
-  ~0u,  // no _weak_field_map_
-  ~0u,  // no _inlined_string_donated_
-  PROTOBUF_FIELD_OFFSET(::OsmAnd::OBF::OsmAndRoutingIndex_RouteDataBlock, _impl_.idtable_),
-  PROTOBUF_FIELD_OFFSET(::OsmAnd::OBF::OsmAndRoutingIndex_RouteDataBlock, _impl_.dataobjects_),
-  PROTOBUF_FIELD_OFFSET(::OsmAnd::OBF::OsmAndRoutingIndex_RouteDataBlock, _impl_.restrictions_),
-  PROTOBUF_FIELD_OFFSET(::OsmAnd::OBF::OsmAndRoutingIndex_RouteDataBlock, _impl_.stringtable_),
-  0,
-  ~0u,
-  ~0u,
-  1,
-  PROTOBUF_FIELD_OFFSET(::OsmAnd::OBF::OsmAndRoutingIndex, _impl_._has_bits_),
-  PROTOBUF_FIELD_OFFSET(::OsmAnd::OBF::OsmAndRoutingIndex, _internal_metadata_),
-  ~0u,  // no _extensions_
-  ~0u,  // no _oneof_case_
-  ~0u,  // no _weak_field_map_
-  ~0u,  // no _inlined_string_donated_
-  PROTOBUF_FIELD_OFFSET(::OsmAnd::OBF::OsmAndRoutingIndex, _impl_.name_),
-  PROTOBUF_FIELD_OFFSET(::OsmAnd::OBF::OsmAndRoutingIndex, _impl_.rules_),
-  PROTOBUF_FIELD_OFFSET(::OsmAnd::OBF::OsmAndRoutingIndex, _impl_.rootboxes_),
-  PROTOBUF_FIELD_OFFSET(::OsmAnd::OBF::OsmAndRoutingIndex, _impl_.basemapboxes_),
-  PROTOBUF_FIELD_OFFSET(::OsmAnd::OBF::OsmAndRoutingIndex, _impl_.blocks_),
-  0,
-  ~0u,
-  ~0u,
-  ~0u,
-  ~0u,
-  PROTOBUF_FIELD_OFFSET(::OsmAnd::OBF::OsmAndHHRoutingIndex_HHRoutePointsBox, _impl_._has_bits_),
-  PROTOBUF_FIELD_OFFSET(::OsmAnd::OBF::OsmAndHHRoutingIndex_HHRoutePointsBox, _internal_metadata_),
-  ~0u,  // no _extensions_
-  ~0u,  // no _oneof_case_
-  ~0u,  // no _weak_field_map_
-  ~0u,  // no _inlined_string_donated_
-  PROTOBUF_FIELD_OFFSET(::OsmAnd::OBF::OsmAndHHRoutingIndex_HHRoutePointsBox, _impl_.left_),
-  PROTOBUF_FIELD_OFFSET(::OsmAnd::OBF::OsmAndHHRoutingIndex_HHRoutePointsBox, _impl_.right_),
-  PROTOBUF_FIELD_OFFSET(::OsmAnd::OBF::OsmAndHHRoutingIndex_HHRoutePointsBox, _impl_.top_),
-  PROTOBUF_FIELD_OFFSET(::OsmAnd::OBF::OsmAndHHRoutingIndex_HHRoutePointsBox, _impl_.bottom_),
-  PROTOBUF_FIELD_OFFSET(::OsmAnd::OBF::OsmAndHHRoutingIndex_HHRoutePointsBox, _impl_.boxes_),
-  PROTOBUF_FIELD_OFFSET(::OsmAnd::OBF::OsmAndHHRoutingIndex_HHRoutePointsBox, _impl_.points_),
-  0,
-  1,
-  2,
-  3,
-  ~0u,
-  ~0u,
-  PROTOBUF_FIELD_OFFSET(::OsmAnd::OBF::OsmAndHHRoutingIndex_HHRouteNetworkPoint, _impl_._has_bits_),
-  PROTOBUF_FIELD_OFFSET(::OsmAnd::OBF::OsmAndHHRoutingIndex_HHRouteNetworkPoint, _internal_metadata_),
-  ~0u,  // no _extensions_
-  ~0u,  // no _oneof_case_
-  ~0u,  // no _weak_field_map_
-  ~0u,  // no _inlined_string_donated_
-  PROTOBUF_FIELD_OFFSET(::OsmAnd::OBF::OsmAndHHRoutingIndex_HHRouteNetworkPoint, _impl_.id_),
-  PROTOBUF_FIELD_OFFSET(::OsmAnd::OBF::OsmAndHHRoutingIndex_HHRouteNetworkPoint, _impl_.dx_),
-  PROTOBUF_FIELD_OFFSET(::OsmAnd::OBF::OsmAndHHRoutingIndex_HHRouteNetworkPoint, _impl_.dy_),
-  PROTOBUF_FIELD_OFFSET(::OsmAnd::OBF::OsmAndHHRoutingIndex_HHRouteNetworkPoint, _impl_.globalid_),
-  PROTOBUF_FIELD_OFFSET(::OsmAnd::OBF::OsmAndHHRoutingIndex_HHRouteNetworkPoint, _impl_.roadid_),
-  PROTOBUF_FIELD_OFFSET(::OsmAnd::OBF::OsmAndHHRoutingIndex_HHRouteNetworkPoint, _impl_.roadstartendindex_),
-  PROTOBUF_FIELD_OFFSET(::OsmAnd::OBF::OsmAndHHRoutingIndex_HHRouteNetworkPoint, _impl_.clusterid_),
-  PROTOBUF_FIELD_OFFSET(::OsmAnd::OBF::OsmAndHHRoutingIndex_HHRouteNetworkPoint, _impl_.dualpointid_),
-  PROTOBUF_FIELD_OFFSET(::OsmAnd::OBF::OsmAndHHRoutingIndex_HHRouteNetworkPoint, _impl_.dualclusterid_),
-  PROTOBUF_FIELD_OFFSET(::OsmAnd::OBF::OsmAndHHRoutingIndex_HHRouteNetworkPoint, _impl_.profileids_),
-  PROTOBUF_FIELD_OFFSET(::OsmAnd::OBF::OsmAndHHRoutingIndex_HHRouteNetworkPoint, _impl_.partialind_),
-  PROTOBUF_FIELD_OFFSET(::OsmAnd::OBF::OsmAndHHRoutingIndex_HHRouteNetworkPoint, _impl_.tagvalueids_),
-  0,
-  1,
-  2,
-  3,
-  4,
-  5,
-  6,
-  7,
-  8,
-  ~0u,
-  9,
-  ~0u,
-  PROTOBUF_FIELD_OFFSET(::OsmAnd::OBF::OsmAndHHRoutingIndex_HHRouteBlockSegments, _impl_._has_bits_),
-  PROTOBUF_FIELD_OFFSET(::OsmAnd::OBF::OsmAndHHRoutingIndex_HHRouteBlockSegments, _internal_metadata_),
-  ~0u,  // no _extensions_
-  ~0u,  // no _oneof_case_
-  ~0u,  // no _weak_field_map_
-  ~0u,  // no _inlined_string_donated_
-  PROTOBUF_FIELD_OFFSET(::OsmAnd::OBF::OsmAndHHRoutingIndex_HHRouteBlockSegments, _impl_.idrangestart_),
-  PROTOBUF_FIELD_OFFSET(::OsmAnd::OBF::OsmAndHHRoutingIndex_HHRouteBlockSegments, _impl_.idrangelength_),
-  PROTOBUF_FIELD_OFFSET(::OsmAnd::OBF::OsmAndHHRoutingIndex_HHRouteBlockSegments, _impl_.profileid_),
-  PROTOBUF_FIELD_OFFSET(::OsmAnd::OBF::OsmAndHHRoutingIndex_HHRouteBlockSegments, _impl_.innerblocks_),
-  PROTOBUF_FIELD_OFFSET(::OsmAnd::OBF::OsmAndHHRoutingIndex_HHRouteBlockSegments, _impl_.pointsegments_),
-  0,
-  1,
-  2,
-  ~0u,
-  ~0u,
-  PROTOBUF_FIELD_OFFSET(::OsmAnd::OBF::OsmAndHHRoutingIndex_HHRoutePointSegments, _impl_._has_bits_),
-  PROTOBUF_FIELD_OFFSET(::OsmAnd::OBF::OsmAndHHRoutingIndex_HHRoutePointSegments, _internal_metadata_),
-  ~0u,  // no _extensions_
-  ~0u,  // no _oneof_case_
-  ~0u,  // no _weak_field_map_
-  ~0u,  // no _inlined_string_donated_
-  PROTOBUF_FIELD_OFFSET(::OsmAnd::OBF::OsmAndHHRoutingIndex_HHRoutePointSegments, _impl_.segmentsin_),
-  PROTOBUF_FIELD_OFFSET(::OsmAnd::OBF::OsmAndHHRoutingIndex_HHRoutePointSegments, _impl_.segmentsout_),
-  0,
-  1,
-  PROTOBUF_FIELD_OFFSET(::OsmAnd::OBF::OsmAndHHRoutingIndex, _impl_._has_bits_),
-  PROTOBUF_FIELD_OFFSET(::OsmAnd::OBF::OsmAndHHRoutingIndex, _internal_metadata_),
-  ~0u,  // no _extensions_
-  ~0u,  // no _oneof_case_
-  ~0u,  // no _weak_field_map_
-  ~0u,  // no _inlined_string_donated_
-  PROTOBUF_FIELD_OFFSET(::OsmAnd::OBF::OsmAndHHRoutingIndex, _impl_.edition_),
-  PROTOBUF_FIELD_OFFSET(::OsmAnd::OBF::OsmAndHHRoutingIndex, _impl_.profile_),
-  PROTOBUF_FIELD_OFFSET(::OsmAnd::OBF::OsmAndHHRoutingIndex, _impl_.profileparams_),
-  PROTOBUF_FIELD_OFFSET(::OsmAnd::OBF::OsmAndHHRoutingIndex, _impl_.tagvaluestable_),
-  PROTOBUF_FIELD_OFFSET(::OsmAnd::OBF::OsmAndHHRoutingIndex, _impl_.pointboxes_),
-  PROTOBUF_FIELD_OFFSET(::OsmAnd::OBF::OsmAndHHRoutingIndex, _impl_.pointsegments_),
-  3,
-  0,
-  ~0u,
-  1,
-  2,
-  ~0u,
-  PROTOBUF_FIELD_OFFSET(::OsmAnd::OBF::OsmAndOwner, _impl_._has_bits_),
-  PROTOBUF_FIELD_OFFSET(::OsmAnd::OBF::OsmAndOwner, _internal_metadata_),
-  ~0u,  // no _extensions_
-  ~0u,  // no _oneof_case_
-  ~0u,  // no _weak_field_map_
-  ~0u,  // no _inlined_string_donated_
-  PROTOBUF_FIELD_OFFSET(::OsmAnd::OBF::OsmAndOwner, _impl_.name_),
-  PROTOBUF_FIELD_OFFSET(::OsmAnd::OBF::OsmAndOwner, _impl_.resource_),
-  PROTOBUF_FIELD_OFFSET(::OsmAnd::OBF::OsmAndOwner, _impl_.description_),
-  PROTOBUF_FIELD_OFFSET(::OsmAnd::OBF::OsmAndOwner, _impl_.pluginid_),
-  0,
-  1,
-  2,
-  3,
-};
-static const ::_pbi::MigrationSchema schemas[] PROTOBUF_SECTION_VARIABLE(protodesc_cold) = {
-  { 0, 16, -1, sizeof(::OsmAnd::OBF::OsmAndStructure)},
-  { 26, 36, -1, sizeof(::OsmAnd::OBF::OsmAndTileBox)},
-  { 40, -1, -1, sizeof(::OsmAnd::OBF::StringTable)},
-  { 47, 57, -1, sizeof(::OsmAnd::OBF::IndexedStringTable)},
-  { 61, 72, -1, sizeof(::OsmAnd::OBF::OsmAndMapIndex_MapEncodingRule)},
-  { 77, 91, -1, sizeof(::OsmAnd::OBF::OsmAndMapIndex_MapRootLevel)},
-  { 99, 112, -1, sizeof(::OsmAnd::OBF::OsmAndMapIndex_MapDataBox)},
-  { 119, 128, -1, sizeof(::OsmAnd::OBF::OsmAndMapIndex)},
-  { 131, 140, -1, sizeof(::OsmAnd::OBF::MapDataBlock)},
-  { 143, 158, -1, sizeof(::OsmAnd::OBF::MapData)},
-  { 167, 176, -1, sizeof(::OsmAnd::OBF::OsmAndAddressIndex_CitiesIndex)},
-  { 179, 191, -1, sizeof(::OsmAnd::OBF::OsmAndAddressIndex)},
-  { 197, -1, -1, sizeof(::OsmAnd::OBF::OsmAndAddressNameIndexData_AddressNameIndexData)},
-  { 205, 213, -1, sizeof(::OsmAnd::OBF::OsmAndAddressNameIndexData)},
-  { 215, 230, -1, sizeof(::OsmAnd::OBF::AddressNameIndexDataAtom)},
-  { 239, 255, -1, sizeof(::OsmAnd::OBF::CityIndex)},
-  { 265, 274, -1, sizeof(::OsmAnd::OBF::CityBlockIndex)},
-  { 277, 292, -1, sizeof(::OsmAnd::OBF::StreetIndex)},
-  { 301, 313, -1, sizeof(::OsmAnd::OBF::StreetIntersection)},
-  { 319, 340, -1, sizeof(::OsmAnd::OBF::BuildingIndex)},
-  { 355, -1, -1, sizeof(::OsmAnd::OBF::TransportRoutes)},
-  { 362, 382, -1, sizeof(::OsmAnd::OBF::TransportRoute)},
-  { 396, -1, -1, sizeof(::OsmAnd::OBF::IncompleteTransportRoutes)},
-  { 403, 415, -1, sizeof(::OsmAnd::OBF::IncompleteTransportRoute)},
-  { 421, 431, -1, sizeof(::OsmAnd::OBF::TransportRouteSchedule)},
-  { 435, 448, -1, sizeof(::OsmAnd::OBF::TransportRouteScheduleException)},
-  { 455, 467, -1, sizeof(::OsmAnd::OBF::TransportRouteStop)},
-  { 473, 489, -1, sizeof(::OsmAnd::OBF::TransportStop)},
-  { 499, 508, -1, sizeof(::OsmAnd::OBF::TransportStopExit)},
-  { 511, 524, -1, sizeof(::OsmAnd::OBF::TransportStopsTree)},
-  { 531, 542, -1, sizeof(::OsmAnd::OBF::OsmAndTransportIndex)},
-  { 547, 560, -1, sizeof(::OsmAnd::OBF::OsmAndPoiIndex)},
-  { 567, -1, -1, sizeof(::OsmAnd::OBF::OsmAndPoiNameIndex_OsmAndPoiNameIndexData)},
-  { 576, 584, -1, sizeof(::OsmAnd::OBF::OsmAndPoiNameIndex)},
-  { 586, 600, -1, sizeof(::OsmAnd::OBF::OsmAndPoiNameIndexDataAtom)},
-  { 608, 618, -1, sizeof(::OsmAnd::OBF::OsmAndCategoryTable)},
-  { 622, -1, -1, sizeof(::OsmAnd::OBF::OsmAndSubtypesTable)},
-  { 629, 642, -1, sizeof(::OsmAnd::OBF::OsmAndPoiSubtype)},
-  { 649, 657, -1, sizeof(::OsmAnd::OBF::OsmAndPoiTagGroup)},
-  { 659, -1, -1, sizeof(::OsmAnd::OBF::OsmAndPoiTagGroups)},
-  { 667, 680, -1, sizeof(::OsmAnd::OBF::OsmAndPoiBox)},
-  { 687, -1, -1, sizeof(::OsmAnd::OBF::OsmAndPoiCategories)},
-  { 695, 705, -1, sizeof(::OsmAnd::OBF::OsmAndPoiBoxData)},
-  { 709, 730, -1, sizeof(::OsmAnd::OBF::OsmAndPoiBoxDataAtom)},
-  { 745, -1, -1, sizeof(::OsmAnd::OBF::IdTable)},
-  { 752, 762, -1, sizeof(::OsmAnd::OBF::RestrictionData)},
-  { 766, 778, -1, sizeof(::OsmAnd::OBF::RouteData)},
-  { 784, 793, -1, sizeof(::OsmAnd::OBF::OsmAndRoutingIndex_RouteEncodingRule)},
-  { 796, 808, -1, sizeof(::OsmAnd::OBF::OsmAndRoutingIndex_RouteDataBox)},
-  { 814, 824, -1, sizeof(::OsmAnd::OBF::OsmAndRoutingIndex_RouteDataBlock)},
-  { 828, 839, -1, sizeof(::OsmAnd::OBF::OsmAndRoutingIndex)},
-  { 844, 856, -1, sizeof(::OsmAnd::OBF::OsmAndHHRoutingIndex_HHRoutePointsBox)},
-  { 862, 880, -1, sizeof(::OsmAnd::OBF::OsmAndHHRoutingIndex_HHRouteNetworkPoint)},
-  { 892, 903, -1, sizeof(::OsmAnd::OBF::OsmAndHHRoutingIndex_HHRouteBlockSegments)},
-  { 908, 916, -1, sizeof(::OsmAnd::OBF::OsmAndHHRoutingIndex_HHRoutePointSegments)},
-  { 918, 930, -1, sizeof(::OsmAnd::OBF::OsmAndHHRoutingIndex)},
-  { 936, 946, -1, sizeof(::OsmAnd::OBF::OsmAndOwner)},
-};
-
-static const ::_pb::Message* const file_default_instances[] = {
-  &::OsmAnd::OBF::_OsmAndStructure_default_instance_._instance,
-  &::OsmAnd::OBF::_OsmAndTileBox_default_instance_._instance,
-  &::OsmAnd::OBF::_StringTable_default_instance_._instance,
-  &::OsmAnd::OBF::_IndexedStringTable_default_instance_._instance,
-  &::OsmAnd::OBF::_OsmAndMapIndex_MapEncodingRule_default_instance_._instance,
-  &::OsmAnd::OBF::_OsmAndMapIndex_MapRootLevel_default_instance_._instance,
-  &::OsmAnd::OBF::_OsmAndMapIndex_MapDataBox_default_instance_._instance,
-  &::OsmAnd::OBF::_OsmAndMapIndex_default_instance_._instance,
-  &::OsmAnd::OBF::_MapDataBlock_default_instance_._instance,
-  &::OsmAnd::OBF::_MapData_default_instance_._instance,
-  &::OsmAnd::OBF::_OsmAndAddressIndex_CitiesIndex_default_instance_._instance,
-  &::OsmAnd::OBF::_OsmAndAddressIndex_default_instance_._instance,
-  &::OsmAnd::OBF::_OsmAndAddressNameIndexData_AddressNameIndexData_default_instance_._instance,
-  &::OsmAnd::OBF::_OsmAndAddressNameIndexData_default_instance_._instance,
-  &::OsmAnd::OBF::_AddressNameIndexDataAtom_default_instance_._instance,
-  &::OsmAnd::OBF::_CityIndex_default_instance_._instance,
-  &::OsmAnd::OBF::_CityBlockIndex_default_instance_._instance,
-  &::OsmAnd::OBF::_StreetIndex_default_instance_._instance,
-  &::OsmAnd::OBF::_StreetIntersection_default_instance_._instance,
-  &::OsmAnd::OBF::_BuildingIndex_default_instance_._instance,
-  &::OsmAnd::OBF::_TransportRoutes_default_instance_._instance,
-  &::OsmAnd::OBF::_TransportRoute_default_instance_._instance,
-  &::OsmAnd::OBF::_IncompleteTransportRoutes_default_instance_._instance,
-  &::OsmAnd::OBF::_IncompleteTransportRoute_default_instance_._instance,
-  &::OsmAnd::OBF::_TransportRouteSchedule_default_instance_._instance,
-  &::OsmAnd::OBF::_TransportRouteScheduleException_default_instance_._instance,
-  &::OsmAnd::OBF::_TransportRouteStop_default_instance_._instance,
-  &::OsmAnd::OBF::_TransportStop_default_instance_._instance,
-  &::OsmAnd::OBF::_TransportStopExit_default_instance_._instance,
-  &::OsmAnd::OBF::_TransportStopsTree_default_instance_._instance,
-  &::OsmAnd::OBF::_OsmAndTransportIndex_default_instance_._instance,
-  &::OsmAnd::OBF::_OsmAndPoiIndex_default_instance_._instance,
-  &::OsmAnd::OBF::_OsmAndPoiNameIndex_OsmAndPoiNameIndexData_default_instance_._instance,
-  &::OsmAnd::OBF::_OsmAndPoiNameIndex_default_instance_._instance,
-  &::OsmAnd::OBF::_OsmAndPoiNameIndexDataAtom_default_instance_._instance,
-  &::OsmAnd::OBF::_OsmAndCategoryTable_default_instance_._instance,
-  &::OsmAnd::OBF::_OsmAndSubtypesTable_default_instance_._instance,
-  &::OsmAnd::OBF::_OsmAndPoiSubtype_default_instance_._instance,
-  &::OsmAnd::OBF::_OsmAndPoiTagGroup_default_instance_._instance,
-  &::OsmAnd::OBF::_OsmAndPoiTagGroups_default_instance_._instance,
-  &::OsmAnd::OBF::_OsmAndPoiBox_default_instance_._instance,
-  &::OsmAnd::OBF::_OsmAndPoiCategories_default_instance_._instance,
-  &::OsmAnd::OBF::_OsmAndPoiBoxData_default_instance_._instance,
-  &::OsmAnd::OBF::_OsmAndPoiBoxDataAtom_default_instance_._instance,
-  &::OsmAnd::OBF::_IdTable_default_instance_._instance,
-  &::OsmAnd::OBF::_RestrictionData_default_instance_._instance,
-  &::OsmAnd::OBF::_RouteData_default_instance_._instance,
-  &::OsmAnd::OBF::_OsmAndRoutingIndex_RouteEncodingRule_default_instance_._instance,
-  &::OsmAnd::OBF::_OsmAndRoutingIndex_RouteDataBox_default_instance_._instance,
-  &::OsmAnd::OBF::_OsmAndRoutingIndex_RouteDataBlock_default_instance_._instance,
-  &::OsmAnd::OBF::_OsmAndRoutingIndex_default_instance_._instance,
-  &::OsmAnd::OBF::_OsmAndHHRoutingIndex_HHRoutePointsBox_default_instance_._instance,
-  &::OsmAnd::OBF::_OsmAndHHRoutingIndex_HHRouteNetworkPoint_default_instance_._instance,
-  &::OsmAnd::OBF::_OsmAndHHRoutingIndex_HHRouteBlockSegments_default_instance_._instance,
-  &::OsmAnd::OBF::_OsmAndHHRoutingIndex_HHRoutePointSegments_default_instance_._instance,
-  &::OsmAnd::OBF::_OsmAndHHRoutingIndex_default_instance_._instance,
-  &::OsmAnd::OBF::_OsmAndOwner_default_instance_._instance,
-};
-
-const char descriptor_table_protodef_OBF_2eproto[] PROTOBUF_SECTION_VARIABLE(protodesc_cold) =
-  "\n\tOBF.proto\022\nOsmAnd.OBF\"\263\003\n\017OsmAndStruct"
-  "ure\022\017\n\007version\030\001 \002(\r\022\023\n\013dateCreated\030\022 \002("
-  "\003\022&\n\005owner\030! \001(\0132\027.OsmAnd.OBF.OsmAndOwne"
-  "r\0224\n\014addressIndex\030\007 \003(\0132\036.OsmAnd.OBF.Osm"
-  "AndAddressIndex\0228\n\016transportIndex\030\004 \003(\0132"
-  " .OsmAnd.OBF.OsmAndTransportIndex\022,\n\010poi"
-  "Index\030\010 \003(\0132\032.OsmAnd.OBF.OsmAndPoiIndex\022"
-  ",\n\010mapIndex\030\006 \003(\0132\032.OsmAnd.OBF.OsmAndMap"
-  "Index\0224\n\014routingIndex\030\t \003(\0132\036.OsmAnd.OBF"
-  ".OsmAndRoutingIndex\0228\n\016hhRoutingIndex\030\n "
-  "\003(\0132 .OsmAnd.OBF.OsmAndHHRoutingIndex\022\026\n"
-  "\016versionConfirm\030  \002(\r\"I\n\rOsmAndTileBox\022\014"
-  "\n\004left\030\001 \002(\r\022\r\n\005right\030\002 \002(\r\022\013\n\003top\030\003 \002(\r"
-  "\022\016\n\006bottom\030\004 \002(\r\"\030\n\013StringTable\022\t\n\001s\030\001 \003"
-  "(\t\"q\n\022IndexedStringTable\022\016\n\006prefix\030\001 \001(\t"
-  "\022\013\n\003key\030\003 \003(\t\022\013\n\003val\030\004 \003(\007\0221\n\tsubtables\030"
-  "\005 \003(\0132\036.OsmAnd.OBF.IndexedStringTable\"\337\004"
-  "\n\016OsmAndMapIndex\022\014\n\004name\030\002 \002(\t\0229\n\005rules\030"
-  "\004 \003(\0132*.OsmAnd.OBF.OsmAndMapIndex.MapEnc"
-  "odingRule\0227\n\006levels\030\005 \003(\0132\'.OsmAnd.OBF.O"
-  "smAndMapIndex.MapRootLevel\032X\n\017MapEncodin"
-  "gRule\022\013\n\003tag\030\003 \002(\t\022\r\n\005value\030\005 \001(\t\022\n\n\002id\030"
-  "\007 \001(\r\022\017\n\007minZoom\030\t \001(\r\022\014\n\004type\030\n \001(\r\032\312\001\n"
-  "\014MapRootLevel\022\017\n\007maxZoom\030\001 \002(\005\022\017\n\007minZoo"
-  "m\030\002 \002(\005\022\014\n\004left\030\003 \002(\005\022\r\n\005right\030\004 \002(\005\022\013\n\003"
-  "top\030\005 \002(\005\022\016\n\006bottom\030\006 \002(\005\0224\n\005boxes\030\007 \003(\013"
-  "2%.OsmAnd.OBF.OsmAndMapIndex.MapDataBox\022"
-  "(\n\006blocks\030\017 \003(\0132\030.OsmAnd.OBF.MapDataBloc"
-  "k\032\243\001\n\nMapDataBox\022\014\n\004left\030\001 \002(\021\022\r\n\005right\030"
-  "\002 \002(\021\022\013\n\003top\030\003 \002(\021\022\016\n\006bottom\030\004 \002(\021\022\026\n\016sh"
-  "iftToMapData\030\005 \001(\007\022\r\n\005ocean\030\006 \001(\010\0224\n\005box"
-  "es\030\007 \003(\0132%.OsmAnd.OBF.OsmAndMapIndex.Map"
-  "DataBox\"v\n\014MapDataBlock\022\016\n\006baseId\030\n \001(\004\022"
-  "(\n\013dataObjects\030\014 \003(\0132\023.OsmAnd.OBF.MapDat"
-  "a\022,\n\013stringTable\030\017 \001(\0132\027.OsmAnd.OBF.Stri"
-  "ngTable\"\320\001\n\007MapData\022\023\n\013coordinates\030\001 \001(\014"
-  "\022\027\n\017areaCoordinates\030\002 \001(\014\022\037\n\027polygonInne"
-  "rCoordinates\030\004 \003(\014\022\027\n\017additionalTypes\030\006 "
-  "\001(\014\022\r\n\005types\030\007 \002(\014\022\030\n\020labelcoordinates\030\010"
-  " \001(\014\022\023\n\013stringNames\030\n \001(\014\022\n\n\002id\030\014 \002(\022\022\023\n"
-  "\013rasterBytes\030\017 \001(\014\"\364\003\n\022OsmAndAddressInde"
-  "x\022\014\n\004name\030\001 \002(\t\022\017\n\007name_en\030\002 \001(\t\022-\n\nboun"
-  "daries\030\003 \001(\0132\031.OsmAnd.OBF.OsmAndTileBox\022"
-  "3\n\022attributeTagsTable\030\004 \001(\0132\027.OsmAnd.OBF"
-  ".StringTable\022:\n\006cities\030\006 \003(\0132*.OsmAnd.OB"
-  "F.OsmAndAddressIndex.CitiesIndex\0229\n\tname"
-  "Index\030\007 \001(\0132&.OsmAnd.OBF.OsmAndAddressNa"
-  "meIndexData\032\343\001\n\013CitiesIndex\022C\n\004type\030\002 \002("
-  "\01625.OsmAnd.OBF.OsmAndAddressIndex.Cities"
-  "Index.CitiesType\022%\n\006cities\030\005 \003(\0132\025.OsmAn"
-  "d.OBF.CityIndex\022*\n\006blocks\030\007 \003(\0132\032.OsmAnd"
-  ".OBF.CityBlockIndex\"<\n\nCitiesType\022\021\n\rCit"
-  "iesOrTowns\020\001\022\r\n\tPostcodes\020\002\022\014\n\010Villages\020"
-  "\003\"\376\001\n\032OsmAndAddressNameIndexData\022-\n\005tabl"
-  "e\030\004 \002(\0132\036.OsmAnd.OBF.IndexedStringTable\022"
-  "I\n\004atom\030\007 \003(\0132;.OsmAnd.OBF.OsmAndAddress"
-  "NameIndexData.AddressNameIndexData\032f\n\024Ad"
-  "dressNameIndexData\022\032\n\022suffixesDictionary"
-  "\030\002 \003(\t\0222\n\004atom\030\004 \003(\0132$.OsmAnd.OBF.Addres"
-  "sNameIndexDataAtom\"\316\001\n\030AddressNameIndexD"
-  "ataAtom\022\014\n\004name\030\001 \001(\t\022\016\n\006nameEn\030\002 \001(\t\022\014\n"
-  "\004type\030\003 \002(\r\022\026\n\016suffixesBitset\030\004 \003(\r\022\033\n\023s"
-  "uffixesBitsetIndex\030\010 \003(\r\022\023\n\013extraSuffix\030"
-  "\t \001(\t\022\024\n\014shiftToIndex\030\005 \003(\005\022\030\n\020shiftToCi"
-  "tyIndex\030\006 \003(\005\022\014\n\004xy16\030\007 \003(\r\"\302\001\n\tCityInde"
-  "x\022\021\n\tcity_type\030\001 \001(\r\022\014\n\004name\030\002 \002(\t\022\017\n\007na"
-  "me_en\030\003 \001(\t\022\n\n\002id\030\004 \001(\004\022\t\n\001x\030\005 \002(\r\022\t\n\001y\030"
-  "\006 \002(\r\022\027\n\017attributeTagIds\030\007 \003(\r\022\027\n\017attrib"
-  "uteValues\030\010 \003(\t\022\035\n\025shiftToCityBlockIndex"
-  "\030\n \001(\007\022\020\n\010boundary\030\014 \001(\014\"\202\001\n\016CityBlockIn"
-  "dex\022\030\n\020shiftToCityIndex\030\004 \001(\007\022,\n\tbuildin"
-  "gs\030\n \003(\0132\031.OsmAnd.OBF.BuildingIndex\022(\n\007s"
-  "treets\030\014 \003(\0132\027.OsmAnd.OBF.StreetIndex\"\345\001"
-  "\n\013StreetIndex\022\014\n\004name\030\001 \002(\t\022\017\n\007name_en\030\002"
-  " \001(\t\022\t\n\001x\030\003 \002(\021\022\t\n\001y\030\004 \002(\021\0225\n\rintersecti"
-  "ons\030\005 \003(\0132\036.OsmAnd.OBF.StreetIntersectio"
-  "n\022\n\n\002id\030\006 \001(\004\022\027\n\017attributeTagIds\030\007 \003(\r\022\027"
-  "\n\017attributeValues\030\010 \003(\t\022,\n\tbuildings\030\014 \003"
-  "(\0132\031.OsmAnd.OBF.BuildingIndex\"\221\001\n\022Street"
-  "Intersection\022\014\n\004name\030\002 \002(\t\022\017\n\007name_en\030\003 "
-  "\001(\t\022\024\n\014intersectedX\030\004 \002(\021\022\024\n\014intersected"
-  "Y\030\005 \002(\021\022\027\n\017attributeTagIds\030\007 \003(\r\022\027\n\017attr"
-  "ibuteValues\030\010 \003(\t\"\230\002\n\rBuildingIndex\022\014\n\004n"
-  "ame\030\001 \002(\t\022\017\n\007name_en\030\002 \001(\t\022\r\n\005name2\030\003 \001("
-  "\t\022\020\n\010name_en2\030\004 \001(\t\022\025\n\rinterpolation\030\005 \001"
-  "(\021\022\t\n\001x\030\007 \002(\021\022\t\n\001y\030\010 \002(\021\022\n\n\002x2\030\t \001(\021\022\n\n\002"
-  "y2\030\n \001(\021\022\n\n\002id\030\r \001(\004\022\020\n\010postcode\030\016 \001(\t\022\027"
-  "\n\017attributeTagIds\030\017 \003(\r\022\027\n\017attributeValu"
-  "es\030\020 \003(\t\022\030\n\020attributeTagIds2\030\021 \003(\r\022\030\n\020at"
-  "tributeValues2\030\022 \003(\t\"=\n\017TransportRoutes\022"
-  "*\n\006routes\030\006 \003(\0132\032.OsmAnd.OBF.TransportRo"
-  "ute\"\371\002\n\016TransportRoute\022\n\n\002id\030\001 \002(\004\022\014\n\004ty"
-  "pe\030\003 \001(\r\022\020\n\010operator\030\004 \001(\r\022\013\n\003ref\030\005 \001(\t\022"
-  "\014\n\004name\030\006 \001(\r\022\017\n\007name_en\030\007 \001(\r\022\020\n\010distan"
-  "ce\030\010 \001(\r\022\r\n\005color\030\t \001(\r\0223\n\013directStops\030\017"
-  " \003(\0132\036.OsmAnd.OBF.TransportRouteStop\0224\n\014"
-  "reverseStops\030\020 \003(\0132\036.OsmAnd.OBF.Transpor"
-  "tRouteStop\022\020\n\010geometry\030\021 \001(\014\0228\n\014schedule"
-  "Trip\030\022 \003(\0132\".OsmAnd.OBF.TransportRouteSc"
-  "hedule\022\027\n\017attributeTagIds\030\023 \003(\r\022\036\n\026attri"
-  "buteTextTagValues\030\024 \003(\014\"Q\n\031IncompleteTra"
-  "nsportRoutes\0224\n\006routes\030\006 \003(\0132$.OsmAnd.OB"
-  "F.IncompleteTransportRoute\"{\n\030Incomplete"
-  "TransportRoute\022\n\n\002id\030\001 \002(\004\022\014\n\004type\030\003 \001(\r"
-  "\022\020\n\010operator\030\004 \001(\r\022\013\n\003ref\030\005 \001(\r\022\020\n\010route"
-  "Ref\030\007 \002(\r\022\024\n\014missingStops\030\010 \003(\r\"\244\001\n\026Tran"
-  "sportRouteSchedule\022\030\n\020avgStopIntervals\030\001"
-  " \001(\014\022\030\n\020avgWaitIntervals\030\002 \001(\014\022\025\n\rtripIn"
-  "tervals\030\003 \001(\014\022\?\n\nexceptions\030\010 \003(\0132+.OsmA"
-  "nd.OBF.TransportRouteScheduleException\"\313"
-  "\001\n\037TransportRouteScheduleException\022\023\n\013tr"
-  "ipIndexes\030\001 \003(\r\022\023\n\013stopIndexes\030\002 \003(\r\022\021\n\t"
-  "available\030\003 \001(\010\022\024\n\014delayArrival\030\005 \003(\r\022\031\n"
-  "\021deltaWaitInterval\030\006 \003(\005\022\034\n\024dayOfWeekRes"
-  "triction\030\007 \003(\r\022\034\n\024dayOfYearRestriction\030\010"
-  " \003(\r\"k\n\022TransportRouteStop\022\n\n\002id\030\001 \002(\022\022\n"
-  "\n\002dx\030\002 \002(\021\022\n\n\002dy\030\003 \002(\021\022\014\n\004name\030\006 \002(\r\022\017\n\007"
-  "name_en\030\007 \001(\r\022\022\n\ntravelTime\030\010 \001(\r\"\332\001\n\rTr"
-  "ansportStop\022\n\n\002dx\030\001 \002(\021\022\n\n\002dy\030\002 \002(\021\022\n\n\002i"
-  "d\030\005 \002(\022\022\014\n\004name\030\006 \002(\r\022\017\n\007name_en\030\007 \001(\r\022\033"
-  "\n\023additionalNamePairs\030\010 \001(\014\022,\n\005exits\030\t \003"
-  "(\0132\035.OsmAnd.OBF.TransportStopExit\022\016\n\006rou"
-  "tes\030\020 \003(\r\022\030\n\020deletedRoutesIds\030\024 \003(\004\022\021\n\tr"
-  "outesIds\030\026 \003(\004\"8\n\021TransportStopExit\022\n\n\002d"
-  "x\030\001 \002(\021\022\n\n\002dy\030\002 \002(\021\022\013\n\003ref\030\003 \002(\r\"\272\001\n\022Tra"
-  "nsportStopsTree\022\014\n\004left\030\001 \002(\021\022\r\n\005right\030\002"
-  " \002(\021\022\013\n\003top\030\003 \002(\021\022\016\n\006bottom\030\004 \002(\021\0220\n\010sub"
-  "trees\030\007 \003(\0132\036.OsmAnd.OBF.TransportStopsT"
-  "ree\022(\n\005leafs\030\010 \003(\0132\031.OsmAnd.OBF.Transpor"
-  "tStop\022\016\n\006baseId\030\020 \001(\004\"\357\001\n\024OsmAndTranspor"
-  "tIndex\022\014\n\004name\030\001 \001(\t\022+\n\006routes\030\003 \001(\0132\033.O"
-  "smAnd.OBF.TransportRoutes\022-\n\005stops\030\006 \001(\013"
-  "2\036.OsmAnd.OBF.TransportStopsTree\022\?\n\020inco"
-  "mpleteRoutes\030\010 \001(\0132%.OsmAnd.OBF.Incomple"
-  "teTransportRoutes\022,\n\013stringTable\030\t \002(\0132\027"
-  ".OsmAnd.OBF.StringTable\"\312\002\n\016OsmAndPoiInd"
-  "ex\022\014\n\004name\030\001 \002(\t\022-\n\nboundaries\030\002 \002(\0132\031.O"
-  "smAnd.OBF.OsmAndTileBox\0228\n\017categoriesTab"
-  "le\030\003 \003(\0132\037.OsmAnd.OBF.OsmAndCategoryTabl"
-  "e\0221\n\tnameIndex\030\004 \001(\0132\036.OsmAnd.OBF.OsmAnd"
-  "PoiNameIndex\0226\n\rsubtypesTable\030\005 \001(\0132\037.Os"
-  "mAnd.OBF.OsmAndSubtypesTable\022\'\n\005boxes\030\006 "
-  "\003(\0132\030.OsmAnd.OBF.OsmAndPoiBox\022-\n\007poiData"
-  "\030\t \003(\0132\034.OsmAnd.OBF.OsmAndPoiBoxData\"\230\002\n"
-  "\022OsmAndPoiNameIndex\022-\n\005table\030\003 \002(\0132\036.Osm"
-  "And.OBF.IndexedStringTable\022C\n\004data\030\005 \003(\013"
-  "25.OsmAnd.OBF.OsmAndPoiNameIndex.OsmAndP"
-  "oiNameIndexData\032\215\001\n\026OsmAndPoiNameIndexDa"
-  "ta\022\032\n\022suffixesDictionary\030\002 \003(\t\022 \n\030suffix"
-  "esCommonDictionary\030\004 \003(\t\0225\n\005atoms\030\003 \003(\0132"
-  "&.OsmAnd.OBF.OsmAndPoiNameIndexDataAtom\""
-  "\262\001\n\032OsmAndPoiNameIndexDataAtom\022\014\n\004zoom\030\002"
-  " \001(\r\022\t\n\001x\030\003 \001(\r\022\t\n\001y\030\004 \001(\r\022\026\n\016suffixesBi"
-  "tset\030\006 \003(\r\022\033\n\023suffixesBitsetIndex\030\005 \003(\r\022"
-  "\023\n\013extraSuffix\030\007 \001(\t\022\025\n\rpoiIndInBlock\030\t "
-  "\003(\r\022\017\n\007shiftTo\030\016 \001(\007\"e\n\023OsmAndCategoryTa"
-  "ble\022\020\n\010category\030\001 \002(\t\022\021\n\tfrequency\030\002 \001(\r"
-  "\022\025\n\rsubcategories\030\003 \003(\t\022\022\n\nsubcatfreq\030\004 "
-  "\003(\r\"E\n\023OsmAndSubtypesTable\022.\n\010subtypes\030\004"
-  " \003(\0132\034.OsmAnd.OBF.OsmAndPoiSubtype\"\240\001\n\020O"
-  "smAndPoiSubtype\022\014\n\004name\030\001 \002(\t\022\017\n\007tagname"
-  "\030\002 \001(\t\022\016\n\006isText\030\003 \002(\010\022\021\n\tfrequency\030\005 \001("
-  "\r\022\031\n\021subtypeValuesSize\030\006 \001(\r\022\031\n\021subtypeV"
-  "aluesFreq\030\007 \003(\r\022\024\n\014subtypeValue\030\010 \003(\t\"2\n"
-  "\021OsmAndPoiTagGroup\022\n\n\002id\030\001 \002(\r\022\021\n\ttagVal"
-  "ues\030\005 \003(\t\"T\n\022OsmAndPoiTagGroups\022\017\n\003ids\030\002"
-  " \003(\rB\002\020\001\022-\n\006groups\030\005 \003(\0132\035.OsmAnd.OBF.Os"
-  "mAndPoiTagGroup\"\340\001\n\014OsmAndPoiBox\022\014\n\004zoom"
-  "\030\001 \002(\r\022\014\n\004left\030\002 \002(\021\022\013\n\003top\030\003 \002(\021\0223\n\ncat"
-  "egories\030\004 \001(\0132\037.OsmAnd.OBF.OsmAndPoiCate"
-  "gories\0221\n\ttagGroups\030\010 \001(\0132\036.OsmAnd.OBF.O"
-  "smAndPoiTagGroups\022*\n\010subBoxes\030\n \003(\0132\030.Os"
-  "mAnd.OBF.OsmAndPoiBox\022\023\n\013shiftToData\030\016 \001"
-  "(\007\"@\n\023OsmAndPoiCategories\022\022\n\ncategories\030"
-  "\003 \003(\r\022\025\n\rsubcategories\030\005 \003(\r\"i\n\020OsmAndPo"
-  "iBoxData\022\014\n\004zoom\030\001 \001(\r\022\t\n\001x\030\002 \001(\r\022\t\n\001y\030\003"
-  " \001(\r\0221\n\007poiData\030\005 \003(\0132 .OsmAnd.OBF.OsmAn"
-  "dPoiBoxDataAtom\"\234\002\n\024OsmAndPoiBoxDataAtom"
-  "\022\n\n\002dx\030\002 \002(\021\022\n\n\002dy\030\003 \002(\021\022\022\n\ncategories\030\004"
-  " \003(\r\022\025\n\rsubcategories\030\005 \003(\r\022\014\n\004name\030\006 \001("
-  "\t\022\016\n\006nameEn\030\007 \001(\t\022\n\n\002id\030\010 \001(\004\022\024\n\014opening"
-  "Hours\030\n \001(\t\022\014\n\004site\030\013 \001(\t\022\r\n\005phone\030\014 \001(\t"
-  "\022\014\n\004note\030\r \001(\t\022\026\n\016textCategories\030\016 \003(\r\022\022"
-  "\n\ntextValues\030\017 \003(\t\022\023\n\013precisionXY\030\020 \001(\005\022"
-  "\025\n\ttagGroups\030\021 \003(\rB\002\020\001\"\032\n\007IdTable\022\017\n\007rou"
-  "teId\030\001 \003(\022\"F\n\017RestrictionData\022\014\n\004type\030\001 "
-  "\002(\005\022\014\n\004from\030\002 \002(\005\022\n\n\002to\030\003 \002(\005\022\013\n\003via\030\004 \001"
-  "(\005\"x\n\tRouteData\022\016\n\006points\030\001 \002(\014\022\022\n\npoint"
-  "Types\030\004 \001(\014\022\022\n\npointNames\030\005 \001(\014\022\r\n\005types"
-  "\030\007 \002(\014\022\017\n\007routeId\030\014 \002(\005\022\023\n\013stringNames\030\016"
-  " \001(\014\"\304\005\n\022OsmAndRoutingIndex\022\014\n\004name\030\001 \002("
-  "\t\022\?\n\005rules\030\002 \003(\01320.OsmAnd.OBF.OsmAndRout"
-  "ingIndex.RouteEncodingRule\022>\n\trootBoxes\030"
-  "\003 \003(\0132+.OsmAnd.OBF.OsmAndRoutingIndex.Ro"
-  "uteDataBox\022A\n\014basemapBoxes\030\004 \003(\0132+.OsmAn"
-  "d.OBF.OsmAndRoutingIndex.RouteDataBox\022=\n"
-  "\006blocks\030\005 \003(\0132-.OsmAnd.OBF.OsmAndRouting"
-  "Index.RouteDataBlock\032;\n\021RouteEncodingRul"
-  "e\022\013\n\003tag\030\003 \002(\t\022\r\n\005value\030\005 \002(\t\022\n\n\002id\030\007 \001("
-  "\r\032\231\001\n\014RouteDataBox\022\014\n\004left\030\001 \002(\021\022\r\n\005righ"
-  "t\030\002 \002(\021\022\013\n\003top\030\003 \002(\021\022\016\n\006bottom\030\004 \002(\021\022\023\n\013"
-  "shiftToData\030\005 \001(\007\022:\n\005boxes\030\007 \003(\0132+.OsmAn"
-  "d.OBF.OsmAndRoutingIndex.RouteDataBox\032\303\001"
-  "\n\016RouteDataBlock\022$\n\007idTable\030\005 \001(\0132\023.OsmA"
-  "nd.OBF.IdTable\022*\n\013dataObjects\030\006 \003(\0132\025.Os"
-  "mAnd.OBF.RouteData\0221\n\014restrictions\030\007 \003(\013"
-  "2\033.OsmAnd.OBF.RestrictionData\022,\n\013stringT"
-  "able\030\010 \001(\0132\027.OsmAnd.OBF.StringTable\"\231\010\n\024"
-  "OsmAndHHRoutingIndex\022\017\n\007edition\030\001 \002(\003\022\017\n"
-  "\007profile\030\002 \002(\t\022\025\n\rprofileParams\030\003 \003(\t\022/\n"
-  "\016tagValuesTable\030\004 \001(\0132\027.OsmAnd.OBF.Strin"
-  "gTable\022E\n\npointBoxes\030\005 \002(\01321.OsmAnd.OBF."
-  "OsmAndHHRoutingIndex.HHRoutePointsBox\022L\n"
-  "\rpointSegments\030\006 \003(\01325.OsmAnd.OBF.OsmAnd"
-  "HHRoutingIndex.HHRouteBlockSegments\032\324\001\n\020"
-  "HHRoutePointsBox\022\014\n\004left\030\002 \002(\021\022\r\n\005right\030"
-  "\003 \002(\021\022\013\n\003top\030\004 \002(\021\022\016\n\006bottom\030\005 \002(\021\022@\n\005bo"
-  "xes\030\006 \003(\01321.OsmAnd.OBF.OsmAndHHRoutingIn"
-  "dex.HHRoutePointsBox\022D\n\006points\030\007 \003(\01324.O"
-  "smAnd.OBF.OsmAndHHRoutingIndex.HHRouteNe"
-  "tworkPoint\032\366\001\n\023HHRouteNetworkPoint\022\n\n\002id"
-  "\030\001 \002(\005\022\n\n\002dx\030\002 \002(\021\022\n\n\002dy\030\003 \002(\021\022\020\n\010global"
-  "Id\030\004 \002(\005\022\016\n\006roadId\030\005 \002(\003\022\031\n\021roadStartEnd"
-  "Index\030\006 \002(\005\022\021\n\tclusterId\030\007 \001(\005\022\023\n\013dualPo"
-  "intId\030\010 \001(\005\022\025\n\rdualClusterId\030\t \001(\005\022\022\n\npr"
-  "ofileIds\030\n \003(\005\022\022\n\npartialInd\030\013 \001(\005\022\027\n\013ta"
-  "gValueIds\030\014 \003(\005B\002\020\001\032\360\001\n\024HHRouteBlockSegm"
-  "ents\022\024\n\014idRangeStart\030\001 \002(\005\022\025\n\ridRangeLen"
-  "gth\030\002 \002(\005\022\021\n\tprofileId\030\003 \001(\005\022J\n\013innerBlo"
-  "cks\030\006 \003(\01325.OsmAnd.OBF.OsmAndHHRoutingIn"
-  "dex.HHRouteBlockSegments\022L\n\rpointSegment"
-  "s\030\004 \003(\01325.OsmAnd.OBF.OsmAndHHRoutingInde"
-  "x.HHRoutePointSegments\032\?\n\024HHRoutePointSe"
-  "gments\022\022\n\nsegmentsIn\030\002 \002(\014\022\023\n\013segmentsOu"
-  "t\030\003 \002(\014\"T\n\013OsmAndOwner\022\014\n\004name\030\001 \002(\t\022\020\n\010"
-  "resource\030\002 \001(\t\022\023\n\013description\030\003 \001(\t\022\020\n\010p"
-  "luginid\030\004 \001(\tB\036\n\021net.osmand.binaryB\tOsma"
-  "ndOdb"
-  ;
-static ::_pbi::once_flag descriptor_table_OBF_2eproto_once;
-const ::_pbi::DescriptorTable descriptor_table_OBF_2eproto = {
-    false, false, 9485, descriptor_table_protodef_OBF_2eproto,
-    "OBF.proto",
-    &descriptor_table_OBF_2eproto_once, nullptr, 0, 57,
-    schemas, file_default_instances, TableStruct_OBF_2eproto::offsets,
-    file_level_metadata_OBF_2eproto, file_level_enum_descriptors_OBF_2eproto,
-    file_level_service_descriptors_OBF_2eproto,
-};
-PROTOBUF_ATTRIBUTE_WEAK const ::_pbi::DescriptorTable* descriptor_table_OBF_2eproto_getter() {
-  return &descriptor_table_OBF_2eproto;
-}
-
-// Force running AddDescriptors() at dynamic initialization time.
-PROTOBUF_ATTRIBUTE_INIT_PRIORITY2 static ::_pbi::AddDescriptorsRunner dynamic_init_dummy_OBF_2eproto(&descriptor_table_OBF_2eproto);
 namespace OsmAnd {
 namespace OBF {
-const ::PROTOBUF_NAMESPACE_ID::EnumDescriptor* OsmAndAddressIndex_CitiesIndex_CitiesType_descriptor() {
-  ::PROTOBUF_NAMESPACE_ID::internal::AssignDescriptors(&descriptor_table_OBF_2eproto);
-  return file_level_enum_descriptors_OBF_2eproto[0];
-}
 bool OsmAndAddressIndex_CitiesIndex_CitiesType_IsValid(int value) {
   switch (value) {
     case 1:
@@ -2418,6 +1080,50 @@ bool OsmAndAddressIndex_CitiesIndex_CitiesType_IsValid(int value) {
   }
 }
 
+static ::PROTOBUF_NAMESPACE_ID::internal::ExplicitlyConstructed<std::string> OsmAndAddressIndex_CitiesIndex_CitiesType_strings[3] = {};
+
+static const char OsmAndAddressIndex_CitiesIndex_CitiesType_names[] =
+  "CitiesOrTowns"
+  "Postcodes"
+  "Villages";
+
+static const ::PROTOBUF_NAMESPACE_ID::internal::EnumEntry OsmAndAddressIndex_CitiesIndex_CitiesType_entries[] = {
+  { {OsmAndAddressIndex_CitiesIndex_CitiesType_names + 0, 13}, 1 },
+  { {OsmAndAddressIndex_CitiesIndex_CitiesType_names + 13, 9}, 2 },
+  { {OsmAndAddressIndex_CitiesIndex_CitiesType_names + 22, 8}, 3 },
+};
+
+static const int OsmAndAddressIndex_CitiesIndex_CitiesType_entries_by_number[] = {
+  0, // 1 -> CitiesOrTowns
+  1, // 2 -> Postcodes
+  2, // 3 -> Villages
+};
+
+const std::string& OsmAndAddressIndex_CitiesIndex_CitiesType_Name(
+    OsmAndAddressIndex_CitiesIndex_CitiesType value) {
+  static const bool dummy =
+      ::PROTOBUF_NAMESPACE_ID::internal::InitializeEnumStrings(
+          OsmAndAddressIndex_CitiesIndex_CitiesType_entries,
+          OsmAndAddressIndex_CitiesIndex_CitiesType_entries_by_number,
+          3, OsmAndAddressIndex_CitiesIndex_CitiesType_strings);
+  (void) dummy;
+  int idx = ::PROTOBUF_NAMESPACE_ID::internal::LookUpEnumName(
+      OsmAndAddressIndex_CitiesIndex_CitiesType_entries,
+      OsmAndAddressIndex_CitiesIndex_CitiesType_entries_by_number,
+      3, value);
+  return idx == -1 ? ::PROTOBUF_NAMESPACE_ID::internal::GetEmptyString() :
+                     OsmAndAddressIndex_CitiesIndex_CitiesType_strings[idx].get();
+}
+bool OsmAndAddressIndex_CitiesIndex_CitiesType_Parse(
+    ::PROTOBUF_NAMESPACE_ID::ConstStringParam name, OsmAndAddressIndex_CitiesIndex_CitiesType* value) {
+  int int_value;
+  bool success = ::PROTOBUF_NAMESPACE_ID::internal::LookUpEnumValue(
+      OsmAndAddressIndex_CitiesIndex_CitiesType_entries, 3, name, &int_value);
+  if (success) {
+    *value = static_cast<OsmAndAddressIndex_CitiesIndex_CitiesType>(int_value);
+  }
+  return success;
+}
 #if (__cplusplus < 201703) && (!defined(_MSC_VER) || (_MSC_VER >= 1900 && _MSC_VER < 1912))
 constexpr OsmAndAddressIndex_CitiesIndex_CitiesType OsmAndAddressIndex_CitiesIndex::CitiesOrTowns;
 constexpr OsmAndAddressIndex_CitiesIndex_CitiesType OsmAndAddressIndex_CitiesIndex::Postcodes;
@@ -2456,12 +1162,12 @@ OsmAndStructure::_Internal::owner(const OsmAndStructure* msg) {
 }
 OsmAndStructure::OsmAndStructure(::PROTOBUF_NAMESPACE_ID::Arena* arena,
                          bool is_message_owned)
-  : ::PROTOBUF_NAMESPACE_ID::Message(arena, is_message_owned) {
+  : ::PROTOBUF_NAMESPACE_ID::MessageLite(arena, is_message_owned) {
   SharedCtor(arena, is_message_owned);
   // @@protoc_insertion_point(arena_constructor:OsmAnd.OBF.OsmAndStructure)
 }
 OsmAndStructure::OsmAndStructure(const OsmAndStructure& from)
-  : ::PROTOBUF_NAMESPACE_ID::Message() {
+  : ::PROTOBUF_NAMESPACE_ID::MessageLite() {
   OsmAndStructure* const _this = this; (void)_this;
   new (&_impl_) Impl_{
       decltype(_impl_._has_bits_){from._impl_._has_bits_}
@@ -2477,7 +1183,7 @@ OsmAndStructure::OsmAndStructure(const OsmAndStructure& from)
     , decltype(_impl_.versionconfirm_){}
     , decltype(_impl_.datecreated_){}};
 
-  _internal_metadata_.MergeFrom<::PROTOBUF_NAMESPACE_ID::UnknownFieldSet>(from._internal_metadata_);
+  _internal_metadata_.MergeFrom<std::string>(from._internal_metadata_);
   if (from._internal_has_owner()) {
     _this->_impl_.owner_ = new ::OsmAnd::OBF::OsmAndOwner(*from._impl_.owner_);
   }
@@ -2509,7 +1215,7 @@ inline void OsmAndStructure::SharedCtor(
 
 OsmAndStructure::~OsmAndStructure() {
   // @@protoc_insertion_point(destructor:OsmAnd.OBF.OsmAndStructure)
-  if (auto *arena = _internal_metadata_.DeleteReturnArena<::PROTOBUF_NAMESPACE_ID::UnknownFieldSet>()) {
+  if (auto *arena = _internal_metadata_.DeleteReturnArena<std::string>()) {
   (void)arena;
     return;
   }
@@ -2554,7 +1260,7 @@ void OsmAndStructure::Clear() {
         reinterpret_cast<char*>(&_impl_.version_)) + sizeof(_impl_.datecreated_));
   }
   _impl_._has_bits_.Clear();
-  _internal_metadata_.Clear<::PROTOBUF_NAMESPACE_ID::UnknownFieldSet>();
+  _internal_metadata_.Clear<std::string>();
 }
 
 const char* OsmAndStructure::_InternalParse(const char* ptr, ::_pbi::ParseContext* ctx) {
@@ -2688,7 +1394,7 @@ const char* OsmAndStructure::_InternalParse(const char* ptr, ::_pbi::ParseContex
     }
     ptr = UnknownFieldParse(
         tag,
-        _internal_metadata_.mutable_unknown_fields<::PROTOBUF_NAMESPACE_ID::UnknownFieldSet>(),
+        _internal_metadata_.mutable_unknown_fields<std::string>(),
         ptr, ctx);
     CHK_(ptr != nullptr);
   }  // while
@@ -2782,8 +1488,8 @@ uint8_t* OsmAndStructure::_InternalSerialize(
   }
 
   if (PROTOBUF_PREDICT_FALSE(_internal_metadata_.have_unknown_fields())) {
-    target = ::_pbi::WireFormat::InternalSerializeUnknownFieldsToArray(
-        _internal_metadata_.unknown_fields<::PROTOBUF_NAMESPACE_ID::UnknownFieldSet>(::PROTOBUF_NAMESPACE_ID::UnknownFieldSet::default_instance), target, stream);
+    target = stream->WriteRaw(_internal_metadata_.unknown_fields<std::string>(::PROTOBUF_NAMESPACE_ID::internal::GetEmptyString).data(),
+        static_cast<int>(_internal_metadata_.unknown_fields<std::string>(::PROTOBUF_NAMESPACE_ID::internal::GetEmptyString).size()), target);
   }
   // @@protoc_insertion_point(serialize_to_array_end:OsmAnd.OBF.OsmAndStructure)
   return target;
@@ -2889,19 +1595,22 @@ size_t OsmAndStructure::ByteSizeLong() const {
         *_impl_.owner_);
   }
 
-  return MaybeComputeUnknownFieldsSize(total_size, &_impl_._cached_size_);
+  if (PROTOBUF_PREDICT_FALSE(_internal_metadata_.have_unknown_fields())) {
+    total_size += _internal_metadata_.unknown_fields<std::string>(::PROTOBUF_NAMESPACE_ID::internal::GetEmptyString).size();
+  }
+  int cached_size = ::_pbi::ToCachedSize(total_size);
+  SetCachedSize(cached_size);
+  return total_size;
 }
 
-const ::PROTOBUF_NAMESPACE_ID::Message::ClassData OsmAndStructure::_class_data_ = {
-    ::PROTOBUF_NAMESPACE_ID::Message::CopyWithSourceCheck,
-    OsmAndStructure::MergeImpl
-};
-const ::PROTOBUF_NAMESPACE_ID::Message::ClassData*OsmAndStructure::GetClassData() const { return &_class_data_; }
+void OsmAndStructure::CheckTypeAndMergeFrom(
+    const ::PROTOBUF_NAMESPACE_ID::MessageLite& from) {
+  MergeFrom(*::_pbi::DownCast<const OsmAndStructure*>(
+      &from));
+}
 
-
-void OsmAndStructure::MergeImpl(::PROTOBUF_NAMESPACE_ID::Message& to_msg, const ::PROTOBUF_NAMESPACE_ID::Message& from_msg) {
-  auto* const _this = static_cast<OsmAndStructure*>(&to_msg);
-  auto& from = static_cast<const OsmAndStructure&>(from_msg);
+void OsmAndStructure::MergeFrom(const OsmAndStructure& from) {
+  OsmAndStructure* const _this = this;
   // @@protoc_insertion_point(class_specific_merge_from_start:OsmAnd.OBF.OsmAndStructure)
   GOOGLE_DCHECK_NE(&from, _this);
   uint32_t cached_has_bits = 0;
@@ -2930,7 +1639,7 @@ void OsmAndStructure::MergeImpl(::PROTOBUF_NAMESPACE_ID::Message& to_msg, const 
     }
     _this->_impl_._has_bits_[0] |= cached_has_bits;
   }
-  _this->_internal_metadata_.MergeFrom<::PROTOBUF_NAMESPACE_ID::UnknownFieldSet>(from._internal_metadata_);
+  _this->_internal_metadata_.MergeFrom<std::string>(from._internal_metadata_);
 }
 
 void OsmAndStructure::CopyFrom(const OsmAndStructure& from) {
@@ -2978,11 +1687,10 @@ void OsmAndStructure::InternalSwap(OsmAndStructure* other) {
           reinterpret_cast<char*>(&other->_impl_.owner_));
 }
 
-::PROTOBUF_NAMESPACE_ID::Metadata OsmAndStructure::GetMetadata() const {
-  return ::_pbi::AssignDescriptors(
-      &descriptor_table_OBF_2eproto_getter, &descriptor_table_OBF_2eproto_once,
-      file_level_metadata_OBF_2eproto[0]);
+std::string OsmAndStructure::GetTypeName() const {
+  return "OsmAnd.OBF.OsmAndStructure";
 }
+
 
 // ===================================================================
 
@@ -3008,12 +1716,12 @@ class OsmAndTileBox::_Internal {
 
 OsmAndTileBox::OsmAndTileBox(::PROTOBUF_NAMESPACE_ID::Arena* arena,
                          bool is_message_owned)
-  : ::PROTOBUF_NAMESPACE_ID::Message(arena, is_message_owned) {
+  : ::PROTOBUF_NAMESPACE_ID::MessageLite(arena, is_message_owned) {
   SharedCtor(arena, is_message_owned);
   // @@protoc_insertion_point(arena_constructor:OsmAnd.OBF.OsmAndTileBox)
 }
 OsmAndTileBox::OsmAndTileBox(const OsmAndTileBox& from)
-  : ::PROTOBUF_NAMESPACE_ID::Message() {
+  : ::PROTOBUF_NAMESPACE_ID::MessageLite() {
   OsmAndTileBox* const _this = this; (void)_this;
   new (&_impl_) Impl_{
       decltype(_impl_._has_bits_){from._impl_._has_bits_}
@@ -3023,7 +1731,7 @@ OsmAndTileBox::OsmAndTileBox(const OsmAndTileBox& from)
     , decltype(_impl_.top_){}
     , decltype(_impl_.bottom_){}};
 
-  _internal_metadata_.MergeFrom<::PROTOBUF_NAMESPACE_ID::UnknownFieldSet>(from._internal_metadata_);
+  _internal_metadata_.MergeFrom<std::string>(from._internal_metadata_);
   ::memcpy(&_impl_.left_, &from._impl_.left_,
     static_cast<size_t>(reinterpret_cast<char*>(&_impl_.bottom_) -
     reinterpret_cast<char*>(&_impl_.left_)) + sizeof(_impl_.bottom_));
@@ -3046,7 +1754,7 @@ inline void OsmAndTileBox::SharedCtor(
 
 OsmAndTileBox::~OsmAndTileBox() {
   // @@protoc_insertion_point(destructor:OsmAnd.OBF.OsmAndTileBox)
-  if (auto *arena = _internal_metadata_.DeleteReturnArena<::PROTOBUF_NAMESPACE_ID::UnknownFieldSet>()) {
+  if (auto *arena = _internal_metadata_.DeleteReturnArena<std::string>()) {
   (void)arena;
     return;
   }
@@ -3074,7 +1782,7 @@ void OsmAndTileBox::Clear() {
         reinterpret_cast<char*>(&_impl_.left_)) + sizeof(_impl_.bottom_));
   }
   _impl_._has_bits_.Clear();
-  _internal_metadata_.Clear<::PROTOBUF_NAMESPACE_ID::UnknownFieldSet>();
+  _internal_metadata_.Clear<std::string>();
 }
 
 const char* OsmAndTileBox::_InternalParse(const char* ptr, ::_pbi::ParseContext* ctx) {
@@ -3131,7 +1839,7 @@ const char* OsmAndTileBox::_InternalParse(const char* ptr, ::_pbi::ParseContext*
     }
     ptr = UnknownFieldParse(
         tag,
-        _internal_metadata_.mutable_unknown_fields<::PROTOBUF_NAMESPACE_ID::UnknownFieldSet>(),
+        _internal_metadata_.mutable_unknown_fields<std::string>(),
         ptr, ctx);
     CHK_(ptr != nullptr);
   }  // while
@@ -3176,8 +1884,8 @@ uint8_t* OsmAndTileBox::_InternalSerialize(
   }
 
   if (PROTOBUF_PREDICT_FALSE(_internal_metadata_.have_unknown_fields())) {
-    target = ::_pbi::WireFormat::InternalSerializeUnknownFieldsToArray(
-        _internal_metadata_.unknown_fields<::PROTOBUF_NAMESPACE_ID::UnknownFieldSet>(::PROTOBUF_NAMESPACE_ID::UnknownFieldSet::default_instance), target, stream);
+    target = stream->WriteRaw(_internal_metadata_.unknown_fields<std::string>(::PROTOBUF_NAMESPACE_ID::internal::GetEmptyString).data(),
+        static_cast<int>(_internal_metadata_.unknown_fields<std::string>(::PROTOBUF_NAMESPACE_ID::internal::GetEmptyString).size()), target);
   }
   // @@protoc_insertion_point(serialize_to_array_end:OsmAnd.OBF.OsmAndTileBox)
   return target;
@@ -3233,19 +1941,22 @@ size_t OsmAndTileBox::ByteSizeLong() const {
   // Prevent compiler warnings about cached_has_bits being unused
   (void) cached_has_bits;
 
-  return MaybeComputeUnknownFieldsSize(total_size, &_impl_._cached_size_);
+  if (PROTOBUF_PREDICT_FALSE(_internal_metadata_.have_unknown_fields())) {
+    total_size += _internal_metadata_.unknown_fields<std::string>(::PROTOBUF_NAMESPACE_ID::internal::GetEmptyString).size();
+  }
+  int cached_size = ::_pbi::ToCachedSize(total_size);
+  SetCachedSize(cached_size);
+  return total_size;
 }
 
-const ::PROTOBUF_NAMESPACE_ID::Message::ClassData OsmAndTileBox::_class_data_ = {
-    ::PROTOBUF_NAMESPACE_ID::Message::CopyWithSourceCheck,
-    OsmAndTileBox::MergeImpl
-};
-const ::PROTOBUF_NAMESPACE_ID::Message::ClassData*OsmAndTileBox::GetClassData() const { return &_class_data_; }
+void OsmAndTileBox::CheckTypeAndMergeFrom(
+    const ::PROTOBUF_NAMESPACE_ID::MessageLite& from) {
+  MergeFrom(*::_pbi::DownCast<const OsmAndTileBox*>(
+      &from));
+}
 
-
-void OsmAndTileBox::MergeImpl(::PROTOBUF_NAMESPACE_ID::Message& to_msg, const ::PROTOBUF_NAMESPACE_ID::Message& from_msg) {
-  auto* const _this = static_cast<OsmAndTileBox*>(&to_msg);
-  auto& from = static_cast<const OsmAndTileBox&>(from_msg);
+void OsmAndTileBox::MergeFrom(const OsmAndTileBox& from) {
+  OsmAndTileBox* const _this = this;
   // @@protoc_insertion_point(class_specific_merge_from_start:OsmAnd.OBF.OsmAndTileBox)
   GOOGLE_DCHECK_NE(&from, _this);
   uint32_t cached_has_bits = 0;
@@ -3267,7 +1978,7 @@ void OsmAndTileBox::MergeImpl(::PROTOBUF_NAMESPACE_ID::Message& to_msg, const ::
     }
     _this->_impl_._has_bits_[0] |= cached_has_bits;
   }
-  _this->_internal_metadata_.MergeFrom<::PROTOBUF_NAMESPACE_ID::UnknownFieldSet>(from._internal_metadata_);
+  _this->_internal_metadata_.MergeFrom<std::string>(from._internal_metadata_);
 }
 
 void OsmAndTileBox::CopyFrom(const OsmAndTileBox& from) {
@@ -3294,11 +2005,10 @@ void OsmAndTileBox::InternalSwap(OsmAndTileBox* other) {
           reinterpret_cast<char*>(&other->_impl_.left_));
 }
 
-::PROTOBUF_NAMESPACE_ID::Metadata OsmAndTileBox::GetMetadata() const {
-  return ::_pbi::AssignDescriptors(
-      &descriptor_table_OBF_2eproto_getter, &descriptor_table_OBF_2eproto_once,
-      file_level_metadata_OBF_2eproto[1]);
+std::string OsmAndTileBox::GetTypeName() const {
+  return "OsmAnd.OBF.OsmAndTileBox";
 }
+
 
 // ===================================================================
 
@@ -3308,18 +2018,18 @@ class StringTable::_Internal {
 
 StringTable::StringTable(::PROTOBUF_NAMESPACE_ID::Arena* arena,
                          bool is_message_owned)
-  : ::PROTOBUF_NAMESPACE_ID::Message(arena, is_message_owned) {
+  : ::PROTOBUF_NAMESPACE_ID::MessageLite(arena, is_message_owned) {
   SharedCtor(arena, is_message_owned);
   // @@protoc_insertion_point(arena_constructor:OsmAnd.OBF.StringTable)
 }
 StringTable::StringTable(const StringTable& from)
-  : ::PROTOBUF_NAMESPACE_ID::Message() {
+  : ::PROTOBUF_NAMESPACE_ID::MessageLite() {
   StringTable* const _this = this; (void)_this;
   new (&_impl_) Impl_{
       decltype(_impl_.s_){from._impl_.s_}
     , /*decltype(_impl_._cached_size_)*/{}};
 
-  _internal_metadata_.MergeFrom<::PROTOBUF_NAMESPACE_ID::UnknownFieldSet>(from._internal_metadata_);
+  _internal_metadata_.MergeFrom<std::string>(from._internal_metadata_);
   // @@protoc_insertion_point(copy_constructor:OsmAnd.OBF.StringTable)
 }
 
@@ -3335,7 +2045,7 @@ inline void StringTable::SharedCtor(
 
 StringTable::~StringTable() {
   // @@protoc_insertion_point(destructor:OsmAnd.OBF.StringTable)
-  if (auto *arena = _internal_metadata_.DeleteReturnArena<::PROTOBUF_NAMESPACE_ID::UnknownFieldSet>()) {
+  if (auto *arena = _internal_metadata_.DeleteReturnArena<std::string>()) {
   (void)arena;
     return;
   }
@@ -3358,7 +2068,7 @@ void StringTable::Clear() {
   (void) cached_has_bits;
 
   _impl_.s_.Clear();
-  _internal_metadata_.Clear<::PROTOBUF_NAMESPACE_ID::UnknownFieldSet>();
+  _internal_metadata_.Clear<std::string>();
 }
 
 const char* StringTable::_InternalParse(const char* ptr, ::_pbi::ParseContext* ctx) {
@@ -3376,9 +2086,6 @@ const char* StringTable::_InternalParse(const char* ptr, ::_pbi::ParseContext* c
             auto str = _internal_add_s();
             ptr = ::_pbi::InlineGreedyStringParser(str, ptr, ctx);
             CHK_(ptr);
-            #ifndef NDEBUG
-            ::_pbi::VerifyUTF8(str, "OsmAnd.OBF.StringTable.s");
-            #endif  // !NDEBUG
             if (!ctx->DataAvailable(ptr)) break;
           } while (::PROTOBUF_NAMESPACE_ID::internal::ExpectTag<10>(ptr));
         } else
@@ -3395,7 +2102,7 @@ const char* StringTable::_InternalParse(const char* ptr, ::_pbi::ParseContext* c
     }
     ptr = UnknownFieldParse(
         tag,
-        _internal_metadata_.mutable_unknown_fields<::PROTOBUF_NAMESPACE_ID::UnknownFieldSet>(),
+        _internal_metadata_.mutable_unknown_fields<std::string>(),
         ptr, ctx);
     CHK_(ptr != nullptr);
   }  // while
@@ -3416,16 +2123,12 @@ uint8_t* StringTable::_InternalSerialize(
   // repeated string s = 1;
   for (int i = 0, n = this->_internal_s_size(); i < n; i++) {
     const auto& s = this->_internal_s(i);
-    ::PROTOBUF_NAMESPACE_ID::internal::WireFormat::VerifyUTF8StringNamedField(
-      s.data(), static_cast<int>(s.length()),
-      ::PROTOBUF_NAMESPACE_ID::internal::WireFormat::SERIALIZE,
-      "OsmAnd.OBF.StringTable.s");
     target = stream->WriteString(1, s, target);
   }
 
   if (PROTOBUF_PREDICT_FALSE(_internal_metadata_.have_unknown_fields())) {
-    target = ::_pbi::WireFormat::InternalSerializeUnknownFieldsToArray(
-        _internal_metadata_.unknown_fields<::PROTOBUF_NAMESPACE_ID::UnknownFieldSet>(::PROTOBUF_NAMESPACE_ID::UnknownFieldSet::default_instance), target, stream);
+    target = stream->WriteRaw(_internal_metadata_.unknown_fields<std::string>(::PROTOBUF_NAMESPACE_ID::internal::GetEmptyString).data(),
+        static_cast<int>(_internal_metadata_.unknown_fields<std::string>(::PROTOBUF_NAMESPACE_ID::internal::GetEmptyString).size()), target);
   }
   // @@protoc_insertion_point(serialize_to_array_end:OsmAnd.OBF.StringTable)
   return target;
@@ -3447,26 +2150,29 @@ size_t StringTable::ByteSizeLong() const {
       _impl_.s_.Get(i));
   }
 
-  return MaybeComputeUnknownFieldsSize(total_size, &_impl_._cached_size_);
+  if (PROTOBUF_PREDICT_FALSE(_internal_metadata_.have_unknown_fields())) {
+    total_size += _internal_metadata_.unknown_fields<std::string>(::PROTOBUF_NAMESPACE_ID::internal::GetEmptyString).size();
+  }
+  int cached_size = ::_pbi::ToCachedSize(total_size);
+  SetCachedSize(cached_size);
+  return total_size;
 }
 
-const ::PROTOBUF_NAMESPACE_ID::Message::ClassData StringTable::_class_data_ = {
-    ::PROTOBUF_NAMESPACE_ID::Message::CopyWithSourceCheck,
-    StringTable::MergeImpl
-};
-const ::PROTOBUF_NAMESPACE_ID::Message::ClassData*StringTable::GetClassData() const { return &_class_data_; }
+void StringTable::CheckTypeAndMergeFrom(
+    const ::PROTOBUF_NAMESPACE_ID::MessageLite& from) {
+  MergeFrom(*::_pbi::DownCast<const StringTable*>(
+      &from));
+}
 
-
-void StringTable::MergeImpl(::PROTOBUF_NAMESPACE_ID::Message& to_msg, const ::PROTOBUF_NAMESPACE_ID::Message& from_msg) {
-  auto* const _this = static_cast<StringTable*>(&to_msg);
-  auto& from = static_cast<const StringTable&>(from_msg);
+void StringTable::MergeFrom(const StringTable& from) {
+  StringTable* const _this = this;
   // @@protoc_insertion_point(class_specific_merge_from_start:OsmAnd.OBF.StringTable)
   GOOGLE_DCHECK_NE(&from, _this);
   uint32_t cached_has_bits = 0;
   (void) cached_has_bits;
 
   _this->_impl_.s_.MergeFrom(from._impl_.s_);
-  _this->_internal_metadata_.MergeFrom<::PROTOBUF_NAMESPACE_ID::UnknownFieldSet>(from._internal_metadata_);
+  _this->_internal_metadata_.MergeFrom<std::string>(from._internal_metadata_);
 }
 
 void StringTable::CopyFrom(const StringTable& from) {
@@ -3486,11 +2192,10 @@ void StringTable::InternalSwap(StringTable* other) {
   _impl_.s_.InternalSwap(&other->_impl_.s_);
 }
 
-::PROTOBUF_NAMESPACE_ID::Metadata StringTable::GetMetadata() const {
-  return ::_pbi::AssignDescriptors(
-      &descriptor_table_OBF_2eproto_getter, &descriptor_table_OBF_2eproto_once,
-      file_level_metadata_OBF_2eproto[2]);
+std::string StringTable::GetTypeName() const {
+  return "OsmAnd.OBF.StringTable";
 }
+
 
 // ===================================================================
 
@@ -3504,12 +2209,12 @@ class IndexedStringTable::_Internal {
 
 IndexedStringTable::IndexedStringTable(::PROTOBUF_NAMESPACE_ID::Arena* arena,
                          bool is_message_owned)
-  : ::PROTOBUF_NAMESPACE_ID::Message(arena, is_message_owned) {
+  : ::PROTOBUF_NAMESPACE_ID::MessageLite(arena, is_message_owned) {
   SharedCtor(arena, is_message_owned);
   // @@protoc_insertion_point(arena_constructor:OsmAnd.OBF.IndexedStringTable)
 }
 IndexedStringTable::IndexedStringTable(const IndexedStringTable& from)
-  : ::PROTOBUF_NAMESPACE_ID::Message() {
+  : ::PROTOBUF_NAMESPACE_ID::MessageLite() {
   IndexedStringTable* const _this = this; (void)_this;
   new (&_impl_) Impl_{
       decltype(_impl_._has_bits_){from._impl_._has_bits_}
@@ -3519,7 +2224,7 @@ IndexedStringTable::IndexedStringTable(const IndexedStringTable& from)
     , decltype(_impl_.subtables_){from._impl_.subtables_}
     , decltype(_impl_.prefix_){}};
 
-  _internal_metadata_.MergeFrom<::PROTOBUF_NAMESPACE_ID::UnknownFieldSet>(from._internal_metadata_);
+  _internal_metadata_.MergeFrom<std::string>(from._internal_metadata_);
   _impl_.prefix_.InitDefault();
   #ifdef PROTOBUF_FORCE_COPY_DEFAULT_STRING
     _impl_.prefix_.Set("", GetArenaForAllocation());
@@ -3551,7 +2256,7 @@ inline void IndexedStringTable::SharedCtor(
 
 IndexedStringTable::~IndexedStringTable() {
   // @@protoc_insertion_point(destructor:OsmAnd.OBF.IndexedStringTable)
-  if (auto *arena = _internal_metadata_.DeleteReturnArena<::PROTOBUF_NAMESPACE_ID::UnknownFieldSet>()) {
+  if (auto *arena = _internal_metadata_.DeleteReturnArena<std::string>()) {
   (void)arena;
     return;
   }
@@ -3584,7 +2289,7 @@ void IndexedStringTable::Clear() {
     _impl_.prefix_.ClearNonDefaultToEmpty();
   }
   _impl_._has_bits_.Clear();
-  _internal_metadata_.Clear<::PROTOBUF_NAMESPACE_ID::UnknownFieldSet>();
+  _internal_metadata_.Clear<std::string>();
 }
 
 const char* IndexedStringTable::_InternalParse(const char* ptr, ::_pbi::ParseContext* ctx) {
@@ -3600,9 +2305,6 @@ const char* IndexedStringTable::_InternalParse(const char* ptr, ::_pbi::ParseCon
           auto str = _internal_mutable_prefix();
           ptr = ::_pbi::InlineGreedyStringParser(str, ptr, ctx);
           CHK_(ptr);
-          #ifndef NDEBUG
-          ::_pbi::VerifyUTF8(str, "OsmAnd.OBF.IndexedStringTable.prefix");
-          #endif  // !NDEBUG
         } else
           goto handle_unusual;
         continue;
@@ -3615,9 +2317,6 @@ const char* IndexedStringTable::_InternalParse(const char* ptr, ::_pbi::ParseCon
             auto str = _internal_add_key();
             ptr = ::_pbi::InlineGreedyStringParser(str, ptr, ctx);
             CHK_(ptr);
-            #ifndef NDEBUG
-            ::_pbi::VerifyUTF8(str, "OsmAnd.OBF.IndexedStringTable.key");
-            #endif  // !NDEBUG
             if (!ctx->DataAvailable(ptr)) break;
           } while (::PROTOBUF_NAMESPACE_ID::internal::ExpectTag<26>(ptr));
         } else
@@ -3663,7 +2362,7 @@ const char* IndexedStringTable::_InternalParse(const char* ptr, ::_pbi::ParseCon
     }
     ptr = UnknownFieldParse(
         tag,
-        _internal_metadata_.mutable_unknown_fields<::PROTOBUF_NAMESPACE_ID::UnknownFieldSet>(),
+        _internal_metadata_.mutable_unknown_fields<std::string>(),
         ptr, ctx);
     CHK_(ptr != nullptr);
   }  // while
@@ -3685,10 +2384,6 @@ uint8_t* IndexedStringTable::_InternalSerialize(
   cached_has_bits = _impl_._has_bits_[0];
   // optional string prefix = 1;
   if (cached_has_bits & 0x00000001u) {
-    ::PROTOBUF_NAMESPACE_ID::internal::WireFormat::VerifyUTF8StringNamedField(
-      this->_internal_prefix().data(), static_cast<int>(this->_internal_prefix().length()),
-      ::PROTOBUF_NAMESPACE_ID::internal::WireFormat::SERIALIZE,
-      "OsmAnd.OBF.IndexedStringTable.prefix");
     target = stream->WriteStringMaybeAliased(
         1, this->_internal_prefix(), target);
   }
@@ -3696,10 +2391,6 @@ uint8_t* IndexedStringTable::_InternalSerialize(
   // repeated string key = 3;
   for (int i = 0, n = this->_internal_key_size(); i < n; i++) {
     const auto& s = this->_internal_key(i);
-    ::PROTOBUF_NAMESPACE_ID::internal::WireFormat::VerifyUTF8StringNamedField(
-      s.data(), static_cast<int>(s.length()),
-      ::PROTOBUF_NAMESPACE_ID::internal::WireFormat::SERIALIZE,
-      "OsmAnd.OBF.IndexedStringTable.key");
     target = stream->WriteString(3, s, target);
   }
 
@@ -3718,8 +2409,8 @@ uint8_t* IndexedStringTable::_InternalSerialize(
   }
 
   if (PROTOBUF_PREDICT_FALSE(_internal_metadata_.have_unknown_fields())) {
-    target = ::_pbi::WireFormat::InternalSerializeUnknownFieldsToArray(
-        _internal_metadata_.unknown_fields<::PROTOBUF_NAMESPACE_ID::UnknownFieldSet>(::PROTOBUF_NAMESPACE_ID::UnknownFieldSet::default_instance), target, stream);
+    target = stream->WriteRaw(_internal_metadata_.unknown_fields<std::string>(::PROTOBUF_NAMESPACE_ID::internal::GetEmptyString).data(),
+        static_cast<int>(_internal_metadata_.unknown_fields<std::string>(::PROTOBUF_NAMESPACE_ID::internal::GetEmptyString).size()), target);
   }
   // @@protoc_insertion_point(serialize_to_array_end:OsmAnd.OBF.IndexedStringTable)
   return target;
@@ -3765,19 +2456,22 @@ size_t IndexedStringTable::ByteSizeLong() const {
         this->_internal_prefix());
   }
 
-  return MaybeComputeUnknownFieldsSize(total_size, &_impl_._cached_size_);
+  if (PROTOBUF_PREDICT_FALSE(_internal_metadata_.have_unknown_fields())) {
+    total_size += _internal_metadata_.unknown_fields<std::string>(::PROTOBUF_NAMESPACE_ID::internal::GetEmptyString).size();
+  }
+  int cached_size = ::_pbi::ToCachedSize(total_size);
+  SetCachedSize(cached_size);
+  return total_size;
 }
 
-const ::PROTOBUF_NAMESPACE_ID::Message::ClassData IndexedStringTable::_class_data_ = {
-    ::PROTOBUF_NAMESPACE_ID::Message::CopyWithSourceCheck,
-    IndexedStringTable::MergeImpl
-};
-const ::PROTOBUF_NAMESPACE_ID::Message::ClassData*IndexedStringTable::GetClassData() const { return &_class_data_; }
+void IndexedStringTable::CheckTypeAndMergeFrom(
+    const ::PROTOBUF_NAMESPACE_ID::MessageLite& from) {
+  MergeFrom(*::_pbi::DownCast<const IndexedStringTable*>(
+      &from));
+}
 
-
-void IndexedStringTable::MergeImpl(::PROTOBUF_NAMESPACE_ID::Message& to_msg, const ::PROTOBUF_NAMESPACE_ID::Message& from_msg) {
-  auto* const _this = static_cast<IndexedStringTable*>(&to_msg);
-  auto& from = static_cast<const IndexedStringTable&>(from_msg);
+void IndexedStringTable::MergeFrom(const IndexedStringTable& from) {
+  IndexedStringTable* const _this = this;
   // @@protoc_insertion_point(class_specific_merge_from_start:OsmAnd.OBF.IndexedStringTable)
   GOOGLE_DCHECK_NE(&from, _this);
   uint32_t cached_has_bits = 0;
@@ -3789,7 +2483,7 @@ void IndexedStringTable::MergeImpl(::PROTOBUF_NAMESPACE_ID::Message& to_msg, con
   if (from._internal_has_prefix()) {
     _this->_internal_set_prefix(from._internal_prefix());
   }
-  _this->_internal_metadata_.MergeFrom<::PROTOBUF_NAMESPACE_ID::UnknownFieldSet>(from._internal_metadata_);
+  _this->_internal_metadata_.MergeFrom<std::string>(from._internal_metadata_);
 }
 
 void IndexedStringTable::CopyFrom(const IndexedStringTable& from) {
@@ -3818,11 +2512,10 @@ void IndexedStringTable::InternalSwap(IndexedStringTable* other) {
   );
 }
 
-::PROTOBUF_NAMESPACE_ID::Metadata IndexedStringTable::GetMetadata() const {
-  return ::_pbi::AssignDescriptors(
-      &descriptor_table_OBF_2eproto_getter, &descriptor_table_OBF_2eproto_once,
-      file_level_metadata_OBF_2eproto[3]);
+std::string IndexedStringTable::GetTypeName() const {
+  return "OsmAnd.OBF.IndexedStringTable";
 }
+
 
 // ===================================================================
 
@@ -3851,12 +2544,12 @@ class OsmAndMapIndex_MapEncodingRule::_Internal {
 
 OsmAndMapIndex_MapEncodingRule::OsmAndMapIndex_MapEncodingRule(::PROTOBUF_NAMESPACE_ID::Arena* arena,
                          bool is_message_owned)
-  : ::PROTOBUF_NAMESPACE_ID::Message(arena, is_message_owned) {
+  : ::PROTOBUF_NAMESPACE_ID::MessageLite(arena, is_message_owned) {
   SharedCtor(arena, is_message_owned);
   // @@protoc_insertion_point(arena_constructor:OsmAnd.OBF.OsmAndMapIndex.MapEncodingRule)
 }
 OsmAndMapIndex_MapEncodingRule::OsmAndMapIndex_MapEncodingRule(const OsmAndMapIndex_MapEncodingRule& from)
-  : ::PROTOBUF_NAMESPACE_ID::Message() {
+  : ::PROTOBUF_NAMESPACE_ID::MessageLite() {
   OsmAndMapIndex_MapEncodingRule* const _this = this; (void)_this;
   new (&_impl_) Impl_{
       decltype(_impl_._has_bits_){from._impl_._has_bits_}
@@ -3867,7 +2560,7 @@ OsmAndMapIndex_MapEncodingRule::OsmAndMapIndex_MapEncodingRule(const OsmAndMapIn
     , decltype(_impl_.minzoom_){}
     , decltype(_impl_.type_){}};
 
-  _internal_metadata_.MergeFrom<::PROTOBUF_NAMESPACE_ID::UnknownFieldSet>(from._internal_metadata_);
+  _internal_metadata_.MergeFrom<std::string>(from._internal_metadata_);
   _impl_.tag_.InitDefault();
   #ifdef PROTOBUF_FORCE_COPY_DEFAULT_STRING
     _impl_.tag_.Set("", GetArenaForAllocation());
@@ -3915,7 +2608,7 @@ inline void OsmAndMapIndex_MapEncodingRule::SharedCtor(
 
 OsmAndMapIndex_MapEncodingRule::~OsmAndMapIndex_MapEncodingRule() {
   // @@protoc_insertion_point(destructor:OsmAnd.OBF.OsmAndMapIndex.MapEncodingRule)
-  if (auto *arena = _internal_metadata_.DeleteReturnArena<::PROTOBUF_NAMESPACE_ID::UnknownFieldSet>()) {
+  if (auto *arena = _internal_metadata_.DeleteReturnArena<std::string>()) {
   (void)arena;
     return;
   }
@@ -3953,7 +2646,7 @@ void OsmAndMapIndex_MapEncodingRule::Clear() {
         reinterpret_cast<char*>(&_impl_.id_)) + sizeof(_impl_.type_));
   }
   _impl_._has_bits_.Clear();
-  _internal_metadata_.Clear<::PROTOBUF_NAMESPACE_ID::UnknownFieldSet>();
+  _internal_metadata_.Clear<std::string>();
 }
 
 const char* OsmAndMapIndex_MapEncodingRule::_InternalParse(const char* ptr, ::_pbi::ParseContext* ctx) {
@@ -3969,9 +2662,6 @@ const char* OsmAndMapIndex_MapEncodingRule::_InternalParse(const char* ptr, ::_p
           auto str = _internal_mutable_tag();
           ptr = ::_pbi::InlineGreedyStringParser(str, ptr, ctx);
           CHK_(ptr);
-          #ifndef NDEBUG
-          ::_pbi::VerifyUTF8(str, "OsmAnd.OBF.OsmAndMapIndex.MapEncodingRule.tag");
-          #endif  // !NDEBUG
         } else
           goto handle_unusual;
         continue;
@@ -3981,9 +2671,6 @@ const char* OsmAndMapIndex_MapEncodingRule::_InternalParse(const char* ptr, ::_p
           auto str = _internal_mutable_value();
           ptr = ::_pbi::InlineGreedyStringParser(str, ptr, ctx);
           CHK_(ptr);
-          #ifndef NDEBUG
-          ::_pbi::VerifyUTF8(str, "OsmAnd.OBF.OsmAndMapIndex.MapEncodingRule.value");
-          #endif  // !NDEBUG
         } else
           goto handle_unusual;
         continue;
@@ -4025,7 +2712,7 @@ const char* OsmAndMapIndex_MapEncodingRule::_InternalParse(const char* ptr, ::_p
     }
     ptr = UnknownFieldParse(
         tag,
-        _internal_metadata_.mutable_unknown_fields<::PROTOBUF_NAMESPACE_ID::UnknownFieldSet>(),
+        _internal_metadata_.mutable_unknown_fields<std::string>(),
         ptr, ctx);
     CHK_(ptr != nullptr);
   }  // while
@@ -4047,20 +2734,12 @@ uint8_t* OsmAndMapIndex_MapEncodingRule::_InternalSerialize(
   cached_has_bits = _impl_._has_bits_[0];
   // required string tag = 3;
   if (cached_has_bits & 0x00000001u) {
-    ::PROTOBUF_NAMESPACE_ID::internal::WireFormat::VerifyUTF8StringNamedField(
-      this->_internal_tag().data(), static_cast<int>(this->_internal_tag().length()),
-      ::PROTOBUF_NAMESPACE_ID::internal::WireFormat::SERIALIZE,
-      "OsmAnd.OBF.OsmAndMapIndex.MapEncodingRule.tag");
     target = stream->WriteStringMaybeAliased(
         3, this->_internal_tag(), target);
   }
 
   // optional string value = 5;
   if (cached_has_bits & 0x00000002u) {
-    ::PROTOBUF_NAMESPACE_ID::internal::WireFormat::VerifyUTF8StringNamedField(
-      this->_internal_value().data(), static_cast<int>(this->_internal_value().length()),
-      ::PROTOBUF_NAMESPACE_ID::internal::WireFormat::SERIALIZE,
-      "OsmAnd.OBF.OsmAndMapIndex.MapEncodingRule.value");
     target = stream->WriteStringMaybeAliased(
         5, this->_internal_value(), target);
   }
@@ -4084,8 +2763,8 @@ uint8_t* OsmAndMapIndex_MapEncodingRule::_InternalSerialize(
   }
 
   if (PROTOBUF_PREDICT_FALSE(_internal_metadata_.have_unknown_fields())) {
-    target = ::_pbi::WireFormat::InternalSerializeUnknownFieldsToArray(
-        _internal_metadata_.unknown_fields<::PROTOBUF_NAMESPACE_ID::UnknownFieldSet>(::PROTOBUF_NAMESPACE_ID::UnknownFieldSet::default_instance), target, stream);
+    target = stream->WriteRaw(_internal_metadata_.unknown_fields<std::string>(::PROTOBUF_NAMESPACE_ID::internal::GetEmptyString).data(),
+        static_cast<int>(_internal_metadata_.unknown_fields<std::string>(::PROTOBUF_NAMESPACE_ID::internal::GetEmptyString).size()), target);
   }
   // @@protoc_insertion_point(serialize_to_array_end:OsmAnd.OBF.OsmAndMapIndex.MapEncodingRule)
   return target;
@@ -4130,19 +2809,22 @@ size_t OsmAndMapIndex_MapEncodingRule::ByteSizeLong() const {
     }
 
   }
-  return MaybeComputeUnknownFieldsSize(total_size, &_impl_._cached_size_);
+  if (PROTOBUF_PREDICT_FALSE(_internal_metadata_.have_unknown_fields())) {
+    total_size += _internal_metadata_.unknown_fields<std::string>(::PROTOBUF_NAMESPACE_ID::internal::GetEmptyString).size();
+  }
+  int cached_size = ::_pbi::ToCachedSize(total_size);
+  SetCachedSize(cached_size);
+  return total_size;
 }
 
-const ::PROTOBUF_NAMESPACE_ID::Message::ClassData OsmAndMapIndex_MapEncodingRule::_class_data_ = {
-    ::PROTOBUF_NAMESPACE_ID::Message::CopyWithSourceCheck,
-    OsmAndMapIndex_MapEncodingRule::MergeImpl
-};
-const ::PROTOBUF_NAMESPACE_ID::Message::ClassData*OsmAndMapIndex_MapEncodingRule::GetClassData() const { return &_class_data_; }
+void OsmAndMapIndex_MapEncodingRule::CheckTypeAndMergeFrom(
+    const ::PROTOBUF_NAMESPACE_ID::MessageLite& from) {
+  MergeFrom(*::_pbi::DownCast<const OsmAndMapIndex_MapEncodingRule*>(
+      &from));
+}
 
-
-void OsmAndMapIndex_MapEncodingRule::MergeImpl(::PROTOBUF_NAMESPACE_ID::Message& to_msg, const ::PROTOBUF_NAMESPACE_ID::Message& from_msg) {
-  auto* const _this = static_cast<OsmAndMapIndex_MapEncodingRule*>(&to_msg);
-  auto& from = static_cast<const OsmAndMapIndex_MapEncodingRule&>(from_msg);
+void OsmAndMapIndex_MapEncodingRule::MergeFrom(const OsmAndMapIndex_MapEncodingRule& from) {
+  OsmAndMapIndex_MapEncodingRule* const _this = this;
   // @@protoc_insertion_point(class_specific_merge_from_start:OsmAnd.OBF.OsmAndMapIndex.MapEncodingRule)
   GOOGLE_DCHECK_NE(&from, _this);
   uint32_t cached_has_bits = 0;
@@ -4167,7 +2849,7 @@ void OsmAndMapIndex_MapEncodingRule::MergeImpl(::PROTOBUF_NAMESPACE_ID::Message&
     }
     _this->_impl_._has_bits_[0] |= cached_has_bits;
   }
-  _this->_internal_metadata_.MergeFrom<::PROTOBUF_NAMESPACE_ID::UnknownFieldSet>(from._internal_metadata_);
+  _this->_internal_metadata_.MergeFrom<std::string>(from._internal_metadata_);
 }
 
 void OsmAndMapIndex_MapEncodingRule::CopyFrom(const OsmAndMapIndex_MapEncodingRule& from) {
@@ -4204,11 +2886,10 @@ void OsmAndMapIndex_MapEncodingRule::InternalSwap(OsmAndMapIndex_MapEncodingRule
           reinterpret_cast<char*>(&other->_impl_.id_));
 }
 
-::PROTOBUF_NAMESPACE_ID::Metadata OsmAndMapIndex_MapEncodingRule::GetMetadata() const {
-  return ::_pbi::AssignDescriptors(
-      &descriptor_table_OBF_2eproto_getter, &descriptor_table_OBF_2eproto_once,
-      file_level_metadata_OBF_2eproto[4]);
+std::string OsmAndMapIndex_MapEncodingRule::GetTypeName() const {
+  return "OsmAnd.OBF.OsmAndMapIndex.MapEncodingRule";
 }
+
 
 // ===================================================================
 
@@ -4240,12 +2921,12 @@ class OsmAndMapIndex_MapRootLevel::_Internal {
 
 OsmAndMapIndex_MapRootLevel::OsmAndMapIndex_MapRootLevel(::PROTOBUF_NAMESPACE_ID::Arena* arena,
                          bool is_message_owned)
-  : ::PROTOBUF_NAMESPACE_ID::Message(arena, is_message_owned) {
+  : ::PROTOBUF_NAMESPACE_ID::MessageLite(arena, is_message_owned) {
   SharedCtor(arena, is_message_owned);
   // @@protoc_insertion_point(arena_constructor:OsmAnd.OBF.OsmAndMapIndex.MapRootLevel)
 }
 OsmAndMapIndex_MapRootLevel::OsmAndMapIndex_MapRootLevel(const OsmAndMapIndex_MapRootLevel& from)
-  : ::PROTOBUF_NAMESPACE_ID::Message() {
+  : ::PROTOBUF_NAMESPACE_ID::MessageLite() {
   OsmAndMapIndex_MapRootLevel* const _this = this; (void)_this;
   new (&_impl_) Impl_{
       decltype(_impl_._has_bits_){from._impl_._has_bits_}
@@ -4259,7 +2940,7 @@ OsmAndMapIndex_MapRootLevel::OsmAndMapIndex_MapRootLevel(const OsmAndMapIndex_Ma
     , decltype(_impl_.top_){}
     , decltype(_impl_.bottom_){}};
 
-  _internal_metadata_.MergeFrom<::PROTOBUF_NAMESPACE_ID::UnknownFieldSet>(from._internal_metadata_);
+  _internal_metadata_.MergeFrom<std::string>(from._internal_metadata_);
   ::memcpy(&_impl_.maxzoom_, &from._impl_.maxzoom_,
     static_cast<size_t>(reinterpret_cast<char*>(&_impl_.bottom_) -
     reinterpret_cast<char*>(&_impl_.maxzoom_)) + sizeof(_impl_.bottom_));
@@ -4286,7 +2967,7 @@ inline void OsmAndMapIndex_MapRootLevel::SharedCtor(
 
 OsmAndMapIndex_MapRootLevel::~OsmAndMapIndex_MapRootLevel() {
   // @@protoc_insertion_point(destructor:OsmAnd.OBF.OsmAndMapIndex.MapRootLevel)
-  if (auto *arena = _internal_metadata_.DeleteReturnArena<::PROTOBUF_NAMESPACE_ID::UnknownFieldSet>()) {
+  if (auto *arena = _internal_metadata_.DeleteReturnArena<std::string>()) {
   (void)arena;
     return;
   }
@@ -4318,7 +2999,7 @@ void OsmAndMapIndex_MapRootLevel::Clear() {
         reinterpret_cast<char*>(&_impl_.maxzoom_)) + sizeof(_impl_.bottom_));
   }
   _impl_._has_bits_.Clear();
-  _internal_metadata_.Clear<::PROTOBUF_NAMESPACE_ID::UnknownFieldSet>();
+  _internal_metadata_.Clear<std::string>();
 }
 
 const char* OsmAndMapIndex_MapRootLevel::_InternalParse(const char* ptr, ::_pbi::ParseContext* ctx) {
@@ -4419,7 +3100,7 @@ const char* OsmAndMapIndex_MapRootLevel::_InternalParse(const char* ptr, ::_pbi:
     }
     ptr = UnknownFieldParse(
         tag,
-        _internal_metadata_.mutable_unknown_fields<::PROTOBUF_NAMESPACE_ID::UnknownFieldSet>(),
+        _internal_metadata_.mutable_unknown_fields<std::string>(),
         ptr, ctx);
     CHK_(ptr != nullptr);
   }  // while
@@ -4492,8 +3173,8 @@ uint8_t* OsmAndMapIndex_MapRootLevel::_InternalSerialize(
   }
 
   if (PROTOBUF_PREDICT_FALSE(_internal_metadata_.have_unknown_fields())) {
-    target = ::_pbi::WireFormat::InternalSerializeUnknownFieldsToArray(
-        _internal_metadata_.unknown_fields<::PROTOBUF_NAMESPACE_ID::UnknownFieldSet>(::PROTOBUF_NAMESPACE_ID::UnknownFieldSet::default_instance), target, stream);
+    target = stream->WriteRaw(_internal_metadata_.unknown_fields<std::string>(::PROTOBUF_NAMESPACE_ID::internal::GetEmptyString).data(),
+        static_cast<int>(_internal_metadata_.unknown_fields<std::string>(::PROTOBUF_NAMESPACE_ID::internal::GetEmptyString).size()), target);
   }
   // @@protoc_insertion_point(serialize_to_array_end:OsmAnd.OBF.OsmAndMapIndex.MapRootLevel)
   return target;
@@ -4579,19 +3260,22 @@ size_t OsmAndMapIndex_MapRootLevel::ByteSizeLong() const {
       ::PROTOBUF_NAMESPACE_ID::internal::WireFormatLite::MessageSize(msg);
   }
 
-  return MaybeComputeUnknownFieldsSize(total_size, &_impl_._cached_size_);
+  if (PROTOBUF_PREDICT_FALSE(_internal_metadata_.have_unknown_fields())) {
+    total_size += _internal_metadata_.unknown_fields<std::string>(::PROTOBUF_NAMESPACE_ID::internal::GetEmptyString).size();
+  }
+  int cached_size = ::_pbi::ToCachedSize(total_size);
+  SetCachedSize(cached_size);
+  return total_size;
 }
 
-const ::PROTOBUF_NAMESPACE_ID::Message::ClassData OsmAndMapIndex_MapRootLevel::_class_data_ = {
-    ::PROTOBUF_NAMESPACE_ID::Message::CopyWithSourceCheck,
-    OsmAndMapIndex_MapRootLevel::MergeImpl
-};
-const ::PROTOBUF_NAMESPACE_ID::Message::ClassData*OsmAndMapIndex_MapRootLevel::GetClassData() const { return &_class_data_; }
+void OsmAndMapIndex_MapRootLevel::CheckTypeAndMergeFrom(
+    const ::PROTOBUF_NAMESPACE_ID::MessageLite& from) {
+  MergeFrom(*::_pbi::DownCast<const OsmAndMapIndex_MapRootLevel*>(
+      &from));
+}
 
-
-void OsmAndMapIndex_MapRootLevel::MergeImpl(::PROTOBUF_NAMESPACE_ID::Message& to_msg, const ::PROTOBUF_NAMESPACE_ID::Message& from_msg) {
-  auto* const _this = static_cast<OsmAndMapIndex_MapRootLevel*>(&to_msg);
-  auto& from = static_cast<const OsmAndMapIndex_MapRootLevel&>(from_msg);
+void OsmAndMapIndex_MapRootLevel::MergeFrom(const OsmAndMapIndex_MapRootLevel& from) {
+  OsmAndMapIndex_MapRootLevel* const _this = this;
   // @@protoc_insertion_point(class_specific_merge_from_start:OsmAnd.OBF.OsmAndMapIndex.MapRootLevel)
   GOOGLE_DCHECK_NE(&from, _this);
   uint32_t cached_has_bits = 0;
@@ -4621,7 +3305,7 @@ void OsmAndMapIndex_MapRootLevel::MergeImpl(::PROTOBUF_NAMESPACE_ID::Message& to
     }
     _this->_impl_._has_bits_[0] |= cached_has_bits;
   }
-  _this->_internal_metadata_.MergeFrom<::PROTOBUF_NAMESPACE_ID::UnknownFieldSet>(from._internal_metadata_);
+  _this->_internal_metadata_.MergeFrom<std::string>(from._internal_metadata_);
 }
 
 void OsmAndMapIndex_MapRootLevel::CopyFrom(const OsmAndMapIndex_MapRootLevel& from) {
@@ -4654,11 +3338,10 @@ void OsmAndMapIndex_MapRootLevel::InternalSwap(OsmAndMapIndex_MapRootLevel* othe
           reinterpret_cast<char*>(&other->_impl_.maxzoom_));
 }
 
-::PROTOBUF_NAMESPACE_ID::Metadata OsmAndMapIndex_MapRootLevel::GetMetadata() const {
-  return ::_pbi::AssignDescriptors(
-      &descriptor_table_OBF_2eproto_getter, &descriptor_table_OBF_2eproto_once,
-      file_level_metadata_OBF_2eproto[5]);
+std::string OsmAndMapIndex_MapRootLevel::GetTypeName() const {
+  return "OsmAnd.OBF.OsmAndMapIndex.MapRootLevel";
 }
+
 
 // ===================================================================
 
@@ -4690,12 +3373,12 @@ class OsmAndMapIndex_MapDataBox::_Internal {
 
 OsmAndMapIndex_MapDataBox::OsmAndMapIndex_MapDataBox(::PROTOBUF_NAMESPACE_ID::Arena* arena,
                          bool is_message_owned)
-  : ::PROTOBUF_NAMESPACE_ID::Message(arena, is_message_owned) {
+  : ::PROTOBUF_NAMESPACE_ID::MessageLite(arena, is_message_owned) {
   SharedCtor(arena, is_message_owned);
   // @@protoc_insertion_point(arena_constructor:OsmAnd.OBF.OsmAndMapIndex.MapDataBox)
 }
 OsmAndMapIndex_MapDataBox::OsmAndMapIndex_MapDataBox(const OsmAndMapIndex_MapDataBox& from)
-  : ::PROTOBUF_NAMESPACE_ID::Message() {
+  : ::PROTOBUF_NAMESPACE_ID::MessageLite() {
   OsmAndMapIndex_MapDataBox* const _this = this; (void)_this;
   new (&_impl_) Impl_{
       decltype(_impl_._has_bits_){from._impl_._has_bits_}
@@ -4708,7 +3391,7 @@ OsmAndMapIndex_MapDataBox::OsmAndMapIndex_MapDataBox(const OsmAndMapIndex_MapDat
     , decltype(_impl_.shifttomapdata_){}
     , decltype(_impl_.ocean_){}};
 
-  _internal_metadata_.MergeFrom<::PROTOBUF_NAMESPACE_ID::UnknownFieldSet>(from._internal_metadata_);
+  _internal_metadata_.MergeFrom<std::string>(from._internal_metadata_);
   ::memcpy(&_impl_.left_, &from._impl_.left_,
     static_cast<size_t>(reinterpret_cast<char*>(&_impl_.ocean_) -
     reinterpret_cast<char*>(&_impl_.left_)) + sizeof(_impl_.ocean_));
@@ -4734,7 +3417,7 @@ inline void OsmAndMapIndex_MapDataBox::SharedCtor(
 
 OsmAndMapIndex_MapDataBox::~OsmAndMapIndex_MapDataBox() {
   // @@protoc_insertion_point(destructor:OsmAnd.OBF.OsmAndMapIndex.MapDataBox)
-  if (auto *arena = _internal_metadata_.DeleteReturnArena<::PROTOBUF_NAMESPACE_ID::UnknownFieldSet>()) {
+  if (auto *arena = _internal_metadata_.DeleteReturnArena<std::string>()) {
   (void)arena;
     return;
   }
@@ -4764,7 +3447,7 @@ void OsmAndMapIndex_MapDataBox::Clear() {
         reinterpret_cast<char*>(&_impl_.left_)) + sizeof(_impl_.ocean_));
   }
   _impl_._has_bits_.Clear();
-  _internal_metadata_.Clear<::PROTOBUF_NAMESPACE_ID::UnknownFieldSet>();
+  _internal_metadata_.Clear<std::string>();
 }
 
 const char* OsmAndMapIndex_MapDataBox::_InternalParse(const char* ptr, ::_pbi::ParseContext* ctx) {
@@ -4852,7 +3535,7 @@ const char* OsmAndMapIndex_MapDataBox::_InternalParse(const char* ptr, ::_pbi::P
     }
     ptr = UnknownFieldParse(
         tag,
-        _internal_metadata_.mutable_unknown_fields<::PROTOBUF_NAMESPACE_ID::UnknownFieldSet>(),
+        _internal_metadata_.mutable_unknown_fields<std::string>(),
         ptr, ctx);
     CHK_(ptr != nullptr);
   }  // while
@@ -4917,8 +3600,8 @@ uint8_t* OsmAndMapIndex_MapDataBox::_InternalSerialize(
   }
 
   if (PROTOBUF_PREDICT_FALSE(_internal_metadata_.have_unknown_fields())) {
-    target = ::_pbi::WireFormat::InternalSerializeUnknownFieldsToArray(
-        _internal_metadata_.unknown_fields<::PROTOBUF_NAMESPACE_ID::UnknownFieldSet>(::PROTOBUF_NAMESPACE_ID::UnknownFieldSet::default_instance), target, stream);
+    target = stream->WriteRaw(_internal_metadata_.unknown_fields<std::string>(::PROTOBUF_NAMESPACE_ID::internal::GetEmptyString).data(),
+        static_cast<int>(_internal_metadata_.unknown_fields<std::string>(::PROTOBUF_NAMESPACE_ID::internal::GetEmptyString).size()), target);
   }
   // @@protoc_insertion_point(serialize_to_array_end:OsmAnd.OBF.OsmAndMapIndex.MapDataBox)
   return target;
@@ -4994,19 +3677,22 @@ size_t OsmAndMapIndex_MapDataBox::ByteSizeLong() const {
     }
 
   }
-  return MaybeComputeUnknownFieldsSize(total_size, &_impl_._cached_size_);
+  if (PROTOBUF_PREDICT_FALSE(_internal_metadata_.have_unknown_fields())) {
+    total_size += _internal_metadata_.unknown_fields<std::string>(::PROTOBUF_NAMESPACE_ID::internal::GetEmptyString).size();
+  }
+  int cached_size = ::_pbi::ToCachedSize(total_size);
+  SetCachedSize(cached_size);
+  return total_size;
 }
 
-const ::PROTOBUF_NAMESPACE_ID::Message::ClassData OsmAndMapIndex_MapDataBox::_class_data_ = {
-    ::PROTOBUF_NAMESPACE_ID::Message::CopyWithSourceCheck,
-    OsmAndMapIndex_MapDataBox::MergeImpl
-};
-const ::PROTOBUF_NAMESPACE_ID::Message::ClassData*OsmAndMapIndex_MapDataBox::GetClassData() const { return &_class_data_; }
+void OsmAndMapIndex_MapDataBox::CheckTypeAndMergeFrom(
+    const ::PROTOBUF_NAMESPACE_ID::MessageLite& from) {
+  MergeFrom(*::_pbi::DownCast<const OsmAndMapIndex_MapDataBox*>(
+      &from));
+}
 
-
-void OsmAndMapIndex_MapDataBox::MergeImpl(::PROTOBUF_NAMESPACE_ID::Message& to_msg, const ::PROTOBUF_NAMESPACE_ID::Message& from_msg) {
-  auto* const _this = static_cast<OsmAndMapIndex_MapDataBox*>(&to_msg);
-  auto& from = static_cast<const OsmAndMapIndex_MapDataBox&>(from_msg);
+void OsmAndMapIndex_MapDataBox::MergeFrom(const OsmAndMapIndex_MapDataBox& from) {
+  OsmAndMapIndex_MapDataBox* const _this = this;
   // @@protoc_insertion_point(class_specific_merge_from_start:OsmAnd.OBF.OsmAndMapIndex.MapDataBox)
   GOOGLE_DCHECK_NE(&from, _this);
   uint32_t cached_has_bits = 0;
@@ -5035,7 +3721,7 @@ void OsmAndMapIndex_MapDataBox::MergeImpl(::PROTOBUF_NAMESPACE_ID::Message& to_m
     }
     _this->_impl_._has_bits_[0] |= cached_has_bits;
   }
-  _this->_internal_metadata_.MergeFrom<::PROTOBUF_NAMESPACE_ID::UnknownFieldSet>(from._internal_metadata_);
+  _this->_internal_metadata_.MergeFrom<std::string>(from._internal_metadata_);
 }
 
 void OsmAndMapIndex_MapDataBox::CopyFrom(const OsmAndMapIndex_MapDataBox& from) {
@@ -5065,11 +3751,10 @@ void OsmAndMapIndex_MapDataBox::InternalSwap(OsmAndMapIndex_MapDataBox* other) {
           reinterpret_cast<char*>(&other->_impl_.left_));
 }
 
-::PROTOBUF_NAMESPACE_ID::Metadata OsmAndMapIndex_MapDataBox::GetMetadata() const {
-  return ::_pbi::AssignDescriptors(
-      &descriptor_table_OBF_2eproto_getter, &descriptor_table_OBF_2eproto_once,
-      file_level_metadata_OBF_2eproto[6]);
+std::string OsmAndMapIndex_MapDataBox::GetTypeName() const {
+  return "OsmAnd.OBF.OsmAndMapIndex.MapDataBox";
 }
+
 
 // ===================================================================
 
@@ -5086,12 +3771,12 @@ class OsmAndMapIndex::_Internal {
 
 OsmAndMapIndex::OsmAndMapIndex(::PROTOBUF_NAMESPACE_ID::Arena* arena,
                          bool is_message_owned)
-  : ::PROTOBUF_NAMESPACE_ID::Message(arena, is_message_owned) {
+  : ::PROTOBUF_NAMESPACE_ID::MessageLite(arena, is_message_owned) {
   SharedCtor(arena, is_message_owned);
   // @@protoc_insertion_point(arena_constructor:OsmAnd.OBF.OsmAndMapIndex)
 }
 OsmAndMapIndex::OsmAndMapIndex(const OsmAndMapIndex& from)
-  : ::PROTOBUF_NAMESPACE_ID::Message() {
+  : ::PROTOBUF_NAMESPACE_ID::MessageLite() {
   OsmAndMapIndex* const _this = this; (void)_this;
   new (&_impl_) Impl_{
       decltype(_impl_._has_bits_){from._impl_._has_bits_}
@@ -5100,7 +3785,7 @@ OsmAndMapIndex::OsmAndMapIndex(const OsmAndMapIndex& from)
     , decltype(_impl_.levels_){from._impl_.levels_}
     , decltype(_impl_.name_){}};
 
-  _internal_metadata_.MergeFrom<::PROTOBUF_NAMESPACE_ID::UnknownFieldSet>(from._internal_metadata_);
+  _internal_metadata_.MergeFrom<std::string>(from._internal_metadata_);
   _impl_.name_.InitDefault();
   #ifdef PROTOBUF_FORCE_COPY_DEFAULT_STRING
     _impl_.name_.Set("", GetArenaForAllocation());
@@ -5131,7 +3816,7 @@ inline void OsmAndMapIndex::SharedCtor(
 
 OsmAndMapIndex::~OsmAndMapIndex() {
   // @@protoc_insertion_point(destructor:OsmAnd.OBF.OsmAndMapIndex)
-  if (auto *arena = _internal_metadata_.DeleteReturnArena<::PROTOBUF_NAMESPACE_ID::UnknownFieldSet>()) {
+  if (auto *arena = _internal_metadata_.DeleteReturnArena<std::string>()) {
   (void)arena;
     return;
   }
@@ -5162,7 +3847,7 @@ void OsmAndMapIndex::Clear() {
     _impl_.name_.ClearNonDefaultToEmpty();
   }
   _impl_._has_bits_.Clear();
-  _internal_metadata_.Clear<::PROTOBUF_NAMESPACE_ID::UnknownFieldSet>();
+  _internal_metadata_.Clear<std::string>();
 }
 
 const char* OsmAndMapIndex::_InternalParse(const char* ptr, ::_pbi::ParseContext* ctx) {
@@ -5178,9 +3863,6 @@ const char* OsmAndMapIndex::_InternalParse(const char* ptr, ::_pbi::ParseContext
           auto str = _internal_mutable_name();
           ptr = ::_pbi::InlineGreedyStringParser(str, ptr, ctx);
           CHK_(ptr);
-          #ifndef NDEBUG
-          ::_pbi::VerifyUTF8(str, "OsmAnd.OBF.OsmAndMapIndex.name");
-          #endif  // !NDEBUG
         } else
           goto handle_unusual;
         continue;
@@ -5221,7 +3903,7 @@ const char* OsmAndMapIndex::_InternalParse(const char* ptr, ::_pbi::ParseContext
     }
     ptr = UnknownFieldParse(
         tag,
-        _internal_metadata_.mutable_unknown_fields<::PROTOBUF_NAMESPACE_ID::UnknownFieldSet>(),
+        _internal_metadata_.mutable_unknown_fields<std::string>(),
         ptr, ctx);
     CHK_(ptr != nullptr);
   }  // while
@@ -5243,10 +3925,6 @@ uint8_t* OsmAndMapIndex::_InternalSerialize(
   cached_has_bits = _impl_._has_bits_[0];
   // required string name = 2;
   if (cached_has_bits & 0x00000001u) {
-    ::PROTOBUF_NAMESPACE_ID::internal::WireFormat::VerifyUTF8StringNamedField(
-      this->_internal_name().data(), static_cast<int>(this->_internal_name().length()),
-      ::PROTOBUF_NAMESPACE_ID::internal::WireFormat::SERIALIZE,
-      "OsmAnd.OBF.OsmAndMapIndex.name");
     target = stream->WriteStringMaybeAliased(
         2, this->_internal_name(), target);
   }
@@ -5268,8 +3946,8 @@ uint8_t* OsmAndMapIndex::_InternalSerialize(
   }
 
   if (PROTOBUF_PREDICT_FALSE(_internal_metadata_.have_unknown_fields())) {
-    target = ::_pbi::WireFormat::InternalSerializeUnknownFieldsToArray(
-        _internal_metadata_.unknown_fields<::PROTOBUF_NAMESPACE_ID::UnknownFieldSet>(::PROTOBUF_NAMESPACE_ID::UnknownFieldSet::default_instance), target, stream);
+    target = stream->WriteRaw(_internal_metadata_.unknown_fields<std::string>(::PROTOBUF_NAMESPACE_ID::internal::GetEmptyString).data(),
+        static_cast<int>(_internal_metadata_.unknown_fields<std::string>(::PROTOBUF_NAMESPACE_ID::internal::GetEmptyString).size()), target);
   }
   // @@protoc_insertion_point(serialize_to_array_end:OsmAnd.OBF.OsmAndMapIndex)
   return target;
@@ -5303,19 +3981,22 @@ size_t OsmAndMapIndex::ByteSizeLong() const {
       ::PROTOBUF_NAMESPACE_ID::internal::WireFormatLite::MessageSize(msg);
   }
 
-  return MaybeComputeUnknownFieldsSize(total_size, &_impl_._cached_size_);
+  if (PROTOBUF_PREDICT_FALSE(_internal_metadata_.have_unknown_fields())) {
+    total_size += _internal_metadata_.unknown_fields<std::string>(::PROTOBUF_NAMESPACE_ID::internal::GetEmptyString).size();
+  }
+  int cached_size = ::_pbi::ToCachedSize(total_size);
+  SetCachedSize(cached_size);
+  return total_size;
 }
 
-const ::PROTOBUF_NAMESPACE_ID::Message::ClassData OsmAndMapIndex::_class_data_ = {
-    ::PROTOBUF_NAMESPACE_ID::Message::CopyWithSourceCheck,
-    OsmAndMapIndex::MergeImpl
-};
-const ::PROTOBUF_NAMESPACE_ID::Message::ClassData*OsmAndMapIndex::GetClassData() const { return &_class_data_; }
+void OsmAndMapIndex::CheckTypeAndMergeFrom(
+    const ::PROTOBUF_NAMESPACE_ID::MessageLite& from) {
+  MergeFrom(*::_pbi::DownCast<const OsmAndMapIndex*>(
+      &from));
+}
 
-
-void OsmAndMapIndex::MergeImpl(::PROTOBUF_NAMESPACE_ID::Message& to_msg, const ::PROTOBUF_NAMESPACE_ID::Message& from_msg) {
-  auto* const _this = static_cast<OsmAndMapIndex*>(&to_msg);
-  auto& from = static_cast<const OsmAndMapIndex&>(from_msg);
+void OsmAndMapIndex::MergeFrom(const OsmAndMapIndex& from) {
+  OsmAndMapIndex* const _this = this;
   // @@protoc_insertion_point(class_specific_merge_from_start:OsmAnd.OBF.OsmAndMapIndex)
   GOOGLE_DCHECK_NE(&from, _this);
   uint32_t cached_has_bits = 0;
@@ -5326,7 +4007,7 @@ void OsmAndMapIndex::MergeImpl(::PROTOBUF_NAMESPACE_ID::Message& to_msg, const :
   if (from._internal_has_name()) {
     _this->_internal_set_name(from._internal_name());
   }
-  _this->_internal_metadata_.MergeFrom<::PROTOBUF_NAMESPACE_ID::UnknownFieldSet>(from._internal_metadata_);
+  _this->_internal_metadata_.MergeFrom<std::string>(from._internal_metadata_);
 }
 
 void OsmAndMapIndex::CopyFrom(const OsmAndMapIndex& from) {
@@ -5359,11 +4040,10 @@ void OsmAndMapIndex::InternalSwap(OsmAndMapIndex* other) {
   );
 }
 
-::PROTOBUF_NAMESPACE_ID::Metadata OsmAndMapIndex::GetMetadata() const {
-  return ::_pbi::AssignDescriptors(
-      &descriptor_table_OBF_2eproto_getter, &descriptor_table_OBF_2eproto_once,
-      file_level_metadata_OBF_2eproto[7]);
+std::string OsmAndMapIndex::GetTypeName() const {
+  return "OsmAnd.OBF.OsmAndMapIndex";
 }
+
 
 // ===================================================================
 
@@ -5385,12 +4065,12 @@ MapDataBlock::_Internal::stringtable(const MapDataBlock* msg) {
 }
 MapDataBlock::MapDataBlock(::PROTOBUF_NAMESPACE_ID::Arena* arena,
                          bool is_message_owned)
-  : ::PROTOBUF_NAMESPACE_ID::Message(arena, is_message_owned) {
+  : ::PROTOBUF_NAMESPACE_ID::MessageLite(arena, is_message_owned) {
   SharedCtor(arena, is_message_owned);
   // @@protoc_insertion_point(arena_constructor:OsmAnd.OBF.MapDataBlock)
 }
 MapDataBlock::MapDataBlock(const MapDataBlock& from)
-  : ::PROTOBUF_NAMESPACE_ID::Message() {
+  : ::PROTOBUF_NAMESPACE_ID::MessageLite() {
   MapDataBlock* const _this = this; (void)_this;
   new (&_impl_) Impl_{
       decltype(_impl_._has_bits_){from._impl_._has_bits_}
@@ -5399,7 +4079,7 @@ MapDataBlock::MapDataBlock(const MapDataBlock& from)
     , decltype(_impl_.stringtable_){nullptr}
     , decltype(_impl_.baseid_){}};
 
-  _internal_metadata_.MergeFrom<::PROTOBUF_NAMESPACE_ID::UnknownFieldSet>(from._internal_metadata_);
+  _internal_metadata_.MergeFrom<std::string>(from._internal_metadata_);
   if (from._internal_has_stringtable()) {
     _this->_impl_.stringtable_ = new ::OsmAnd::OBF::StringTable(*from._impl_.stringtable_);
   }
@@ -5422,7 +4102,7 @@ inline void MapDataBlock::SharedCtor(
 
 MapDataBlock::~MapDataBlock() {
   // @@protoc_insertion_point(destructor:OsmAnd.OBF.MapDataBlock)
-  if (auto *arena = _internal_metadata_.DeleteReturnArena<::PROTOBUF_NAMESPACE_ID::UnknownFieldSet>()) {
+  if (auto *arena = _internal_metadata_.DeleteReturnArena<std::string>()) {
   (void)arena;
     return;
   }
@@ -5453,7 +4133,7 @@ void MapDataBlock::Clear() {
   }
   _impl_.baseid_ = uint64_t{0u};
   _impl_._has_bits_.Clear();
-  _internal_metadata_.Clear<::PROTOBUF_NAMESPACE_ID::UnknownFieldSet>();
+  _internal_metadata_.Clear<std::string>();
 }
 
 const char* MapDataBlock::_InternalParse(const char* ptr, ::_pbi::ParseContext* ctx) {
@@ -5504,7 +4184,7 @@ const char* MapDataBlock::_InternalParse(const char* ptr, ::_pbi::ParseContext* 
     }
     ptr = UnknownFieldParse(
         tag,
-        _internal_metadata_.mutable_unknown_fields<::PROTOBUF_NAMESPACE_ID::UnknownFieldSet>(),
+        _internal_metadata_.mutable_unknown_fields<std::string>(),
         ptr, ctx);
     CHK_(ptr != nullptr);
   }  // while
@@ -5546,8 +4226,8 @@ uint8_t* MapDataBlock::_InternalSerialize(
   }
 
   if (PROTOBUF_PREDICT_FALSE(_internal_metadata_.have_unknown_fields())) {
-    target = ::_pbi::WireFormat::InternalSerializeUnknownFieldsToArray(
-        _internal_metadata_.unknown_fields<::PROTOBUF_NAMESPACE_ID::UnknownFieldSet>(::PROTOBUF_NAMESPACE_ID::UnknownFieldSet::default_instance), target, stream);
+    target = stream->WriteRaw(_internal_metadata_.unknown_fields<std::string>(::PROTOBUF_NAMESPACE_ID::internal::GetEmptyString).data(),
+        static_cast<int>(_internal_metadata_.unknown_fields<std::string>(::PROTOBUF_NAMESPACE_ID::internal::GetEmptyString).size()), target);
   }
   // @@protoc_insertion_point(serialize_to_array_end:OsmAnd.OBF.MapDataBlock)
   return target;
@@ -5583,19 +4263,22 @@ size_t MapDataBlock::ByteSizeLong() const {
     }
 
   }
-  return MaybeComputeUnknownFieldsSize(total_size, &_impl_._cached_size_);
+  if (PROTOBUF_PREDICT_FALSE(_internal_metadata_.have_unknown_fields())) {
+    total_size += _internal_metadata_.unknown_fields<std::string>(::PROTOBUF_NAMESPACE_ID::internal::GetEmptyString).size();
+  }
+  int cached_size = ::_pbi::ToCachedSize(total_size);
+  SetCachedSize(cached_size);
+  return total_size;
 }
 
-const ::PROTOBUF_NAMESPACE_ID::Message::ClassData MapDataBlock::_class_data_ = {
-    ::PROTOBUF_NAMESPACE_ID::Message::CopyWithSourceCheck,
-    MapDataBlock::MergeImpl
-};
-const ::PROTOBUF_NAMESPACE_ID::Message::ClassData*MapDataBlock::GetClassData() const { return &_class_data_; }
+void MapDataBlock::CheckTypeAndMergeFrom(
+    const ::PROTOBUF_NAMESPACE_ID::MessageLite& from) {
+  MergeFrom(*::_pbi::DownCast<const MapDataBlock*>(
+      &from));
+}
 
-
-void MapDataBlock::MergeImpl(::PROTOBUF_NAMESPACE_ID::Message& to_msg, const ::PROTOBUF_NAMESPACE_ID::Message& from_msg) {
-  auto* const _this = static_cast<MapDataBlock*>(&to_msg);
-  auto& from = static_cast<const MapDataBlock&>(from_msg);
+void MapDataBlock::MergeFrom(const MapDataBlock& from) {
+  MapDataBlock* const _this = this;
   // @@protoc_insertion_point(class_specific_merge_from_start:OsmAnd.OBF.MapDataBlock)
   GOOGLE_DCHECK_NE(&from, _this);
   uint32_t cached_has_bits = 0;
@@ -5613,7 +4296,7 @@ void MapDataBlock::MergeImpl(::PROTOBUF_NAMESPACE_ID::Message& to_msg, const ::P
     }
     _this->_impl_._has_bits_[0] |= cached_has_bits;
   }
-  _this->_internal_metadata_.MergeFrom<::PROTOBUF_NAMESPACE_ID::UnknownFieldSet>(from._internal_metadata_);
+  _this->_internal_metadata_.MergeFrom<std::string>(from._internal_metadata_);
 }
 
 void MapDataBlock::CopyFrom(const MapDataBlock& from) {
@@ -5642,11 +4325,10 @@ void MapDataBlock::InternalSwap(MapDataBlock* other) {
           reinterpret_cast<char*>(&other->_impl_.stringtable_));
 }
 
-::PROTOBUF_NAMESPACE_ID::Metadata MapDataBlock::GetMetadata() const {
-  return ::_pbi::AssignDescriptors(
-      &descriptor_table_OBF_2eproto_getter, &descriptor_table_OBF_2eproto_once,
-      file_level_metadata_OBF_2eproto[8]);
+std::string MapDataBlock::GetTypeName() const {
+  return "OsmAnd.OBF.MapDataBlock";
 }
+
 
 // ===================================================================
 
@@ -5684,12 +4366,12 @@ class MapData::_Internal {
 
 MapData::MapData(::PROTOBUF_NAMESPACE_ID::Arena* arena,
                          bool is_message_owned)
-  : ::PROTOBUF_NAMESPACE_ID::Message(arena, is_message_owned) {
+  : ::PROTOBUF_NAMESPACE_ID::MessageLite(arena, is_message_owned) {
   SharedCtor(arena, is_message_owned);
   // @@protoc_insertion_point(arena_constructor:OsmAnd.OBF.MapData)
 }
 MapData::MapData(const MapData& from)
-  : ::PROTOBUF_NAMESPACE_ID::Message() {
+  : ::PROTOBUF_NAMESPACE_ID::MessageLite() {
   MapData* const _this = this; (void)_this;
   new (&_impl_) Impl_{
       decltype(_impl_._has_bits_){from._impl_._has_bits_}
@@ -5704,7 +4386,7 @@ MapData::MapData(const MapData& from)
     , decltype(_impl_.rasterbytes_){}
     , decltype(_impl_.id_){}};
 
-  _internal_metadata_.MergeFrom<::PROTOBUF_NAMESPACE_ID::UnknownFieldSet>(from._internal_metadata_);
+  _internal_metadata_.MergeFrom<std::string>(from._internal_metadata_);
   _impl_.coordinates_.InitDefault();
   #ifdef PROTOBUF_FORCE_COPY_DEFAULT_STRING
     _impl_.coordinates_.Set("", GetArenaForAllocation());
@@ -5814,7 +4496,7 @@ inline void MapData::SharedCtor(
 
 MapData::~MapData() {
   // @@protoc_insertion_point(destructor:OsmAnd.OBF.MapData)
-  if (auto *arena = _internal_metadata_.DeleteReturnArena<::PROTOBUF_NAMESPACE_ID::UnknownFieldSet>()) {
+  if (auto *arena = _internal_metadata_.DeleteReturnArena<std::string>()) {
   (void)arena;
     return;
   }
@@ -5870,7 +4552,7 @@ void MapData::Clear() {
   }
   _impl_.id_ = int64_t{0};
   _impl_._has_bits_.Clear();
-  _internal_metadata_.Clear<::PROTOBUF_NAMESPACE_ID::UnknownFieldSet>();
+  _internal_metadata_.Clear<std::string>();
 }
 
 const char* MapData::_InternalParse(const char* ptr, ::_pbi::ParseContext* ctx) {
@@ -5977,7 +4659,7 @@ const char* MapData::_InternalParse(const char* ptr, ::_pbi::ParseContext* ctx) 
     }
     ptr = UnknownFieldParse(
         tag,
-        _internal_metadata_.mutable_unknown_fields<::PROTOBUF_NAMESPACE_ID::UnknownFieldSet>(),
+        _internal_metadata_.mutable_unknown_fields<std::string>(),
         ptr, ctx);
     CHK_(ptr != nullptr);
   }  // while
@@ -6052,8 +4734,8 @@ uint8_t* MapData::_InternalSerialize(
   }
 
   if (PROTOBUF_PREDICT_FALSE(_internal_metadata_.have_unknown_fields())) {
-    target = ::_pbi::WireFormat::InternalSerializeUnknownFieldsToArray(
-        _internal_metadata_.unknown_fields<::PROTOBUF_NAMESPACE_ID::UnknownFieldSet>(::PROTOBUF_NAMESPACE_ID::UnknownFieldSet::default_instance), target, stream);
+    target = stream->WriteRaw(_internal_metadata_.unknown_fields<std::string>(::PROTOBUF_NAMESPACE_ID::internal::GetEmptyString).data(),
+        static_cast<int>(_internal_metadata_.unknown_fields<std::string>(::PROTOBUF_NAMESPACE_ID::internal::GetEmptyString).size()), target);
   }
   // @@protoc_insertion_point(serialize_to_array_end:OsmAnd.OBF.MapData)
   return target;
@@ -6152,19 +4834,22 @@ size_t MapData::ByteSizeLong() const {
     }
 
   }
-  return MaybeComputeUnknownFieldsSize(total_size, &_impl_._cached_size_);
+  if (PROTOBUF_PREDICT_FALSE(_internal_metadata_.have_unknown_fields())) {
+    total_size += _internal_metadata_.unknown_fields<std::string>(::PROTOBUF_NAMESPACE_ID::internal::GetEmptyString).size();
+  }
+  int cached_size = ::_pbi::ToCachedSize(total_size);
+  SetCachedSize(cached_size);
+  return total_size;
 }
 
-const ::PROTOBUF_NAMESPACE_ID::Message::ClassData MapData::_class_data_ = {
-    ::PROTOBUF_NAMESPACE_ID::Message::CopyWithSourceCheck,
-    MapData::MergeImpl
-};
-const ::PROTOBUF_NAMESPACE_ID::Message::ClassData*MapData::GetClassData() const { return &_class_data_; }
+void MapData::CheckTypeAndMergeFrom(
+    const ::PROTOBUF_NAMESPACE_ID::MessageLite& from) {
+  MergeFrom(*::_pbi::DownCast<const MapData*>(
+      &from));
+}
 
-
-void MapData::MergeImpl(::PROTOBUF_NAMESPACE_ID::Message& to_msg, const ::PROTOBUF_NAMESPACE_ID::Message& from_msg) {
-  auto* const _this = static_cast<MapData*>(&to_msg);
-  auto& from = static_cast<const MapData&>(from_msg);
+void MapData::MergeFrom(const MapData& from) {
+  MapData* const _this = this;
   // @@protoc_insertion_point(class_specific_merge_from_start:OsmAnd.OBF.MapData)
   GOOGLE_DCHECK_NE(&from, _this);
   uint32_t cached_has_bits = 0;
@@ -6199,7 +4884,7 @@ void MapData::MergeImpl(::PROTOBUF_NAMESPACE_ID::Message& to_msg, const ::PROTOB
     }
     _this->_impl_._has_bits_[0] |= cached_has_bits;
   }
-  _this->_internal_metadata_.MergeFrom<::PROTOBUF_NAMESPACE_ID::UnknownFieldSet>(from._internal_metadata_);
+  _this->_internal_metadata_.MergeFrom<std::string>(from._internal_metadata_);
 }
 
 void MapData::CopyFrom(const MapData& from) {
@@ -6252,11 +4937,10 @@ void MapData::InternalSwap(MapData* other) {
   swap(_impl_.id_, other->_impl_.id_);
 }
 
-::PROTOBUF_NAMESPACE_ID::Metadata MapData::GetMetadata() const {
-  return ::_pbi::AssignDescriptors(
-      &descriptor_table_OBF_2eproto_getter, &descriptor_table_OBF_2eproto_once,
-      file_level_metadata_OBF_2eproto[9]);
+std::string MapData::GetTypeName() const {
+  return "OsmAnd.OBF.MapData";
 }
+
 
 // ===================================================================
 
@@ -6273,12 +4957,12 @@ class OsmAndAddressIndex_CitiesIndex::_Internal {
 
 OsmAndAddressIndex_CitiesIndex::OsmAndAddressIndex_CitiesIndex(::PROTOBUF_NAMESPACE_ID::Arena* arena,
                          bool is_message_owned)
-  : ::PROTOBUF_NAMESPACE_ID::Message(arena, is_message_owned) {
+  : ::PROTOBUF_NAMESPACE_ID::MessageLite(arena, is_message_owned) {
   SharedCtor(arena, is_message_owned);
   // @@protoc_insertion_point(arena_constructor:OsmAnd.OBF.OsmAndAddressIndex.CitiesIndex)
 }
 OsmAndAddressIndex_CitiesIndex::OsmAndAddressIndex_CitiesIndex(const OsmAndAddressIndex_CitiesIndex& from)
-  : ::PROTOBUF_NAMESPACE_ID::Message() {
+  : ::PROTOBUF_NAMESPACE_ID::MessageLite() {
   OsmAndAddressIndex_CitiesIndex* const _this = this; (void)_this;
   new (&_impl_) Impl_{
       decltype(_impl_._has_bits_){from._impl_._has_bits_}
@@ -6287,7 +4971,7 @@ OsmAndAddressIndex_CitiesIndex::OsmAndAddressIndex_CitiesIndex(const OsmAndAddre
     , decltype(_impl_.blocks_){from._impl_.blocks_}
     , decltype(_impl_.type_){}};
 
-  _internal_metadata_.MergeFrom<::PROTOBUF_NAMESPACE_ID::UnknownFieldSet>(from._internal_metadata_);
+  _internal_metadata_.MergeFrom<std::string>(from._internal_metadata_);
   _this->_impl_.type_ = from._impl_.type_;
   // @@protoc_insertion_point(copy_constructor:OsmAnd.OBF.OsmAndAddressIndex.CitiesIndex)
 }
@@ -6307,7 +4991,7 @@ inline void OsmAndAddressIndex_CitiesIndex::SharedCtor(
 
 OsmAndAddressIndex_CitiesIndex::~OsmAndAddressIndex_CitiesIndex() {
   // @@protoc_insertion_point(destructor:OsmAnd.OBF.OsmAndAddressIndex.CitiesIndex)
-  if (auto *arena = _internal_metadata_.DeleteReturnArena<::PROTOBUF_NAMESPACE_ID::UnknownFieldSet>()) {
+  if (auto *arena = _internal_metadata_.DeleteReturnArena<std::string>()) {
   (void)arena;
     return;
   }
@@ -6334,7 +5018,7 @@ void OsmAndAddressIndex_CitiesIndex::Clear() {
   _impl_.blocks_.Clear();
   _impl_.type_ = 1;
   _impl_._has_bits_.Clear();
-  _internal_metadata_.Clear<::PROTOBUF_NAMESPACE_ID::UnknownFieldSet>();
+  _internal_metadata_.Clear<std::string>();
 }
 
 const char* OsmAndAddressIndex_CitiesIndex::_InternalParse(const char* ptr, ::_pbi::ParseContext* ctx) {
@@ -6394,7 +5078,7 @@ const char* OsmAndAddressIndex_CitiesIndex::_InternalParse(const char* ptr, ::_p
     }
     ptr = UnknownFieldParse(
         tag,
-        _internal_metadata_.mutable_unknown_fields<::PROTOBUF_NAMESPACE_ID::UnknownFieldSet>(),
+        _internal_metadata_.mutable_unknown_fields<std::string>(),
         ptr, ctx);
     CHK_(ptr != nullptr);
   }  // while
@@ -6438,8 +5122,8 @@ uint8_t* OsmAndAddressIndex_CitiesIndex::_InternalSerialize(
   }
 
   if (PROTOBUF_PREDICT_FALSE(_internal_metadata_.have_unknown_fields())) {
-    target = ::_pbi::WireFormat::InternalSerializeUnknownFieldsToArray(
-        _internal_metadata_.unknown_fields<::PROTOBUF_NAMESPACE_ID::UnknownFieldSet>(::PROTOBUF_NAMESPACE_ID::UnknownFieldSet::default_instance), target, stream);
+    target = stream->WriteRaw(_internal_metadata_.unknown_fields<std::string>(::PROTOBUF_NAMESPACE_ID::internal::GetEmptyString).data(),
+        static_cast<int>(_internal_metadata_.unknown_fields<std::string>(::PROTOBUF_NAMESPACE_ID::internal::GetEmptyString).size()), target);
   }
   // @@protoc_insertion_point(serialize_to_array_end:OsmAnd.OBF.OsmAndAddressIndex.CitiesIndex)
   return target;
@@ -6472,19 +5156,22 @@ size_t OsmAndAddressIndex_CitiesIndex::ByteSizeLong() const {
       ::PROTOBUF_NAMESPACE_ID::internal::WireFormatLite::MessageSize(msg);
   }
 
-  return MaybeComputeUnknownFieldsSize(total_size, &_impl_._cached_size_);
+  if (PROTOBUF_PREDICT_FALSE(_internal_metadata_.have_unknown_fields())) {
+    total_size += _internal_metadata_.unknown_fields<std::string>(::PROTOBUF_NAMESPACE_ID::internal::GetEmptyString).size();
+  }
+  int cached_size = ::_pbi::ToCachedSize(total_size);
+  SetCachedSize(cached_size);
+  return total_size;
 }
 
-const ::PROTOBUF_NAMESPACE_ID::Message::ClassData OsmAndAddressIndex_CitiesIndex::_class_data_ = {
-    ::PROTOBUF_NAMESPACE_ID::Message::CopyWithSourceCheck,
-    OsmAndAddressIndex_CitiesIndex::MergeImpl
-};
-const ::PROTOBUF_NAMESPACE_ID::Message::ClassData*OsmAndAddressIndex_CitiesIndex::GetClassData() const { return &_class_data_; }
+void OsmAndAddressIndex_CitiesIndex::CheckTypeAndMergeFrom(
+    const ::PROTOBUF_NAMESPACE_ID::MessageLite& from) {
+  MergeFrom(*::_pbi::DownCast<const OsmAndAddressIndex_CitiesIndex*>(
+      &from));
+}
 
-
-void OsmAndAddressIndex_CitiesIndex::MergeImpl(::PROTOBUF_NAMESPACE_ID::Message& to_msg, const ::PROTOBUF_NAMESPACE_ID::Message& from_msg) {
-  auto* const _this = static_cast<OsmAndAddressIndex_CitiesIndex*>(&to_msg);
-  auto& from = static_cast<const OsmAndAddressIndex_CitiesIndex&>(from_msg);
+void OsmAndAddressIndex_CitiesIndex::MergeFrom(const OsmAndAddressIndex_CitiesIndex& from) {
+  OsmAndAddressIndex_CitiesIndex* const _this = this;
   // @@protoc_insertion_point(class_specific_merge_from_start:OsmAnd.OBF.OsmAndAddressIndex.CitiesIndex)
   GOOGLE_DCHECK_NE(&from, _this);
   uint32_t cached_has_bits = 0;
@@ -6495,7 +5182,7 @@ void OsmAndAddressIndex_CitiesIndex::MergeImpl(::PROTOBUF_NAMESPACE_ID::Message&
   if (from._internal_has_type()) {
     _this->_internal_set_type(from._internal_type());
   }
-  _this->_internal_metadata_.MergeFrom<::PROTOBUF_NAMESPACE_ID::UnknownFieldSet>(from._internal_metadata_);
+  _this->_internal_metadata_.MergeFrom<std::string>(from._internal_metadata_);
 }
 
 void OsmAndAddressIndex_CitiesIndex::CopyFrom(const OsmAndAddressIndex_CitiesIndex& from) {
@@ -6523,11 +5210,10 @@ void OsmAndAddressIndex_CitiesIndex::InternalSwap(OsmAndAddressIndex_CitiesIndex
   swap(_impl_.type_, other->_impl_.type_);
 }
 
-::PROTOBUF_NAMESPACE_ID::Metadata OsmAndAddressIndex_CitiesIndex::GetMetadata() const {
-  return ::_pbi::AssignDescriptors(
-      &descriptor_table_OBF_2eproto_getter, &descriptor_table_OBF_2eproto_once,
-      file_level_metadata_OBF_2eproto[10]);
+std::string OsmAndAddressIndex_CitiesIndex::GetTypeName() const {
+  return "OsmAnd.OBF.OsmAndAddressIndex.CitiesIndex";
 }
+
 
 // ===================================================================
 
@@ -6571,12 +5257,12 @@ OsmAndAddressIndex::_Internal::nameindex(const OsmAndAddressIndex* msg) {
 }
 OsmAndAddressIndex::OsmAndAddressIndex(::PROTOBUF_NAMESPACE_ID::Arena* arena,
                          bool is_message_owned)
-  : ::PROTOBUF_NAMESPACE_ID::Message(arena, is_message_owned) {
+  : ::PROTOBUF_NAMESPACE_ID::MessageLite(arena, is_message_owned) {
   SharedCtor(arena, is_message_owned);
   // @@protoc_insertion_point(arena_constructor:OsmAnd.OBF.OsmAndAddressIndex)
 }
 OsmAndAddressIndex::OsmAndAddressIndex(const OsmAndAddressIndex& from)
-  : ::PROTOBUF_NAMESPACE_ID::Message() {
+  : ::PROTOBUF_NAMESPACE_ID::MessageLite() {
   OsmAndAddressIndex* const _this = this; (void)_this;
   new (&_impl_) Impl_{
       decltype(_impl_._has_bits_){from._impl_._has_bits_}
@@ -6588,7 +5274,7 @@ OsmAndAddressIndex::OsmAndAddressIndex(const OsmAndAddressIndex& from)
     , decltype(_impl_.attributetagstable_){nullptr}
     , decltype(_impl_.nameindex_){nullptr}};
 
-  _internal_metadata_.MergeFrom<::PROTOBUF_NAMESPACE_ID::UnknownFieldSet>(from._internal_metadata_);
+  _internal_metadata_.MergeFrom<std::string>(from._internal_metadata_);
   _impl_.name_.InitDefault();
   #ifdef PROTOBUF_FORCE_COPY_DEFAULT_STRING
     _impl_.name_.Set("", GetArenaForAllocation());
@@ -6643,7 +5329,7 @@ inline void OsmAndAddressIndex::SharedCtor(
 
 OsmAndAddressIndex::~OsmAndAddressIndex() {
   // @@protoc_insertion_point(destructor:OsmAnd.OBF.OsmAndAddressIndex)
-  if (auto *arena = _internal_metadata_.DeleteReturnArena<::PROTOBUF_NAMESPACE_ID::UnknownFieldSet>()) {
+  if (auto *arena = _internal_metadata_.DeleteReturnArena<std::string>()) {
   (void)arena;
     return;
   }
@@ -6693,7 +5379,7 @@ void OsmAndAddressIndex::Clear() {
     }
   }
   _impl_._has_bits_.Clear();
-  _internal_metadata_.Clear<::PROTOBUF_NAMESPACE_ID::UnknownFieldSet>();
+  _internal_metadata_.Clear<std::string>();
 }
 
 const char* OsmAndAddressIndex::_InternalParse(const char* ptr, ::_pbi::ParseContext* ctx) {
@@ -6709,9 +5395,6 @@ const char* OsmAndAddressIndex::_InternalParse(const char* ptr, ::_pbi::ParseCon
           auto str = _internal_mutable_name();
           ptr = ::_pbi::InlineGreedyStringParser(str, ptr, ctx);
           CHK_(ptr);
-          #ifndef NDEBUG
-          ::_pbi::VerifyUTF8(str, "OsmAnd.OBF.OsmAndAddressIndex.name");
-          #endif  // !NDEBUG
         } else
           goto handle_unusual;
         continue;
@@ -6721,9 +5404,6 @@ const char* OsmAndAddressIndex::_InternalParse(const char* ptr, ::_pbi::ParseCon
           auto str = _internal_mutable_name_en();
           ptr = ::_pbi::InlineGreedyStringParser(str, ptr, ctx);
           CHK_(ptr);
-          #ifndef NDEBUG
-          ::_pbi::VerifyUTF8(str, "OsmAnd.OBF.OsmAndAddressIndex.name_en");
-          #endif  // !NDEBUG
         } else
           goto handle_unusual;
         continue;
@@ -6775,7 +5455,7 @@ const char* OsmAndAddressIndex::_InternalParse(const char* ptr, ::_pbi::ParseCon
     }
     ptr = UnknownFieldParse(
         tag,
-        _internal_metadata_.mutable_unknown_fields<::PROTOBUF_NAMESPACE_ID::UnknownFieldSet>(),
+        _internal_metadata_.mutable_unknown_fields<std::string>(),
         ptr, ctx);
     CHK_(ptr != nullptr);
   }  // while
@@ -6797,20 +5477,12 @@ uint8_t* OsmAndAddressIndex::_InternalSerialize(
   cached_has_bits = _impl_._has_bits_[0];
   // required string name = 1;
   if (cached_has_bits & 0x00000001u) {
-    ::PROTOBUF_NAMESPACE_ID::internal::WireFormat::VerifyUTF8StringNamedField(
-      this->_internal_name().data(), static_cast<int>(this->_internal_name().length()),
-      ::PROTOBUF_NAMESPACE_ID::internal::WireFormat::SERIALIZE,
-      "OsmAnd.OBF.OsmAndAddressIndex.name");
     target = stream->WriteStringMaybeAliased(
         1, this->_internal_name(), target);
   }
 
   // optional string name_en = 2;
   if (cached_has_bits & 0x00000002u) {
-    ::PROTOBUF_NAMESPACE_ID::internal::WireFormat::VerifyUTF8StringNamedField(
-      this->_internal_name_en().data(), static_cast<int>(this->_internal_name_en().length()),
-      ::PROTOBUF_NAMESPACE_ID::internal::WireFormat::SERIALIZE,
-      "OsmAnd.OBF.OsmAndAddressIndex.name_en");
     target = stream->WriteStringMaybeAliased(
         2, this->_internal_name_en(), target);
   }
@@ -6845,8 +5517,8 @@ uint8_t* OsmAndAddressIndex::_InternalSerialize(
   }
 
   if (PROTOBUF_PREDICT_FALSE(_internal_metadata_.have_unknown_fields())) {
-    target = ::_pbi::WireFormat::InternalSerializeUnknownFieldsToArray(
-        _internal_metadata_.unknown_fields<::PROTOBUF_NAMESPACE_ID::UnknownFieldSet>(::PROTOBUF_NAMESPACE_ID::UnknownFieldSet::default_instance), target, stream);
+    target = stream->WriteRaw(_internal_metadata_.unknown_fields<std::string>(::PROTOBUF_NAMESPACE_ID::internal::GetEmptyString).data(),
+        static_cast<int>(_internal_metadata_.unknown_fields<std::string>(::PROTOBUF_NAMESPACE_ID::internal::GetEmptyString).size()), target);
   }
   // @@protoc_insertion_point(serialize_to_array_end:OsmAnd.OBF.OsmAndAddressIndex)
   return target;
@@ -6904,19 +5576,22 @@ size_t OsmAndAddressIndex::ByteSizeLong() const {
     }
 
   }
-  return MaybeComputeUnknownFieldsSize(total_size, &_impl_._cached_size_);
+  if (PROTOBUF_PREDICT_FALSE(_internal_metadata_.have_unknown_fields())) {
+    total_size += _internal_metadata_.unknown_fields<std::string>(::PROTOBUF_NAMESPACE_ID::internal::GetEmptyString).size();
+  }
+  int cached_size = ::_pbi::ToCachedSize(total_size);
+  SetCachedSize(cached_size);
+  return total_size;
 }
 
-const ::PROTOBUF_NAMESPACE_ID::Message::ClassData OsmAndAddressIndex::_class_data_ = {
-    ::PROTOBUF_NAMESPACE_ID::Message::CopyWithSourceCheck,
-    OsmAndAddressIndex::MergeImpl
-};
-const ::PROTOBUF_NAMESPACE_ID::Message::ClassData*OsmAndAddressIndex::GetClassData() const { return &_class_data_; }
+void OsmAndAddressIndex::CheckTypeAndMergeFrom(
+    const ::PROTOBUF_NAMESPACE_ID::MessageLite& from) {
+  MergeFrom(*::_pbi::DownCast<const OsmAndAddressIndex*>(
+      &from));
+}
 
-
-void OsmAndAddressIndex::MergeImpl(::PROTOBUF_NAMESPACE_ID::Message& to_msg, const ::PROTOBUF_NAMESPACE_ID::Message& from_msg) {
-  auto* const _this = static_cast<OsmAndAddressIndex*>(&to_msg);
-  auto& from = static_cast<const OsmAndAddressIndex&>(from_msg);
+void OsmAndAddressIndex::MergeFrom(const OsmAndAddressIndex& from) {
+  OsmAndAddressIndex* const _this = this;
   // @@protoc_insertion_point(class_specific_merge_from_start:OsmAnd.OBF.OsmAndAddressIndex)
   GOOGLE_DCHECK_NE(&from, _this);
   uint32_t cached_has_bits = 0;
@@ -6944,7 +5619,7 @@ void OsmAndAddressIndex::MergeImpl(::PROTOBUF_NAMESPACE_ID::Message& to_msg, con
           from._internal_nameindex());
     }
   }
-  _this->_internal_metadata_.MergeFrom<::PROTOBUF_NAMESPACE_ID::UnknownFieldSet>(from._internal_metadata_);
+  _this->_internal_metadata_.MergeFrom<std::string>(from._internal_metadata_);
 }
 
 void OsmAndAddressIndex::CopyFrom(const OsmAndAddressIndex& from) {
@@ -6990,11 +5665,10 @@ void OsmAndAddressIndex::InternalSwap(OsmAndAddressIndex* other) {
           reinterpret_cast<char*>(&other->_impl_.boundaries_));
 }
 
-::PROTOBUF_NAMESPACE_ID::Metadata OsmAndAddressIndex::GetMetadata() const {
-  return ::_pbi::AssignDescriptors(
-      &descriptor_table_OBF_2eproto_getter, &descriptor_table_OBF_2eproto_once,
-      file_level_metadata_OBF_2eproto[11]);
+std::string OsmAndAddressIndex::GetTypeName() const {
+  return "OsmAnd.OBF.OsmAndAddressIndex";
 }
+
 
 // ===================================================================
 
@@ -7004,19 +5678,19 @@ class OsmAndAddressNameIndexData_AddressNameIndexData::_Internal {
 
 OsmAndAddressNameIndexData_AddressNameIndexData::OsmAndAddressNameIndexData_AddressNameIndexData(::PROTOBUF_NAMESPACE_ID::Arena* arena,
                          bool is_message_owned)
-  : ::PROTOBUF_NAMESPACE_ID::Message(arena, is_message_owned) {
+  : ::PROTOBUF_NAMESPACE_ID::MessageLite(arena, is_message_owned) {
   SharedCtor(arena, is_message_owned);
   // @@protoc_insertion_point(arena_constructor:OsmAnd.OBF.OsmAndAddressNameIndexData.AddressNameIndexData)
 }
 OsmAndAddressNameIndexData_AddressNameIndexData::OsmAndAddressNameIndexData_AddressNameIndexData(const OsmAndAddressNameIndexData_AddressNameIndexData& from)
-  : ::PROTOBUF_NAMESPACE_ID::Message() {
+  : ::PROTOBUF_NAMESPACE_ID::MessageLite() {
   OsmAndAddressNameIndexData_AddressNameIndexData* const _this = this; (void)_this;
   new (&_impl_) Impl_{
       decltype(_impl_.suffixesdictionary_){from._impl_.suffixesdictionary_}
     , decltype(_impl_.atom_){from._impl_.atom_}
     , /*decltype(_impl_._cached_size_)*/{}};
 
-  _internal_metadata_.MergeFrom<::PROTOBUF_NAMESPACE_ID::UnknownFieldSet>(from._internal_metadata_);
+  _internal_metadata_.MergeFrom<std::string>(from._internal_metadata_);
   // @@protoc_insertion_point(copy_constructor:OsmAnd.OBF.OsmAndAddressNameIndexData.AddressNameIndexData)
 }
 
@@ -7033,7 +5707,7 @@ inline void OsmAndAddressNameIndexData_AddressNameIndexData::SharedCtor(
 
 OsmAndAddressNameIndexData_AddressNameIndexData::~OsmAndAddressNameIndexData_AddressNameIndexData() {
   // @@protoc_insertion_point(destructor:OsmAnd.OBF.OsmAndAddressNameIndexData.AddressNameIndexData)
-  if (auto *arena = _internal_metadata_.DeleteReturnArena<::PROTOBUF_NAMESPACE_ID::UnknownFieldSet>()) {
+  if (auto *arena = _internal_metadata_.DeleteReturnArena<std::string>()) {
   (void)arena;
     return;
   }
@@ -7058,7 +5732,7 @@ void OsmAndAddressNameIndexData_AddressNameIndexData::Clear() {
 
   _impl_.suffixesdictionary_.Clear();
   _impl_.atom_.Clear();
-  _internal_metadata_.Clear<::PROTOBUF_NAMESPACE_ID::UnknownFieldSet>();
+  _internal_metadata_.Clear<std::string>();
 }
 
 const char* OsmAndAddressNameIndexData_AddressNameIndexData::_InternalParse(const char* ptr, ::_pbi::ParseContext* ctx) {
@@ -7076,9 +5750,6 @@ const char* OsmAndAddressNameIndexData_AddressNameIndexData::_InternalParse(cons
             auto str = _internal_add_suffixesdictionary();
             ptr = ::_pbi::InlineGreedyStringParser(str, ptr, ctx);
             CHK_(ptr);
-            #ifndef NDEBUG
-            ::_pbi::VerifyUTF8(str, "OsmAnd.OBF.OsmAndAddressNameIndexData.AddressNameIndexData.suffixesDictionary");
-            #endif  // !NDEBUG
             if (!ctx->DataAvailable(ptr)) break;
           } while (::PROTOBUF_NAMESPACE_ID::internal::ExpectTag<18>(ptr));
         } else
@@ -7108,7 +5779,7 @@ const char* OsmAndAddressNameIndexData_AddressNameIndexData::_InternalParse(cons
     }
     ptr = UnknownFieldParse(
         tag,
-        _internal_metadata_.mutable_unknown_fields<::PROTOBUF_NAMESPACE_ID::UnknownFieldSet>(),
+        _internal_metadata_.mutable_unknown_fields<std::string>(),
         ptr, ctx);
     CHK_(ptr != nullptr);
   }  // while
@@ -7129,10 +5800,6 @@ uint8_t* OsmAndAddressNameIndexData_AddressNameIndexData::_InternalSerialize(
   // repeated string suffixesDictionary = 2;
   for (int i = 0, n = this->_internal_suffixesdictionary_size(); i < n; i++) {
     const auto& s = this->_internal_suffixesdictionary(i);
-    ::PROTOBUF_NAMESPACE_ID::internal::WireFormat::VerifyUTF8StringNamedField(
-      s.data(), static_cast<int>(s.length()),
-      ::PROTOBUF_NAMESPACE_ID::internal::WireFormat::SERIALIZE,
-      "OsmAnd.OBF.OsmAndAddressNameIndexData.AddressNameIndexData.suffixesDictionary");
     target = stream->WriteString(2, s, target);
   }
 
@@ -7145,8 +5812,8 @@ uint8_t* OsmAndAddressNameIndexData_AddressNameIndexData::_InternalSerialize(
   }
 
   if (PROTOBUF_PREDICT_FALSE(_internal_metadata_.have_unknown_fields())) {
-    target = ::_pbi::WireFormat::InternalSerializeUnknownFieldsToArray(
-        _internal_metadata_.unknown_fields<::PROTOBUF_NAMESPACE_ID::UnknownFieldSet>(::PROTOBUF_NAMESPACE_ID::UnknownFieldSet::default_instance), target, stream);
+    target = stream->WriteRaw(_internal_metadata_.unknown_fields<std::string>(::PROTOBUF_NAMESPACE_ID::internal::GetEmptyString).data(),
+        static_cast<int>(_internal_metadata_.unknown_fields<std::string>(::PROTOBUF_NAMESPACE_ID::internal::GetEmptyString).size()), target);
   }
   // @@protoc_insertion_point(serialize_to_array_end:OsmAnd.OBF.OsmAndAddressNameIndexData.AddressNameIndexData)
   return target;
@@ -7175,19 +5842,22 @@ size_t OsmAndAddressNameIndexData_AddressNameIndexData::ByteSizeLong() const {
       ::PROTOBUF_NAMESPACE_ID::internal::WireFormatLite::MessageSize(msg);
   }
 
-  return MaybeComputeUnknownFieldsSize(total_size, &_impl_._cached_size_);
+  if (PROTOBUF_PREDICT_FALSE(_internal_metadata_.have_unknown_fields())) {
+    total_size += _internal_metadata_.unknown_fields<std::string>(::PROTOBUF_NAMESPACE_ID::internal::GetEmptyString).size();
+  }
+  int cached_size = ::_pbi::ToCachedSize(total_size);
+  SetCachedSize(cached_size);
+  return total_size;
 }
 
-const ::PROTOBUF_NAMESPACE_ID::Message::ClassData OsmAndAddressNameIndexData_AddressNameIndexData::_class_data_ = {
-    ::PROTOBUF_NAMESPACE_ID::Message::CopyWithSourceCheck,
-    OsmAndAddressNameIndexData_AddressNameIndexData::MergeImpl
-};
-const ::PROTOBUF_NAMESPACE_ID::Message::ClassData*OsmAndAddressNameIndexData_AddressNameIndexData::GetClassData() const { return &_class_data_; }
+void OsmAndAddressNameIndexData_AddressNameIndexData::CheckTypeAndMergeFrom(
+    const ::PROTOBUF_NAMESPACE_ID::MessageLite& from) {
+  MergeFrom(*::_pbi::DownCast<const OsmAndAddressNameIndexData_AddressNameIndexData*>(
+      &from));
+}
 
-
-void OsmAndAddressNameIndexData_AddressNameIndexData::MergeImpl(::PROTOBUF_NAMESPACE_ID::Message& to_msg, const ::PROTOBUF_NAMESPACE_ID::Message& from_msg) {
-  auto* const _this = static_cast<OsmAndAddressNameIndexData_AddressNameIndexData*>(&to_msg);
-  auto& from = static_cast<const OsmAndAddressNameIndexData_AddressNameIndexData&>(from_msg);
+void OsmAndAddressNameIndexData_AddressNameIndexData::MergeFrom(const OsmAndAddressNameIndexData_AddressNameIndexData& from) {
+  OsmAndAddressNameIndexData_AddressNameIndexData* const _this = this;
   // @@protoc_insertion_point(class_specific_merge_from_start:OsmAnd.OBF.OsmAndAddressNameIndexData.AddressNameIndexData)
   GOOGLE_DCHECK_NE(&from, _this);
   uint32_t cached_has_bits = 0;
@@ -7195,7 +5865,7 @@ void OsmAndAddressNameIndexData_AddressNameIndexData::MergeImpl(::PROTOBUF_NAMES
 
   _this->_impl_.suffixesdictionary_.MergeFrom(from._impl_.suffixesdictionary_);
   _this->_impl_.atom_.MergeFrom(from._impl_.atom_);
-  _this->_internal_metadata_.MergeFrom<::PROTOBUF_NAMESPACE_ID::UnknownFieldSet>(from._internal_metadata_);
+  _this->_internal_metadata_.MergeFrom<std::string>(from._internal_metadata_);
 }
 
 void OsmAndAddressNameIndexData_AddressNameIndexData::CopyFrom(const OsmAndAddressNameIndexData_AddressNameIndexData& from) {
@@ -7218,11 +5888,10 @@ void OsmAndAddressNameIndexData_AddressNameIndexData::InternalSwap(OsmAndAddress
   _impl_.atom_.InternalSwap(&other->_impl_.atom_);
 }
 
-::PROTOBUF_NAMESPACE_ID::Metadata OsmAndAddressNameIndexData_AddressNameIndexData::GetMetadata() const {
-  return ::_pbi::AssignDescriptors(
-      &descriptor_table_OBF_2eproto_getter, &descriptor_table_OBF_2eproto_once,
-      file_level_metadata_OBF_2eproto[12]);
+std::string OsmAndAddressNameIndexData_AddressNameIndexData::GetTypeName() const {
+  return "OsmAnd.OBF.OsmAndAddressNameIndexData.AddressNameIndexData";
 }
+
 
 // ===================================================================
 
@@ -7244,12 +5913,12 @@ OsmAndAddressNameIndexData::_Internal::table(const OsmAndAddressNameIndexData* m
 }
 OsmAndAddressNameIndexData::OsmAndAddressNameIndexData(::PROTOBUF_NAMESPACE_ID::Arena* arena,
                          bool is_message_owned)
-  : ::PROTOBUF_NAMESPACE_ID::Message(arena, is_message_owned) {
+  : ::PROTOBUF_NAMESPACE_ID::MessageLite(arena, is_message_owned) {
   SharedCtor(arena, is_message_owned);
   // @@protoc_insertion_point(arena_constructor:OsmAnd.OBF.OsmAndAddressNameIndexData)
 }
 OsmAndAddressNameIndexData::OsmAndAddressNameIndexData(const OsmAndAddressNameIndexData& from)
-  : ::PROTOBUF_NAMESPACE_ID::Message() {
+  : ::PROTOBUF_NAMESPACE_ID::MessageLite() {
   OsmAndAddressNameIndexData* const _this = this; (void)_this;
   new (&_impl_) Impl_{
       decltype(_impl_._has_bits_){from._impl_._has_bits_}
@@ -7257,7 +5926,7 @@ OsmAndAddressNameIndexData::OsmAndAddressNameIndexData(const OsmAndAddressNameIn
     , decltype(_impl_.atom_){from._impl_.atom_}
     , decltype(_impl_.table_){nullptr}};
 
-  _internal_metadata_.MergeFrom<::PROTOBUF_NAMESPACE_ID::UnknownFieldSet>(from._internal_metadata_);
+  _internal_metadata_.MergeFrom<std::string>(from._internal_metadata_);
   if (from._internal_has_table()) {
     _this->_impl_.table_ = new ::OsmAnd::OBF::IndexedStringTable(*from._impl_.table_);
   }
@@ -7278,7 +5947,7 @@ inline void OsmAndAddressNameIndexData::SharedCtor(
 
 OsmAndAddressNameIndexData::~OsmAndAddressNameIndexData() {
   // @@protoc_insertion_point(destructor:OsmAnd.OBF.OsmAndAddressNameIndexData)
-  if (auto *arena = _internal_metadata_.DeleteReturnArena<::PROTOBUF_NAMESPACE_ID::UnknownFieldSet>()) {
+  if (auto *arena = _internal_metadata_.DeleteReturnArena<std::string>()) {
   (void)arena;
     return;
   }
@@ -7308,7 +5977,7 @@ void OsmAndAddressNameIndexData::Clear() {
     _impl_.table_->Clear();
   }
   _impl_._has_bits_.Clear();
-  _internal_metadata_.Clear<::PROTOBUF_NAMESPACE_ID::UnknownFieldSet>();
+  _internal_metadata_.Clear<std::string>();
 }
 
 const char* OsmAndAddressNameIndexData::_InternalParse(const char* ptr, ::_pbi::ParseContext* ctx) {
@@ -7350,7 +6019,7 @@ const char* OsmAndAddressNameIndexData::_InternalParse(const char* ptr, ::_pbi::
     }
     ptr = UnknownFieldParse(
         tag,
-        _internal_metadata_.mutable_unknown_fields<::PROTOBUF_NAMESPACE_ID::UnknownFieldSet>(),
+        _internal_metadata_.mutable_unknown_fields<std::string>(),
         ptr, ctx);
     CHK_(ptr != nullptr);
   }  // while
@@ -7386,8 +6055,8 @@ uint8_t* OsmAndAddressNameIndexData::_InternalSerialize(
   }
 
   if (PROTOBUF_PREDICT_FALSE(_internal_metadata_.have_unknown_fields())) {
-    target = ::_pbi::WireFormat::InternalSerializeUnknownFieldsToArray(
-        _internal_metadata_.unknown_fields<::PROTOBUF_NAMESPACE_ID::UnknownFieldSet>(::PROTOBUF_NAMESPACE_ID::UnknownFieldSet::default_instance), target, stream);
+    target = stream->WriteRaw(_internal_metadata_.unknown_fields<std::string>(::PROTOBUF_NAMESPACE_ID::internal::GetEmptyString).data(),
+        static_cast<int>(_internal_metadata_.unknown_fields<std::string>(::PROTOBUF_NAMESPACE_ID::internal::GetEmptyString).size()), target);
   }
   // @@protoc_insertion_point(serialize_to_array_end:OsmAnd.OBF.OsmAndAddressNameIndexData)
   return target;
@@ -7414,19 +6083,22 @@ size_t OsmAndAddressNameIndexData::ByteSizeLong() const {
       ::PROTOBUF_NAMESPACE_ID::internal::WireFormatLite::MessageSize(msg);
   }
 
-  return MaybeComputeUnknownFieldsSize(total_size, &_impl_._cached_size_);
+  if (PROTOBUF_PREDICT_FALSE(_internal_metadata_.have_unknown_fields())) {
+    total_size += _internal_metadata_.unknown_fields<std::string>(::PROTOBUF_NAMESPACE_ID::internal::GetEmptyString).size();
+  }
+  int cached_size = ::_pbi::ToCachedSize(total_size);
+  SetCachedSize(cached_size);
+  return total_size;
 }
 
-const ::PROTOBUF_NAMESPACE_ID::Message::ClassData OsmAndAddressNameIndexData::_class_data_ = {
-    ::PROTOBUF_NAMESPACE_ID::Message::CopyWithSourceCheck,
-    OsmAndAddressNameIndexData::MergeImpl
-};
-const ::PROTOBUF_NAMESPACE_ID::Message::ClassData*OsmAndAddressNameIndexData::GetClassData() const { return &_class_data_; }
+void OsmAndAddressNameIndexData::CheckTypeAndMergeFrom(
+    const ::PROTOBUF_NAMESPACE_ID::MessageLite& from) {
+  MergeFrom(*::_pbi::DownCast<const OsmAndAddressNameIndexData*>(
+      &from));
+}
 
-
-void OsmAndAddressNameIndexData::MergeImpl(::PROTOBUF_NAMESPACE_ID::Message& to_msg, const ::PROTOBUF_NAMESPACE_ID::Message& from_msg) {
-  auto* const _this = static_cast<OsmAndAddressNameIndexData*>(&to_msg);
-  auto& from = static_cast<const OsmAndAddressNameIndexData&>(from_msg);
+void OsmAndAddressNameIndexData::MergeFrom(const OsmAndAddressNameIndexData& from) {
+  OsmAndAddressNameIndexData* const _this = this;
   // @@protoc_insertion_point(class_specific_merge_from_start:OsmAnd.OBF.OsmAndAddressNameIndexData)
   GOOGLE_DCHECK_NE(&from, _this);
   uint32_t cached_has_bits = 0;
@@ -7437,7 +6109,7 @@ void OsmAndAddressNameIndexData::MergeImpl(::PROTOBUF_NAMESPACE_ID::Message& to_
     _this->_internal_mutable_table()->::OsmAnd::OBF::IndexedStringTable::MergeFrom(
         from._internal_table());
   }
-  _this->_internal_metadata_.MergeFrom<::PROTOBUF_NAMESPACE_ID::UnknownFieldSet>(from._internal_metadata_);
+  _this->_internal_metadata_.MergeFrom<std::string>(from._internal_metadata_);
 }
 
 void OsmAndAddressNameIndexData::CopyFrom(const OsmAndAddressNameIndexData& from) {
@@ -7462,11 +6134,10 @@ void OsmAndAddressNameIndexData::InternalSwap(OsmAndAddressNameIndexData* other)
   swap(_impl_.table_, other->_impl_.table_);
 }
 
-::PROTOBUF_NAMESPACE_ID::Metadata OsmAndAddressNameIndexData::GetMetadata() const {
-  return ::_pbi::AssignDescriptors(
-      &descriptor_table_OBF_2eproto_getter, &descriptor_table_OBF_2eproto_once,
-      file_level_metadata_OBF_2eproto[13]);
+std::string OsmAndAddressNameIndexData::GetTypeName() const {
+  return "OsmAnd.OBF.OsmAndAddressNameIndexData";
 }
+
 
 // ===================================================================
 
@@ -7492,12 +6163,12 @@ class AddressNameIndexDataAtom::_Internal {
 
 AddressNameIndexDataAtom::AddressNameIndexDataAtom(::PROTOBUF_NAMESPACE_ID::Arena* arena,
                          bool is_message_owned)
-  : ::PROTOBUF_NAMESPACE_ID::Message(arena, is_message_owned) {
+  : ::PROTOBUF_NAMESPACE_ID::MessageLite(arena, is_message_owned) {
   SharedCtor(arena, is_message_owned);
   // @@protoc_insertion_point(arena_constructor:OsmAnd.OBF.AddressNameIndexDataAtom)
 }
 AddressNameIndexDataAtom::AddressNameIndexDataAtom(const AddressNameIndexDataAtom& from)
-  : ::PROTOBUF_NAMESPACE_ID::Message() {
+  : ::PROTOBUF_NAMESPACE_ID::MessageLite() {
   AddressNameIndexDataAtom* const _this = this; (void)_this;
   new (&_impl_) Impl_{
       decltype(_impl_._has_bits_){from._impl_._has_bits_}
@@ -7512,7 +6183,7 @@ AddressNameIndexDataAtom::AddressNameIndexDataAtom(const AddressNameIndexDataAto
     , decltype(_impl_.extrasuffix_){}
     , decltype(_impl_.type_){}};
 
-  _internal_metadata_.MergeFrom<::PROTOBUF_NAMESPACE_ID::UnknownFieldSet>(from._internal_metadata_);
+  _internal_metadata_.MergeFrom<std::string>(from._internal_metadata_);
   _impl_.name_.InitDefault();
   #ifdef PROTOBUF_FORCE_COPY_DEFAULT_STRING
     _impl_.name_.Set("", GetArenaForAllocation());
@@ -7574,7 +6245,7 @@ inline void AddressNameIndexDataAtom::SharedCtor(
 
 AddressNameIndexDataAtom::~AddressNameIndexDataAtom() {
   // @@protoc_insertion_point(destructor:OsmAnd.OBF.AddressNameIndexDataAtom)
-  if (auto *arena = _internal_metadata_.DeleteReturnArena<::PROTOBUF_NAMESPACE_ID::UnknownFieldSet>()) {
+  if (auto *arena = _internal_metadata_.DeleteReturnArena<std::string>()) {
   (void)arena;
     return;
   }
@@ -7622,7 +6293,7 @@ void AddressNameIndexDataAtom::Clear() {
   }
   _impl_.type_ = 0u;
   _impl_._has_bits_.Clear();
-  _internal_metadata_.Clear<::PROTOBUF_NAMESPACE_ID::UnknownFieldSet>();
+  _internal_metadata_.Clear<std::string>();
 }
 
 const char* AddressNameIndexDataAtom::_InternalParse(const char* ptr, ::_pbi::ParseContext* ctx) {
@@ -7638,9 +6309,6 @@ const char* AddressNameIndexDataAtom::_InternalParse(const char* ptr, ::_pbi::Pa
           auto str = _internal_mutable_name();
           ptr = ::_pbi::InlineGreedyStringParser(str, ptr, ctx);
           CHK_(ptr);
-          #ifndef NDEBUG
-          ::_pbi::VerifyUTF8(str, "OsmAnd.OBF.AddressNameIndexDataAtom.name");
-          #endif  // !NDEBUG
         } else
           goto handle_unusual;
         continue;
@@ -7650,9 +6318,6 @@ const char* AddressNameIndexDataAtom::_InternalParse(const char* ptr, ::_pbi::Pa
           auto str = _internal_mutable_nameen();
           ptr = ::_pbi::InlineGreedyStringParser(str, ptr, ctx);
           CHK_(ptr);
-          #ifndef NDEBUG
-          ::_pbi::VerifyUTF8(str, "OsmAnd.OBF.AddressNameIndexDataAtom.nameEn");
-          #endif  // !NDEBUG
         } else
           goto handle_unusual;
         continue;
@@ -7751,9 +6416,6 @@ const char* AddressNameIndexDataAtom::_InternalParse(const char* ptr, ::_pbi::Pa
           auto str = _internal_mutable_extrasuffix();
           ptr = ::_pbi::InlineGreedyStringParser(str, ptr, ctx);
           CHK_(ptr);
-          #ifndef NDEBUG
-          ::_pbi::VerifyUTF8(str, "OsmAnd.OBF.AddressNameIndexDataAtom.extraSuffix");
-          #endif  // !NDEBUG
         } else
           goto handle_unusual;
         continue;
@@ -7768,7 +6430,7 @@ const char* AddressNameIndexDataAtom::_InternalParse(const char* ptr, ::_pbi::Pa
     }
     ptr = UnknownFieldParse(
         tag,
-        _internal_metadata_.mutable_unknown_fields<::PROTOBUF_NAMESPACE_ID::UnknownFieldSet>(),
+        _internal_metadata_.mutable_unknown_fields<std::string>(),
         ptr, ctx);
     CHK_(ptr != nullptr);
   }  // while
@@ -7790,20 +6452,12 @@ uint8_t* AddressNameIndexDataAtom::_InternalSerialize(
   cached_has_bits = _impl_._has_bits_[0];
   // optional string name = 1;
   if (cached_has_bits & 0x00000001u) {
-    ::PROTOBUF_NAMESPACE_ID::internal::WireFormat::VerifyUTF8StringNamedField(
-      this->_internal_name().data(), static_cast<int>(this->_internal_name().length()),
-      ::PROTOBUF_NAMESPACE_ID::internal::WireFormat::SERIALIZE,
-      "OsmAnd.OBF.AddressNameIndexDataAtom.name");
     target = stream->WriteStringMaybeAliased(
         1, this->_internal_name(), target);
   }
 
   // optional string nameEn = 2;
   if (cached_has_bits & 0x00000002u) {
-    ::PROTOBUF_NAMESPACE_ID::internal::WireFormat::VerifyUTF8StringNamedField(
-      this->_internal_nameen().data(), static_cast<int>(this->_internal_nameen().length()),
-      ::PROTOBUF_NAMESPACE_ID::internal::WireFormat::SERIALIZE,
-      "OsmAnd.OBF.AddressNameIndexDataAtom.nameEn");
     target = stream->WriteStringMaybeAliased(
         2, this->_internal_nameen(), target);
   }
@@ -7846,17 +6500,13 @@ uint8_t* AddressNameIndexDataAtom::_InternalSerialize(
 
   // optional string extraSuffix = 9;
   if (cached_has_bits & 0x00000004u) {
-    ::PROTOBUF_NAMESPACE_ID::internal::WireFormat::VerifyUTF8StringNamedField(
-      this->_internal_extrasuffix().data(), static_cast<int>(this->_internal_extrasuffix().length()),
-      ::PROTOBUF_NAMESPACE_ID::internal::WireFormat::SERIALIZE,
-      "OsmAnd.OBF.AddressNameIndexDataAtom.extraSuffix");
     target = stream->WriteStringMaybeAliased(
         9, this->_internal_extrasuffix(), target);
   }
 
   if (PROTOBUF_PREDICT_FALSE(_internal_metadata_.have_unknown_fields())) {
-    target = ::_pbi::WireFormat::InternalSerializeUnknownFieldsToArray(
-        _internal_metadata_.unknown_fields<::PROTOBUF_NAMESPACE_ID::UnknownFieldSet>(::PROTOBUF_NAMESPACE_ID::UnknownFieldSet::default_instance), target, stream);
+    target = stream->WriteRaw(_internal_metadata_.unknown_fields<std::string>(::PROTOBUF_NAMESPACE_ID::internal::GetEmptyString).data(),
+        static_cast<int>(_internal_metadata_.unknown_fields<std::string>(::PROTOBUF_NAMESPACE_ID::internal::GetEmptyString).size()), target);
   }
   // @@protoc_insertion_point(serialize_to_array_end:OsmAnd.OBF.AddressNameIndexDataAtom)
   return target;
@@ -7943,19 +6593,22 @@ size_t AddressNameIndexDataAtom::ByteSizeLong() const {
     }
 
   }
-  return MaybeComputeUnknownFieldsSize(total_size, &_impl_._cached_size_);
+  if (PROTOBUF_PREDICT_FALSE(_internal_metadata_.have_unknown_fields())) {
+    total_size += _internal_metadata_.unknown_fields<std::string>(::PROTOBUF_NAMESPACE_ID::internal::GetEmptyString).size();
+  }
+  int cached_size = ::_pbi::ToCachedSize(total_size);
+  SetCachedSize(cached_size);
+  return total_size;
 }
 
-const ::PROTOBUF_NAMESPACE_ID::Message::ClassData AddressNameIndexDataAtom::_class_data_ = {
-    ::PROTOBUF_NAMESPACE_ID::Message::CopyWithSourceCheck,
-    AddressNameIndexDataAtom::MergeImpl
-};
-const ::PROTOBUF_NAMESPACE_ID::Message::ClassData*AddressNameIndexDataAtom::GetClassData() const { return &_class_data_; }
+void AddressNameIndexDataAtom::CheckTypeAndMergeFrom(
+    const ::PROTOBUF_NAMESPACE_ID::MessageLite& from) {
+  MergeFrom(*::_pbi::DownCast<const AddressNameIndexDataAtom*>(
+      &from));
+}
 
-
-void AddressNameIndexDataAtom::MergeImpl(::PROTOBUF_NAMESPACE_ID::Message& to_msg, const ::PROTOBUF_NAMESPACE_ID::Message& from_msg) {
-  auto* const _this = static_cast<AddressNameIndexDataAtom*>(&to_msg);
-  auto& from = static_cast<const AddressNameIndexDataAtom&>(from_msg);
+void AddressNameIndexDataAtom::MergeFrom(const AddressNameIndexDataAtom& from) {
+  AddressNameIndexDataAtom* const _this = this;
   // @@protoc_insertion_point(class_specific_merge_from_start:OsmAnd.OBF.AddressNameIndexDataAtom)
   GOOGLE_DCHECK_NE(&from, _this);
   uint32_t cached_has_bits = 0;
@@ -7982,7 +6635,7 @@ void AddressNameIndexDataAtom::MergeImpl(::PROTOBUF_NAMESPACE_ID::Message& to_ms
     }
     _this->_impl_._has_bits_[0] |= cached_has_bits;
   }
-  _this->_internal_metadata_.MergeFrom<::PROTOBUF_NAMESPACE_ID::UnknownFieldSet>(from._internal_metadata_);
+  _this->_internal_metadata_.MergeFrom<std::string>(from._internal_metadata_);
 }
 
 void AddressNameIndexDataAtom::CopyFrom(const AddressNameIndexDataAtom& from) {
@@ -8023,11 +6676,10 @@ void AddressNameIndexDataAtom::InternalSwap(AddressNameIndexDataAtom* other) {
   swap(_impl_.type_, other->_impl_.type_);
 }
 
-::PROTOBUF_NAMESPACE_ID::Metadata AddressNameIndexDataAtom::GetMetadata() const {
-  return ::_pbi::AssignDescriptors(
-      &descriptor_table_OBF_2eproto_getter, &descriptor_table_OBF_2eproto_once,
-      file_level_metadata_OBF_2eproto[14]);
+std::string AddressNameIndexDataAtom::GetTypeName() const {
+  return "OsmAnd.OBF.AddressNameIndexDataAtom";
 }
+
 
 // ===================================================================
 
@@ -8065,12 +6717,12 @@ class CityIndex::_Internal {
 
 CityIndex::CityIndex(::PROTOBUF_NAMESPACE_ID::Arena* arena,
                          bool is_message_owned)
-  : ::PROTOBUF_NAMESPACE_ID::Message(arena, is_message_owned) {
+  : ::PROTOBUF_NAMESPACE_ID::MessageLite(arena, is_message_owned) {
   SharedCtor(arena, is_message_owned);
   // @@protoc_insertion_point(arena_constructor:OsmAnd.OBF.CityIndex)
 }
 CityIndex::CityIndex(const CityIndex& from)
-  : ::PROTOBUF_NAMESPACE_ID::Message() {
+  : ::PROTOBUF_NAMESPACE_ID::MessageLite() {
   CityIndex* const _this = this; (void)_this;
   new (&_impl_) Impl_{
       decltype(_impl_._has_bits_){from._impl_._has_bits_}
@@ -8086,7 +6738,7 @@ CityIndex::CityIndex(const CityIndex& from)
     , decltype(_impl_.y_){}
     , decltype(_impl_.shifttocityblockindex_){}};
 
-  _internal_metadata_.MergeFrom<::PROTOBUF_NAMESPACE_ID::UnknownFieldSet>(from._internal_metadata_);
+  _internal_metadata_.MergeFrom<std::string>(from._internal_metadata_);
   _impl_.name_.InitDefault();
   #ifdef PROTOBUF_FORCE_COPY_DEFAULT_STRING
     _impl_.name_.Set("", GetArenaForAllocation());
@@ -8151,7 +6803,7 @@ inline void CityIndex::SharedCtor(
 
 CityIndex::~CityIndex() {
   // @@protoc_insertion_point(destructor:OsmAnd.OBF.CityIndex)
-  if (auto *arena = _internal_metadata_.DeleteReturnArena<::PROTOBUF_NAMESPACE_ID::UnknownFieldSet>()) {
+  if (auto *arena = _internal_metadata_.DeleteReturnArena<std::string>()) {
   (void)arena;
     return;
   }
@@ -8197,7 +6849,7 @@ void CityIndex::Clear() {
         reinterpret_cast<char*>(&_impl_.city_type_)) + sizeof(_impl_.shifttocityblockindex_));
   }
   _impl_._has_bits_.Clear();
-  _internal_metadata_.Clear<::PROTOBUF_NAMESPACE_ID::UnknownFieldSet>();
+  _internal_metadata_.Clear<std::string>();
 }
 
 const char* CityIndex::_InternalParse(const char* ptr, ::_pbi::ParseContext* ctx) {
@@ -8222,9 +6874,6 @@ const char* CityIndex::_InternalParse(const char* ptr, ::_pbi::ParseContext* ctx
           auto str = _internal_mutable_name();
           ptr = ::_pbi::InlineGreedyStringParser(str, ptr, ctx);
           CHK_(ptr);
-          #ifndef NDEBUG
-          ::_pbi::VerifyUTF8(str, "OsmAnd.OBF.CityIndex.name");
-          #endif  // !NDEBUG
         } else
           goto handle_unusual;
         continue;
@@ -8234,9 +6883,6 @@ const char* CityIndex::_InternalParse(const char* ptr, ::_pbi::ParseContext* ctx
           auto str = _internal_mutable_name_en();
           ptr = ::_pbi::InlineGreedyStringParser(str, ptr, ctx);
           CHK_(ptr);
-          #ifndef NDEBUG
-          ::_pbi::VerifyUTF8(str, "OsmAnd.OBF.CityIndex.name_en");
-          #endif  // !NDEBUG
         } else
           goto handle_unusual;
         continue;
@@ -8292,9 +6938,6 @@ const char* CityIndex::_InternalParse(const char* ptr, ::_pbi::ParseContext* ctx
             auto str = _internal_add_attributevalues();
             ptr = ::_pbi::InlineGreedyStringParser(str, ptr, ctx);
             CHK_(ptr);
-            #ifndef NDEBUG
-            ::_pbi::VerifyUTF8(str, "OsmAnd.OBF.CityIndex.attributeValues");
-            #endif  // !NDEBUG
             if (!ctx->DataAvailable(ptr)) break;
           } while (::PROTOBUF_NAMESPACE_ID::internal::ExpectTag<66>(ptr));
         } else
@@ -8329,7 +6972,7 @@ const char* CityIndex::_InternalParse(const char* ptr, ::_pbi::ParseContext* ctx
     }
     ptr = UnknownFieldParse(
         tag,
-        _internal_metadata_.mutable_unknown_fields<::PROTOBUF_NAMESPACE_ID::UnknownFieldSet>(),
+        _internal_metadata_.mutable_unknown_fields<std::string>(),
         ptr, ctx);
     CHK_(ptr != nullptr);
   }  // while
@@ -8357,20 +7000,12 @@ uint8_t* CityIndex::_InternalSerialize(
 
   // required string name = 2;
   if (cached_has_bits & 0x00000001u) {
-    ::PROTOBUF_NAMESPACE_ID::internal::WireFormat::VerifyUTF8StringNamedField(
-      this->_internal_name().data(), static_cast<int>(this->_internal_name().length()),
-      ::PROTOBUF_NAMESPACE_ID::internal::WireFormat::SERIALIZE,
-      "OsmAnd.OBF.CityIndex.name");
     target = stream->WriteStringMaybeAliased(
         2, this->_internal_name(), target);
   }
 
   // optional string name_en = 3;
   if (cached_has_bits & 0x00000002u) {
-    ::PROTOBUF_NAMESPACE_ID::internal::WireFormat::VerifyUTF8StringNamedField(
-      this->_internal_name_en().data(), static_cast<int>(this->_internal_name_en().length()),
-      ::PROTOBUF_NAMESPACE_ID::internal::WireFormat::SERIALIZE,
-      "OsmAnd.OBF.CityIndex.name_en");
     target = stream->WriteStringMaybeAliased(
         3, this->_internal_name_en(), target);
   }
@@ -8402,10 +7037,6 @@ uint8_t* CityIndex::_InternalSerialize(
   // repeated string attributeValues = 8;
   for (int i = 0, n = this->_internal_attributevalues_size(); i < n; i++) {
     const auto& s = this->_internal_attributevalues(i);
-    ::PROTOBUF_NAMESPACE_ID::internal::WireFormat::VerifyUTF8StringNamedField(
-      s.data(), static_cast<int>(s.length()),
-      ::PROTOBUF_NAMESPACE_ID::internal::WireFormat::SERIALIZE,
-      "OsmAnd.OBF.CityIndex.attributeValues");
     target = stream->WriteString(8, s, target);
   }
 
@@ -8422,8 +7053,8 @@ uint8_t* CityIndex::_InternalSerialize(
   }
 
   if (PROTOBUF_PREDICT_FALSE(_internal_metadata_.have_unknown_fields())) {
-    target = ::_pbi::WireFormat::InternalSerializeUnknownFieldsToArray(
-        _internal_metadata_.unknown_fields<::PROTOBUF_NAMESPACE_ID::UnknownFieldSet>(::PROTOBUF_NAMESPACE_ID::UnknownFieldSet::default_instance), target, stream);
+    target = stream->WriteRaw(_internal_metadata_.unknown_fields<std::string>(::PROTOBUF_NAMESPACE_ID::internal::GetEmptyString).data(),
+        static_cast<int>(_internal_metadata_.unknown_fields<std::string>(::PROTOBUF_NAMESPACE_ID::internal::GetEmptyString).size()), target);
   }
   // @@protoc_insertion_point(serialize_to_array_end:OsmAnd.OBF.CityIndex)
   return target;
@@ -8524,19 +7155,22 @@ size_t CityIndex::ByteSizeLong() const {
     total_size += 1 + 4;
   }
 
-  return MaybeComputeUnknownFieldsSize(total_size, &_impl_._cached_size_);
+  if (PROTOBUF_PREDICT_FALSE(_internal_metadata_.have_unknown_fields())) {
+    total_size += _internal_metadata_.unknown_fields<std::string>(::PROTOBUF_NAMESPACE_ID::internal::GetEmptyString).size();
+  }
+  int cached_size = ::_pbi::ToCachedSize(total_size);
+  SetCachedSize(cached_size);
+  return total_size;
 }
 
-const ::PROTOBUF_NAMESPACE_ID::Message::ClassData CityIndex::_class_data_ = {
-    ::PROTOBUF_NAMESPACE_ID::Message::CopyWithSourceCheck,
-    CityIndex::MergeImpl
-};
-const ::PROTOBUF_NAMESPACE_ID::Message::ClassData*CityIndex::GetClassData() const { return &_class_data_; }
+void CityIndex::CheckTypeAndMergeFrom(
+    const ::PROTOBUF_NAMESPACE_ID::MessageLite& from) {
+  MergeFrom(*::_pbi::DownCast<const CityIndex*>(
+      &from));
+}
 
-
-void CityIndex::MergeImpl(::PROTOBUF_NAMESPACE_ID::Message& to_msg, const ::PROTOBUF_NAMESPACE_ID::Message& from_msg) {
-  auto* const _this = static_cast<CityIndex*>(&to_msg);
-  auto& from = static_cast<const CityIndex&>(from_msg);
+void CityIndex::MergeFrom(const CityIndex& from) {
+  CityIndex* const _this = this;
   // @@protoc_insertion_point(class_specific_merge_from_start:OsmAnd.OBF.CityIndex)
   GOOGLE_DCHECK_NE(&from, _this);
   uint32_t cached_has_bits = 0;
@@ -8572,7 +7206,7 @@ void CityIndex::MergeImpl(::PROTOBUF_NAMESPACE_ID::Message& to_msg, const ::PROT
     }
     _this->_impl_._has_bits_[0] |= cached_has_bits;
   }
-  _this->_internal_metadata_.MergeFrom<::PROTOBUF_NAMESPACE_ID::UnknownFieldSet>(from._internal_metadata_);
+  _this->_internal_metadata_.MergeFrom<std::string>(from._internal_metadata_);
 }
 
 void CityIndex::CopyFrom(const CityIndex& from) {
@@ -8615,11 +7249,10 @@ void CityIndex::InternalSwap(CityIndex* other) {
           reinterpret_cast<char*>(&other->_impl_.city_type_));
 }
 
-::PROTOBUF_NAMESPACE_ID::Metadata CityIndex::GetMetadata() const {
-  return ::_pbi::AssignDescriptors(
-      &descriptor_table_OBF_2eproto_getter, &descriptor_table_OBF_2eproto_once,
-      file_level_metadata_OBF_2eproto[15]);
+std::string CityIndex::GetTypeName() const {
+  return "OsmAnd.OBF.CityIndex";
 }
+
 
 // ===================================================================
 
@@ -8633,12 +7266,12 @@ class CityBlockIndex::_Internal {
 
 CityBlockIndex::CityBlockIndex(::PROTOBUF_NAMESPACE_ID::Arena* arena,
                          bool is_message_owned)
-  : ::PROTOBUF_NAMESPACE_ID::Message(arena, is_message_owned) {
+  : ::PROTOBUF_NAMESPACE_ID::MessageLite(arena, is_message_owned) {
   SharedCtor(arena, is_message_owned);
   // @@protoc_insertion_point(arena_constructor:OsmAnd.OBF.CityBlockIndex)
 }
 CityBlockIndex::CityBlockIndex(const CityBlockIndex& from)
-  : ::PROTOBUF_NAMESPACE_ID::Message() {
+  : ::PROTOBUF_NAMESPACE_ID::MessageLite() {
   CityBlockIndex* const _this = this; (void)_this;
   new (&_impl_) Impl_{
       decltype(_impl_._has_bits_){from._impl_._has_bits_}
@@ -8647,7 +7280,7 @@ CityBlockIndex::CityBlockIndex(const CityBlockIndex& from)
     , decltype(_impl_.streets_){from._impl_.streets_}
     , decltype(_impl_.shifttocityindex_){}};
 
-  _internal_metadata_.MergeFrom<::PROTOBUF_NAMESPACE_ID::UnknownFieldSet>(from._internal_metadata_);
+  _internal_metadata_.MergeFrom<std::string>(from._internal_metadata_);
   _this->_impl_.shifttocityindex_ = from._impl_.shifttocityindex_;
   // @@protoc_insertion_point(copy_constructor:OsmAnd.OBF.CityBlockIndex)
 }
@@ -8667,7 +7300,7 @@ inline void CityBlockIndex::SharedCtor(
 
 CityBlockIndex::~CityBlockIndex() {
   // @@protoc_insertion_point(destructor:OsmAnd.OBF.CityBlockIndex)
-  if (auto *arena = _internal_metadata_.DeleteReturnArena<::PROTOBUF_NAMESPACE_ID::UnknownFieldSet>()) {
+  if (auto *arena = _internal_metadata_.DeleteReturnArena<std::string>()) {
   (void)arena;
     return;
   }
@@ -8694,7 +7327,7 @@ void CityBlockIndex::Clear() {
   _impl_.streets_.Clear();
   _impl_.shifttocityindex_ = 0u;
   _impl_._has_bits_.Clear();
-  _internal_metadata_.Clear<::PROTOBUF_NAMESPACE_ID::UnknownFieldSet>();
+  _internal_metadata_.Clear<std::string>();
 }
 
 const char* CityBlockIndex::_InternalParse(const char* ptr, ::_pbi::ParseContext* ctx) {
@@ -8750,7 +7383,7 @@ const char* CityBlockIndex::_InternalParse(const char* ptr, ::_pbi::ParseContext
     }
     ptr = UnknownFieldParse(
         tag,
-        _internal_metadata_.mutable_unknown_fields<::PROTOBUF_NAMESPACE_ID::UnknownFieldSet>(),
+        _internal_metadata_.mutable_unknown_fields<std::string>(),
         ptr, ctx);
     CHK_(ptr != nullptr);
   }  // while
@@ -8793,8 +7426,8 @@ uint8_t* CityBlockIndex::_InternalSerialize(
   }
 
   if (PROTOBUF_PREDICT_FALSE(_internal_metadata_.have_unknown_fields())) {
-    target = ::_pbi::WireFormat::InternalSerializeUnknownFieldsToArray(
-        _internal_metadata_.unknown_fields<::PROTOBUF_NAMESPACE_ID::UnknownFieldSet>(::PROTOBUF_NAMESPACE_ID::UnknownFieldSet::default_instance), target, stream);
+    target = stream->WriteRaw(_internal_metadata_.unknown_fields<std::string>(::PROTOBUF_NAMESPACE_ID::internal::GetEmptyString).data(),
+        static_cast<int>(_internal_metadata_.unknown_fields<std::string>(::PROTOBUF_NAMESPACE_ID::internal::GetEmptyString).size()), target);
   }
   // @@protoc_insertion_point(serialize_to_array_end:OsmAnd.OBF.CityBlockIndex)
   return target;
@@ -8828,19 +7461,22 @@ size_t CityBlockIndex::ByteSizeLong() const {
     total_size += 1 + 4;
   }
 
-  return MaybeComputeUnknownFieldsSize(total_size, &_impl_._cached_size_);
+  if (PROTOBUF_PREDICT_FALSE(_internal_metadata_.have_unknown_fields())) {
+    total_size += _internal_metadata_.unknown_fields<std::string>(::PROTOBUF_NAMESPACE_ID::internal::GetEmptyString).size();
+  }
+  int cached_size = ::_pbi::ToCachedSize(total_size);
+  SetCachedSize(cached_size);
+  return total_size;
 }
 
-const ::PROTOBUF_NAMESPACE_ID::Message::ClassData CityBlockIndex::_class_data_ = {
-    ::PROTOBUF_NAMESPACE_ID::Message::CopyWithSourceCheck,
-    CityBlockIndex::MergeImpl
-};
-const ::PROTOBUF_NAMESPACE_ID::Message::ClassData*CityBlockIndex::GetClassData() const { return &_class_data_; }
+void CityBlockIndex::CheckTypeAndMergeFrom(
+    const ::PROTOBUF_NAMESPACE_ID::MessageLite& from) {
+  MergeFrom(*::_pbi::DownCast<const CityBlockIndex*>(
+      &from));
+}
 
-
-void CityBlockIndex::MergeImpl(::PROTOBUF_NAMESPACE_ID::Message& to_msg, const ::PROTOBUF_NAMESPACE_ID::Message& from_msg) {
-  auto* const _this = static_cast<CityBlockIndex*>(&to_msg);
-  auto& from = static_cast<const CityBlockIndex&>(from_msg);
+void CityBlockIndex::MergeFrom(const CityBlockIndex& from) {
+  CityBlockIndex* const _this = this;
   // @@protoc_insertion_point(class_specific_merge_from_start:OsmAnd.OBF.CityBlockIndex)
   GOOGLE_DCHECK_NE(&from, _this);
   uint32_t cached_has_bits = 0;
@@ -8851,7 +7487,7 @@ void CityBlockIndex::MergeImpl(::PROTOBUF_NAMESPACE_ID::Message& to_msg, const :
   if (from._internal_has_shifttocityindex()) {
     _this->_internal_set_shifttocityindex(from._internal_shifttocityindex());
   }
-  _this->_internal_metadata_.MergeFrom<::PROTOBUF_NAMESPACE_ID::UnknownFieldSet>(from._internal_metadata_);
+  _this->_internal_metadata_.MergeFrom<std::string>(from._internal_metadata_);
 }
 
 void CityBlockIndex::CopyFrom(const CityBlockIndex& from) {
@@ -8878,11 +7514,10 @@ void CityBlockIndex::InternalSwap(CityBlockIndex* other) {
   swap(_impl_.shifttocityindex_, other->_impl_.shifttocityindex_);
 }
 
-::PROTOBUF_NAMESPACE_ID::Metadata CityBlockIndex::GetMetadata() const {
-  return ::_pbi::AssignDescriptors(
-      &descriptor_table_OBF_2eproto_getter, &descriptor_table_OBF_2eproto_once,
-      file_level_metadata_OBF_2eproto[16]);
+std::string CityBlockIndex::GetTypeName() const {
+  return "OsmAnd.OBF.CityBlockIndex";
 }
+
 
 // ===================================================================
 
@@ -8911,12 +7546,12 @@ class StreetIndex::_Internal {
 
 StreetIndex::StreetIndex(::PROTOBUF_NAMESPACE_ID::Arena* arena,
                          bool is_message_owned)
-  : ::PROTOBUF_NAMESPACE_ID::Message(arena, is_message_owned) {
+  : ::PROTOBUF_NAMESPACE_ID::MessageLite(arena, is_message_owned) {
   SharedCtor(arena, is_message_owned);
   // @@protoc_insertion_point(arena_constructor:OsmAnd.OBF.StreetIndex)
 }
 StreetIndex::StreetIndex(const StreetIndex& from)
-  : ::PROTOBUF_NAMESPACE_ID::Message() {
+  : ::PROTOBUF_NAMESPACE_ID::MessageLite() {
   StreetIndex* const _this = this; (void)_this;
   new (&_impl_) Impl_{
       decltype(_impl_._has_bits_){from._impl_._has_bits_}
@@ -8931,7 +7566,7 @@ StreetIndex::StreetIndex(const StreetIndex& from)
     , decltype(_impl_.y_){}
     , decltype(_impl_.id_){}};
 
-  _internal_metadata_.MergeFrom<::PROTOBUF_NAMESPACE_ID::UnknownFieldSet>(from._internal_metadata_);
+  _internal_metadata_.MergeFrom<std::string>(from._internal_metadata_);
   _impl_.name_.InitDefault();
   #ifdef PROTOBUF_FORCE_COPY_DEFAULT_STRING
     _impl_.name_.Set("", GetArenaForAllocation());
@@ -8983,7 +7618,7 @@ inline void StreetIndex::SharedCtor(
 
 StreetIndex::~StreetIndex() {
   // @@protoc_insertion_point(destructor:OsmAnd.OBF.StreetIndex)
-  if (auto *arena = _internal_metadata_.DeleteReturnArena<::PROTOBUF_NAMESPACE_ID::UnknownFieldSet>()) {
+  if (auto *arena = _internal_metadata_.DeleteReturnArena<std::string>()) {
   (void)arena;
     return;
   }
@@ -9029,7 +7664,7 @@ void StreetIndex::Clear() {
         reinterpret_cast<char*>(&_impl_.x_)) + sizeof(_impl_.id_));
   }
   _impl_._has_bits_.Clear();
-  _internal_metadata_.Clear<::PROTOBUF_NAMESPACE_ID::UnknownFieldSet>();
+  _internal_metadata_.Clear<std::string>();
 }
 
 const char* StreetIndex::_InternalParse(const char* ptr, ::_pbi::ParseContext* ctx) {
@@ -9045,9 +7680,6 @@ const char* StreetIndex::_InternalParse(const char* ptr, ::_pbi::ParseContext* c
           auto str = _internal_mutable_name();
           ptr = ::_pbi::InlineGreedyStringParser(str, ptr, ctx);
           CHK_(ptr);
-          #ifndef NDEBUG
-          ::_pbi::VerifyUTF8(str, "OsmAnd.OBF.StreetIndex.name");
-          #endif  // !NDEBUG
         } else
           goto handle_unusual;
         continue;
@@ -9057,9 +7689,6 @@ const char* StreetIndex::_InternalParse(const char* ptr, ::_pbi::ParseContext* c
           auto str = _internal_mutable_name_en();
           ptr = ::_pbi::InlineGreedyStringParser(str, ptr, ctx);
           CHK_(ptr);
-          #ifndef NDEBUG
-          ::_pbi::VerifyUTF8(str, "OsmAnd.OBF.StreetIndex.name_en");
-          #endif  // !NDEBUG
         } else
           goto handle_unusual;
         continue;
@@ -9128,9 +7757,6 @@ const char* StreetIndex::_InternalParse(const char* ptr, ::_pbi::ParseContext* c
             auto str = _internal_add_attributevalues();
             ptr = ::_pbi::InlineGreedyStringParser(str, ptr, ctx);
             CHK_(ptr);
-            #ifndef NDEBUG
-            ::_pbi::VerifyUTF8(str, "OsmAnd.OBF.StreetIndex.attributeValues");
-            #endif  // !NDEBUG
             if (!ctx->DataAvailable(ptr)) break;
           } while (::PROTOBUF_NAMESPACE_ID::internal::ExpectTag<66>(ptr));
         } else
@@ -9160,7 +7786,7 @@ const char* StreetIndex::_InternalParse(const char* ptr, ::_pbi::ParseContext* c
     }
     ptr = UnknownFieldParse(
         tag,
-        _internal_metadata_.mutable_unknown_fields<::PROTOBUF_NAMESPACE_ID::UnknownFieldSet>(),
+        _internal_metadata_.mutable_unknown_fields<std::string>(),
         ptr, ctx);
     CHK_(ptr != nullptr);
   }  // while
@@ -9182,20 +7808,12 @@ uint8_t* StreetIndex::_InternalSerialize(
   cached_has_bits = _impl_._has_bits_[0];
   // required string name = 1;
   if (cached_has_bits & 0x00000001u) {
-    ::PROTOBUF_NAMESPACE_ID::internal::WireFormat::VerifyUTF8StringNamedField(
-      this->_internal_name().data(), static_cast<int>(this->_internal_name().length()),
-      ::PROTOBUF_NAMESPACE_ID::internal::WireFormat::SERIALIZE,
-      "OsmAnd.OBF.StreetIndex.name");
     target = stream->WriteStringMaybeAliased(
         1, this->_internal_name(), target);
   }
 
   // optional string name_en = 2;
   if (cached_has_bits & 0x00000002u) {
-    ::PROTOBUF_NAMESPACE_ID::internal::WireFormat::VerifyUTF8StringNamedField(
-      this->_internal_name_en().data(), static_cast<int>(this->_internal_name_en().length()),
-      ::PROTOBUF_NAMESPACE_ID::internal::WireFormat::SERIALIZE,
-      "OsmAnd.OBF.StreetIndex.name_en");
     target = stream->WriteStringMaybeAliased(
         2, this->_internal_name_en(), target);
   }
@@ -9235,10 +7853,6 @@ uint8_t* StreetIndex::_InternalSerialize(
   // repeated string attributeValues = 8;
   for (int i = 0, n = this->_internal_attributevalues_size(); i < n; i++) {
     const auto& s = this->_internal_attributevalues(i);
-    ::PROTOBUF_NAMESPACE_ID::internal::WireFormat::VerifyUTF8StringNamedField(
-      s.data(), static_cast<int>(s.length()),
-      ::PROTOBUF_NAMESPACE_ID::internal::WireFormat::SERIALIZE,
-      "OsmAnd.OBF.StreetIndex.attributeValues");
     target = stream->WriteString(8, s, target);
   }
 
@@ -9251,8 +7865,8 @@ uint8_t* StreetIndex::_InternalSerialize(
   }
 
   if (PROTOBUF_PREDICT_FALSE(_internal_metadata_.have_unknown_fields())) {
-    target = ::_pbi::WireFormat::InternalSerializeUnknownFieldsToArray(
-        _internal_metadata_.unknown_fields<::PROTOBUF_NAMESPACE_ID::UnknownFieldSet>(::PROTOBUF_NAMESPACE_ID::UnknownFieldSet::default_instance), target, stream);
+    target = stream->WriteRaw(_internal_metadata_.unknown_fields<std::string>(::PROTOBUF_NAMESPACE_ID::internal::GetEmptyString).data(),
+        static_cast<int>(_internal_metadata_.unknown_fields<std::string>(::PROTOBUF_NAMESPACE_ID::internal::GetEmptyString).size()), target);
   }
   // @@protoc_insertion_point(serialize_to_array_end:OsmAnd.OBF.StreetIndex)
   return target;
@@ -9348,19 +7962,22 @@ size_t StreetIndex::ByteSizeLong() const {
     total_size += ::_pbi::WireFormatLite::UInt64SizePlusOne(this->_internal_id());
   }
 
-  return MaybeComputeUnknownFieldsSize(total_size, &_impl_._cached_size_);
+  if (PROTOBUF_PREDICT_FALSE(_internal_metadata_.have_unknown_fields())) {
+    total_size += _internal_metadata_.unknown_fields<std::string>(::PROTOBUF_NAMESPACE_ID::internal::GetEmptyString).size();
+  }
+  int cached_size = ::_pbi::ToCachedSize(total_size);
+  SetCachedSize(cached_size);
+  return total_size;
 }
 
-const ::PROTOBUF_NAMESPACE_ID::Message::ClassData StreetIndex::_class_data_ = {
-    ::PROTOBUF_NAMESPACE_ID::Message::CopyWithSourceCheck,
-    StreetIndex::MergeImpl
-};
-const ::PROTOBUF_NAMESPACE_ID::Message::ClassData*StreetIndex::GetClassData() const { return &_class_data_; }
+void StreetIndex::CheckTypeAndMergeFrom(
+    const ::PROTOBUF_NAMESPACE_ID::MessageLite& from) {
+  MergeFrom(*::_pbi::DownCast<const StreetIndex*>(
+      &from));
+}
 
-
-void StreetIndex::MergeImpl(::PROTOBUF_NAMESPACE_ID::Message& to_msg, const ::PROTOBUF_NAMESPACE_ID::Message& from_msg) {
-  auto* const _this = static_cast<StreetIndex*>(&to_msg);
-  auto& from = static_cast<const StreetIndex&>(from_msg);
+void StreetIndex::MergeFrom(const StreetIndex& from) {
+  StreetIndex* const _this = this;
   // @@protoc_insertion_point(class_specific_merge_from_start:OsmAnd.OBF.StreetIndex)
   GOOGLE_DCHECK_NE(&from, _this);
   uint32_t cached_has_bits = 0;
@@ -9389,7 +8006,7 @@ void StreetIndex::MergeImpl(::PROTOBUF_NAMESPACE_ID::Message& to_msg, const ::PR
     }
     _this->_impl_._has_bits_[0] |= cached_has_bits;
   }
-  _this->_internal_metadata_.MergeFrom<::PROTOBUF_NAMESPACE_ID::UnknownFieldSet>(from._internal_metadata_);
+  _this->_internal_metadata_.MergeFrom<std::string>(from._internal_metadata_);
 }
 
 void StreetIndex::CopyFrom(const StreetIndex& from) {
@@ -9434,11 +8051,10 @@ void StreetIndex::InternalSwap(StreetIndex* other) {
           reinterpret_cast<char*>(&other->_impl_.x_));
 }
 
-::PROTOBUF_NAMESPACE_ID::Metadata StreetIndex::GetMetadata() const {
-  return ::_pbi::AssignDescriptors(
-      &descriptor_table_OBF_2eproto_getter, &descriptor_table_OBF_2eproto_once,
-      file_level_metadata_OBF_2eproto[17]);
+std::string StreetIndex::GetTypeName() const {
+  return "OsmAnd.OBF.StreetIndex";
 }
+
 
 // ===================================================================
 
@@ -9464,12 +8080,12 @@ class StreetIntersection::_Internal {
 
 StreetIntersection::StreetIntersection(::PROTOBUF_NAMESPACE_ID::Arena* arena,
                          bool is_message_owned)
-  : ::PROTOBUF_NAMESPACE_ID::Message(arena, is_message_owned) {
+  : ::PROTOBUF_NAMESPACE_ID::MessageLite(arena, is_message_owned) {
   SharedCtor(arena, is_message_owned);
   // @@protoc_insertion_point(arena_constructor:OsmAnd.OBF.StreetIntersection)
 }
 StreetIntersection::StreetIntersection(const StreetIntersection& from)
-  : ::PROTOBUF_NAMESPACE_ID::Message() {
+  : ::PROTOBUF_NAMESPACE_ID::MessageLite() {
   StreetIntersection* const _this = this; (void)_this;
   new (&_impl_) Impl_{
       decltype(_impl_._has_bits_){from._impl_._has_bits_}
@@ -9481,7 +8097,7 @@ StreetIntersection::StreetIntersection(const StreetIntersection& from)
     , decltype(_impl_.intersectedx_){}
     , decltype(_impl_.intersectedy_){}};
 
-  _internal_metadata_.MergeFrom<::PROTOBUF_NAMESPACE_ID::UnknownFieldSet>(from._internal_metadata_);
+  _internal_metadata_.MergeFrom<std::string>(from._internal_metadata_);
   _impl_.name_.InitDefault();
   #ifdef PROTOBUF_FORCE_COPY_DEFAULT_STRING
     _impl_.name_.Set("", GetArenaForAllocation());
@@ -9530,7 +8146,7 @@ inline void StreetIntersection::SharedCtor(
 
 StreetIntersection::~StreetIntersection() {
   // @@protoc_insertion_point(destructor:OsmAnd.OBF.StreetIntersection)
-  if (auto *arena = _internal_metadata_.DeleteReturnArena<::PROTOBUF_NAMESPACE_ID::UnknownFieldSet>()) {
+  if (auto *arena = _internal_metadata_.DeleteReturnArena<std::string>()) {
   (void)arena;
     return;
   }
@@ -9572,7 +8188,7 @@ void StreetIntersection::Clear() {
         reinterpret_cast<char*>(&_impl_.intersectedx_)) + sizeof(_impl_.intersectedy_));
   }
   _impl_._has_bits_.Clear();
-  _internal_metadata_.Clear<::PROTOBUF_NAMESPACE_ID::UnknownFieldSet>();
+  _internal_metadata_.Clear<std::string>();
 }
 
 const char* StreetIntersection::_InternalParse(const char* ptr, ::_pbi::ParseContext* ctx) {
@@ -9588,9 +8204,6 @@ const char* StreetIntersection::_InternalParse(const char* ptr, ::_pbi::ParseCon
           auto str = _internal_mutable_name();
           ptr = ::_pbi::InlineGreedyStringParser(str, ptr, ctx);
           CHK_(ptr);
-          #ifndef NDEBUG
-          ::_pbi::VerifyUTF8(str, "OsmAnd.OBF.StreetIntersection.name");
-          #endif  // !NDEBUG
         } else
           goto handle_unusual;
         continue;
@@ -9600,9 +8213,6 @@ const char* StreetIntersection::_InternalParse(const char* ptr, ::_pbi::ParseCon
           auto str = _internal_mutable_name_en();
           ptr = ::_pbi::InlineGreedyStringParser(str, ptr, ctx);
           CHK_(ptr);
-          #ifndef NDEBUG
-          ::_pbi::VerifyUTF8(str, "OsmAnd.OBF.StreetIntersection.name_en");
-          #endif  // !NDEBUG
         } else
           goto handle_unusual;
         continue;
@@ -9649,9 +8259,6 @@ const char* StreetIntersection::_InternalParse(const char* ptr, ::_pbi::ParseCon
             auto str = _internal_add_attributevalues();
             ptr = ::_pbi::InlineGreedyStringParser(str, ptr, ctx);
             CHK_(ptr);
-            #ifndef NDEBUG
-            ::_pbi::VerifyUTF8(str, "OsmAnd.OBF.StreetIntersection.attributeValues");
-            #endif  // !NDEBUG
             if (!ctx->DataAvailable(ptr)) break;
           } while (::PROTOBUF_NAMESPACE_ID::internal::ExpectTag<66>(ptr));
         } else
@@ -9668,7 +8275,7 @@ const char* StreetIntersection::_InternalParse(const char* ptr, ::_pbi::ParseCon
     }
     ptr = UnknownFieldParse(
         tag,
-        _internal_metadata_.mutable_unknown_fields<::PROTOBUF_NAMESPACE_ID::UnknownFieldSet>(),
+        _internal_metadata_.mutable_unknown_fields<std::string>(),
         ptr, ctx);
     CHK_(ptr != nullptr);
   }  // while
@@ -9690,20 +8297,12 @@ uint8_t* StreetIntersection::_InternalSerialize(
   cached_has_bits = _impl_._has_bits_[0];
   // required string name = 2;
   if (cached_has_bits & 0x00000001u) {
-    ::PROTOBUF_NAMESPACE_ID::internal::WireFormat::VerifyUTF8StringNamedField(
-      this->_internal_name().data(), static_cast<int>(this->_internal_name().length()),
-      ::PROTOBUF_NAMESPACE_ID::internal::WireFormat::SERIALIZE,
-      "OsmAnd.OBF.StreetIntersection.name");
     target = stream->WriteStringMaybeAliased(
         2, this->_internal_name(), target);
   }
 
   // optional string name_en = 3;
   if (cached_has_bits & 0x00000002u) {
-    ::PROTOBUF_NAMESPACE_ID::internal::WireFormat::VerifyUTF8StringNamedField(
-      this->_internal_name_en().data(), static_cast<int>(this->_internal_name_en().length()),
-      ::PROTOBUF_NAMESPACE_ID::internal::WireFormat::SERIALIZE,
-      "OsmAnd.OBF.StreetIntersection.name_en");
     target = stream->WriteStringMaybeAliased(
         3, this->_internal_name_en(), target);
   }
@@ -9729,16 +8328,12 @@ uint8_t* StreetIntersection::_InternalSerialize(
   // repeated string attributeValues = 8;
   for (int i = 0, n = this->_internal_attributevalues_size(); i < n; i++) {
     const auto& s = this->_internal_attributevalues(i);
-    ::PROTOBUF_NAMESPACE_ID::internal::WireFormat::VerifyUTF8StringNamedField(
-      s.data(), static_cast<int>(s.length()),
-      ::PROTOBUF_NAMESPACE_ID::internal::WireFormat::SERIALIZE,
-      "OsmAnd.OBF.StreetIntersection.attributeValues");
     target = stream->WriteString(8, s, target);
   }
 
   if (PROTOBUF_PREDICT_FALSE(_internal_metadata_.have_unknown_fields())) {
-    target = ::_pbi::WireFormat::InternalSerializeUnknownFieldsToArray(
-        _internal_metadata_.unknown_fields<::PROTOBUF_NAMESPACE_ID::UnknownFieldSet>(::PROTOBUF_NAMESPACE_ID::UnknownFieldSet::default_instance), target, stream);
+    target = stream->WriteRaw(_internal_metadata_.unknown_fields<std::string>(::PROTOBUF_NAMESPACE_ID::internal::GetEmptyString).data(),
+        static_cast<int>(_internal_metadata_.unknown_fields<std::string>(::PROTOBUF_NAMESPACE_ID::internal::GetEmptyString).size()), target);
   }
   // @@protoc_insertion_point(serialize_to_array_end:OsmAnd.OBF.StreetIntersection)
   return target;
@@ -9815,19 +8410,22 @@ size_t StreetIntersection::ByteSizeLong() const {
         this->_internal_name_en());
   }
 
-  return MaybeComputeUnknownFieldsSize(total_size, &_impl_._cached_size_);
+  if (PROTOBUF_PREDICT_FALSE(_internal_metadata_.have_unknown_fields())) {
+    total_size += _internal_metadata_.unknown_fields<std::string>(::PROTOBUF_NAMESPACE_ID::internal::GetEmptyString).size();
+  }
+  int cached_size = ::_pbi::ToCachedSize(total_size);
+  SetCachedSize(cached_size);
+  return total_size;
 }
 
-const ::PROTOBUF_NAMESPACE_ID::Message::ClassData StreetIntersection::_class_data_ = {
-    ::PROTOBUF_NAMESPACE_ID::Message::CopyWithSourceCheck,
-    StreetIntersection::MergeImpl
-};
-const ::PROTOBUF_NAMESPACE_ID::Message::ClassData*StreetIntersection::GetClassData() const { return &_class_data_; }
+void StreetIntersection::CheckTypeAndMergeFrom(
+    const ::PROTOBUF_NAMESPACE_ID::MessageLite& from) {
+  MergeFrom(*::_pbi::DownCast<const StreetIntersection*>(
+      &from));
+}
 
-
-void StreetIntersection::MergeImpl(::PROTOBUF_NAMESPACE_ID::Message& to_msg, const ::PROTOBUF_NAMESPACE_ID::Message& from_msg) {
-  auto* const _this = static_cast<StreetIntersection*>(&to_msg);
-  auto& from = static_cast<const StreetIntersection&>(from_msg);
+void StreetIntersection::MergeFrom(const StreetIntersection& from) {
+  StreetIntersection* const _this = this;
   // @@protoc_insertion_point(class_specific_merge_from_start:OsmAnd.OBF.StreetIntersection)
   GOOGLE_DCHECK_NE(&from, _this);
   uint32_t cached_has_bits = 0;
@@ -9851,7 +8449,7 @@ void StreetIntersection::MergeImpl(::PROTOBUF_NAMESPACE_ID::Message& to_msg, con
     }
     _this->_impl_._has_bits_[0] |= cached_has_bits;
   }
-  _this->_internal_metadata_.MergeFrom<::PROTOBUF_NAMESPACE_ID::UnknownFieldSet>(from._internal_metadata_);
+  _this->_internal_metadata_.MergeFrom<std::string>(from._internal_metadata_);
 }
 
 void StreetIntersection::CopyFrom(const StreetIntersection& from) {
@@ -9890,11 +8488,10 @@ void StreetIntersection::InternalSwap(StreetIntersection* other) {
           reinterpret_cast<char*>(&other->_impl_.intersectedx_));
 }
 
-::PROTOBUF_NAMESPACE_ID::Metadata StreetIntersection::GetMetadata() const {
-  return ::_pbi::AssignDescriptors(
-      &descriptor_table_OBF_2eproto_getter, &descriptor_table_OBF_2eproto_once,
-      file_level_metadata_OBF_2eproto[18]);
+std::string StreetIntersection::GetTypeName() const {
+  return "OsmAnd.OBF.StreetIntersection";
 }
+
 
 // ===================================================================
 
@@ -9941,12 +8538,12 @@ class BuildingIndex::_Internal {
 
 BuildingIndex::BuildingIndex(::PROTOBUF_NAMESPACE_ID::Arena* arena,
                          bool is_message_owned)
-  : ::PROTOBUF_NAMESPACE_ID::Message(arena, is_message_owned) {
+  : ::PROTOBUF_NAMESPACE_ID::MessageLite(arena, is_message_owned) {
   SharedCtor(arena, is_message_owned);
   // @@protoc_insertion_point(arena_constructor:OsmAnd.OBF.BuildingIndex)
 }
 BuildingIndex::BuildingIndex(const BuildingIndex& from)
-  : ::PROTOBUF_NAMESPACE_ID::Message() {
+  : ::PROTOBUF_NAMESPACE_ID::MessageLite() {
   BuildingIndex* const _this = this; (void)_this;
   new (&_impl_) Impl_{
       decltype(_impl_._has_bits_){from._impl_._has_bits_}
@@ -9967,7 +8564,7 @@ BuildingIndex::BuildingIndex(const BuildingIndex& from)
     , decltype(_impl_.id_){}
     , decltype(_impl_.y2_){}};
 
-  _internal_metadata_.MergeFrom<::PROTOBUF_NAMESPACE_ID::UnknownFieldSet>(from._internal_metadata_);
+  _internal_metadata_.MergeFrom<std::string>(from._internal_metadata_);
   _impl_.name_.InitDefault();
   #ifdef PROTOBUF_FORCE_COPY_DEFAULT_STRING
     _impl_.name_.Set("", GetArenaForAllocation());
@@ -10061,7 +8658,7 @@ inline void BuildingIndex::SharedCtor(
 
 BuildingIndex::~BuildingIndex() {
   // @@protoc_insertion_point(destructor:OsmAnd.OBF.BuildingIndex)
-  if (auto *arena = _internal_metadata_.DeleteReturnArena<::PROTOBUF_NAMESPACE_ID::UnknownFieldSet>()) {
+  if (auto *arena = _internal_metadata_.DeleteReturnArena<std::string>()) {
   (void)arena;
     return;
   }
@@ -10124,7 +8721,7 @@ void BuildingIndex::Clear() {
         reinterpret_cast<char*>(&_impl_.x2_)) + sizeof(_impl_.y2_));
   }
   _impl_._has_bits_.Clear();
-  _internal_metadata_.Clear<::PROTOBUF_NAMESPACE_ID::UnknownFieldSet>();
+  _internal_metadata_.Clear<std::string>();
 }
 
 const char* BuildingIndex::_InternalParse(const char* ptr, ::_pbi::ParseContext* ctx) {
@@ -10140,9 +8737,6 @@ const char* BuildingIndex::_InternalParse(const char* ptr, ::_pbi::ParseContext*
           auto str = _internal_mutable_name();
           ptr = ::_pbi::InlineGreedyStringParser(str, ptr, ctx);
           CHK_(ptr);
-          #ifndef NDEBUG
-          ::_pbi::VerifyUTF8(str, "OsmAnd.OBF.BuildingIndex.name");
-          #endif  // !NDEBUG
         } else
           goto handle_unusual;
         continue;
@@ -10152,9 +8746,6 @@ const char* BuildingIndex::_InternalParse(const char* ptr, ::_pbi::ParseContext*
           auto str = _internal_mutable_name_en();
           ptr = ::_pbi::InlineGreedyStringParser(str, ptr, ctx);
           CHK_(ptr);
-          #ifndef NDEBUG
-          ::_pbi::VerifyUTF8(str, "OsmAnd.OBF.BuildingIndex.name_en");
-          #endif  // !NDEBUG
         } else
           goto handle_unusual;
         continue;
@@ -10164,9 +8755,6 @@ const char* BuildingIndex::_InternalParse(const char* ptr, ::_pbi::ParseContext*
           auto str = _internal_mutable_name2();
           ptr = ::_pbi::InlineGreedyStringParser(str, ptr, ctx);
           CHK_(ptr);
-          #ifndef NDEBUG
-          ::_pbi::VerifyUTF8(str, "OsmAnd.OBF.BuildingIndex.name2");
-          #endif  // !NDEBUG
         } else
           goto handle_unusual;
         continue;
@@ -10176,9 +8764,6 @@ const char* BuildingIndex::_InternalParse(const char* ptr, ::_pbi::ParseContext*
           auto str = _internal_mutable_name_en2();
           ptr = ::_pbi::InlineGreedyStringParser(str, ptr, ctx);
           CHK_(ptr);
-          #ifndef NDEBUG
-          ::_pbi::VerifyUTF8(str, "OsmAnd.OBF.BuildingIndex.name_en2");
-          #endif  // !NDEBUG
         } else
           goto handle_unusual;
         continue;
@@ -10242,9 +8827,6 @@ const char* BuildingIndex::_InternalParse(const char* ptr, ::_pbi::ParseContext*
           auto str = _internal_mutable_postcode();
           ptr = ::_pbi::InlineGreedyStringParser(str, ptr, ctx);
           CHK_(ptr);
-          #ifndef NDEBUG
-          ::_pbi::VerifyUTF8(str, "OsmAnd.OBF.BuildingIndex.postcode");
-          #endif  // !NDEBUG
         } else
           goto handle_unusual;
         continue;
@@ -10273,9 +8855,6 @@ const char* BuildingIndex::_InternalParse(const char* ptr, ::_pbi::ParseContext*
             auto str = _internal_add_attributevalues();
             ptr = ::_pbi::InlineGreedyStringParser(str, ptr, ctx);
             CHK_(ptr);
-            #ifndef NDEBUG
-            ::_pbi::VerifyUTF8(str, "OsmAnd.OBF.BuildingIndex.attributeValues");
-            #endif  // !NDEBUG
             if (!ctx->DataAvailable(ptr)) break;
           } while (::PROTOBUF_NAMESPACE_ID::internal::ExpectTag<130>(ptr));
         } else
@@ -10306,9 +8885,6 @@ const char* BuildingIndex::_InternalParse(const char* ptr, ::_pbi::ParseContext*
             auto str = _internal_add_attributevalues2();
             ptr = ::_pbi::InlineGreedyStringParser(str, ptr, ctx);
             CHK_(ptr);
-            #ifndef NDEBUG
-            ::_pbi::VerifyUTF8(str, "OsmAnd.OBF.BuildingIndex.attributeValues2");
-            #endif  // !NDEBUG
             if (!ctx->DataAvailable(ptr)) break;
           } while (::PROTOBUF_NAMESPACE_ID::internal::ExpectTag<146>(ptr));
         } else
@@ -10325,7 +8901,7 @@ const char* BuildingIndex::_InternalParse(const char* ptr, ::_pbi::ParseContext*
     }
     ptr = UnknownFieldParse(
         tag,
-        _internal_metadata_.mutable_unknown_fields<::PROTOBUF_NAMESPACE_ID::UnknownFieldSet>(),
+        _internal_metadata_.mutable_unknown_fields<std::string>(),
         ptr, ctx);
     CHK_(ptr != nullptr);
   }  // while
@@ -10347,40 +8923,24 @@ uint8_t* BuildingIndex::_InternalSerialize(
   cached_has_bits = _impl_._has_bits_[0];
   // required string name = 1;
   if (cached_has_bits & 0x00000001u) {
-    ::PROTOBUF_NAMESPACE_ID::internal::WireFormat::VerifyUTF8StringNamedField(
-      this->_internal_name().data(), static_cast<int>(this->_internal_name().length()),
-      ::PROTOBUF_NAMESPACE_ID::internal::WireFormat::SERIALIZE,
-      "OsmAnd.OBF.BuildingIndex.name");
     target = stream->WriteStringMaybeAliased(
         1, this->_internal_name(), target);
   }
 
   // optional string name_en = 2;
   if (cached_has_bits & 0x00000002u) {
-    ::PROTOBUF_NAMESPACE_ID::internal::WireFormat::VerifyUTF8StringNamedField(
-      this->_internal_name_en().data(), static_cast<int>(this->_internal_name_en().length()),
-      ::PROTOBUF_NAMESPACE_ID::internal::WireFormat::SERIALIZE,
-      "OsmAnd.OBF.BuildingIndex.name_en");
     target = stream->WriteStringMaybeAliased(
         2, this->_internal_name_en(), target);
   }
 
   // optional string name2 = 3;
   if (cached_has_bits & 0x00000004u) {
-    ::PROTOBUF_NAMESPACE_ID::internal::WireFormat::VerifyUTF8StringNamedField(
-      this->_internal_name2().data(), static_cast<int>(this->_internal_name2().length()),
-      ::PROTOBUF_NAMESPACE_ID::internal::WireFormat::SERIALIZE,
-      "OsmAnd.OBF.BuildingIndex.name2");
     target = stream->WriteStringMaybeAliased(
         3, this->_internal_name2(), target);
   }
 
   // optional string name_en2 = 4;
   if (cached_has_bits & 0x00000008u) {
-    ::PROTOBUF_NAMESPACE_ID::internal::WireFormat::VerifyUTF8StringNamedField(
-      this->_internal_name_en2().data(), static_cast<int>(this->_internal_name_en2().length()),
-      ::PROTOBUF_NAMESPACE_ID::internal::WireFormat::SERIALIZE,
-      "OsmAnd.OBF.BuildingIndex.name_en2");
     target = stream->WriteStringMaybeAliased(
         4, this->_internal_name_en2(), target);
   }
@@ -10423,10 +8983,6 @@ uint8_t* BuildingIndex::_InternalSerialize(
 
   // optional string postcode = 14;
   if (cached_has_bits & 0x00000010u) {
-    ::PROTOBUF_NAMESPACE_ID::internal::WireFormat::VerifyUTF8StringNamedField(
-      this->_internal_postcode().data(), static_cast<int>(this->_internal_postcode().length()),
-      ::PROTOBUF_NAMESPACE_ID::internal::WireFormat::SERIALIZE,
-      "OsmAnd.OBF.BuildingIndex.postcode");
     target = stream->WriteStringMaybeAliased(
         14, this->_internal_postcode(), target);
   }
@@ -10440,10 +8996,6 @@ uint8_t* BuildingIndex::_InternalSerialize(
   // repeated string attributeValues = 16;
   for (int i = 0, n = this->_internal_attributevalues_size(); i < n; i++) {
     const auto& s = this->_internal_attributevalues(i);
-    ::PROTOBUF_NAMESPACE_ID::internal::WireFormat::VerifyUTF8StringNamedField(
-      s.data(), static_cast<int>(s.length()),
-      ::PROTOBUF_NAMESPACE_ID::internal::WireFormat::SERIALIZE,
-      "OsmAnd.OBF.BuildingIndex.attributeValues");
     target = stream->WriteString(16, s, target);
   }
 
@@ -10456,16 +9008,12 @@ uint8_t* BuildingIndex::_InternalSerialize(
   // repeated string attributeValues2 = 18;
   for (int i = 0, n = this->_internal_attributevalues2_size(); i < n; i++) {
     const auto& s = this->_internal_attributevalues2(i);
-    ::PROTOBUF_NAMESPACE_ID::internal::WireFormat::VerifyUTF8StringNamedField(
-      s.data(), static_cast<int>(s.length()),
-      ::PROTOBUF_NAMESPACE_ID::internal::WireFormat::SERIALIZE,
-      "OsmAnd.OBF.BuildingIndex.attributeValues2");
     target = stream->WriteString(18, s, target);
   }
 
   if (PROTOBUF_PREDICT_FALSE(_internal_metadata_.have_unknown_fields())) {
-    target = ::_pbi::WireFormat::InternalSerializeUnknownFieldsToArray(
-        _internal_metadata_.unknown_fields<::PROTOBUF_NAMESPACE_ID::UnknownFieldSet>(::PROTOBUF_NAMESPACE_ID::UnknownFieldSet::default_instance), target, stream);
+    target = stream->WriteRaw(_internal_metadata_.unknown_fields<std::string>(::PROTOBUF_NAMESPACE_ID::internal::GetEmptyString).data(),
+        static_cast<int>(_internal_metadata_.unknown_fields<std::string>(::PROTOBUF_NAMESPACE_ID::internal::GetEmptyString).size()), target);
   }
   // @@protoc_insertion_point(serialize_to_array_end:OsmAnd.OBF.BuildingIndex)
   return target;
@@ -10604,19 +9152,22 @@ size_t BuildingIndex::ByteSizeLong() const {
     }
 
   }
-  return MaybeComputeUnknownFieldsSize(total_size, &_impl_._cached_size_);
+  if (PROTOBUF_PREDICT_FALSE(_internal_metadata_.have_unknown_fields())) {
+    total_size += _internal_metadata_.unknown_fields<std::string>(::PROTOBUF_NAMESPACE_ID::internal::GetEmptyString).size();
+  }
+  int cached_size = ::_pbi::ToCachedSize(total_size);
+  SetCachedSize(cached_size);
+  return total_size;
 }
 
-const ::PROTOBUF_NAMESPACE_ID::Message::ClassData BuildingIndex::_class_data_ = {
-    ::PROTOBUF_NAMESPACE_ID::Message::CopyWithSourceCheck,
-    BuildingIndex::MergeImpl
-};
-const ::PROTOBUF_NAMESPACE_ID::Message::ClassData*BuildingIndex::GetClassData() const { return &_class_data_; }
+void BuildingIndex::CheckTypeAndMergeFrom(
+    const ::PROTOBUF_NAMESPACE_ID::MessageLite& from) {
+  MergeFrom(*::_pbi::DownCast<const BuildingIndex*>(
+      &from));
+}
 
-
-void BuildingIndex::MergeImpl(::PROTOBUF_NAMESPACE_ID::Message& to_msg, const ::PROTOBUF_NAMESPACE_ID::Message& from_msg) {
-  auto* const _this = static_cast<BuildingIndex*>(&to_msg);
-  auto& from = static_cast<const BuildingIndex&>(from_msg);
+void BuildingIndex::MergeFrom(const BuildingIndex& from) {
+  BuildingIndex* const _this = this;
   // @@protoc_insertion_point(class_specific_merge_from_start:OsmAnd.OBF.BuildingIndex)
   GOOGLE_DCHECK_NE(&from, _this);
   uint32_t cached_has_bits = 0;
@@ -10666,7 +9217,7 @@ void BuildingIndex::MergeImpl(::PROTOBUF_NAMESPACE_ID::Message& to_msg, const ::
     }
     _this->_impl_._has_bits_[0] |= cached_has_bits;
   }
-  _this->_internal_metadata_.MergeFrom<::PROTOBUF_NAMESPACE_ID::UnknownFieldSet>(from._internal_metadata_);
+  _this->_internal_metadata_.MergeFrom<std::string>(from._internal_metadata_);
 }
 
 void BuildingIndex::CopyFrom(const BuildingIndex& from) {
@@ -10719,11 +9270,10 @@ void BuildingIndex::InternalSwap(BuildingIndex* other) {
           reinterpret_cast<char*>(&other->_impl_.interpolation_));
 }
 
-::PROTOBUF_NAMESPACE_ID::Metadata BuildingIndex::GetMetadata() const {
-  return ::_pbi::AssignDescriptors(
-      &descriptor_table_OBF_2eproto_getter, &descriptor_table_OBF_2eproto_once,
-      file_level_metadata_OBF_2eproto[19]);
+std::string BuildingIndex::GetTypeName() const {
+  return "OsmAnd.OBF.BuildingIndex";
 }
+
 
 // ===================================================================
 
@@ -10733,18 +9283,18 @@ class TransportRoutes::_Internal {
 
 TransportRoutes::TransportRoutes(::PROTOBUF_NAMESPACE_ID::Arena* arena,
                          bool is_message_owned)
-  : ::PROTOBUF_NAMESPACE_ID::Message(arena, is_message_owned) {
+  : ::PROTOBUF_NAMESPACE_ID::MessageLite(arena, is_message_owned) {
   SharedCtor(arena, is_message_owned);
   // @@protoc_insertion_point(arena_constructor:OsmAnd.OBF.TransportRoutes)
 }
 TransportRoutes::TransportRoutes(const TransportRoutes& from)
-  : ::PROTOBUF_NAMESPACE_ID::Message() {
+  : ::PROTOBUF_NAMESPACE_ID::MessageLite() {
   TransportRoutes* const _this = this; (void)_this;
   new (&_impl_) Impl_{
       decltype(_impl_.routes_){from._impl_.routes_}
     , /*decltype(_impl_._cached_size_)*/{}};
 
-  _internal_metadata_.MergeFrom<::PROTOBUF_NAMESPACE_ID::UnknownFieldSet>(from._internal_metadata_);
+  _internal_metadata_.MergeFrom<std::string>(from._internal_metadata_);
   // @@protoc_insertion_point(copy_constructor:OsmAnd.OBF.TransportRoutes)
 }
 
@@ -10760,7 +9310,7 @@ inline void TransportRoutes::SharedCtor(
 
 TransportRoutes::~TransportRoutes() {
   // @@protoc_insertion_point(destructor:OsmAnd.OBF.TransportRoutes)
-  if (auto *arena = _internal_metadata_.DeleteReturnArena<::PROTOBUF_NAMESPACE_ID::UnknownFieldSet>()) {
+  if (auto *arena = _internal_metadata_.DeleteReturnArena<std::string>()) {
   (void)arena;
     return;
   }
@@ -10783,7 +9333,7 @@ void TransportRoutes::Clear() {
   (void) cached_has_bits;
 
   _impl_.routes_.Clear();
-  _internal_metadata_.Clear<::PROTOBUF_NAMESPACE_ID::UnknownFieldSet>();
+  _internal_metadata_.Clear<std::string>();
 }
 
 const char* TransportRoutes::_InternalParse(const char* ptr, ::_pbi::ParseContext* ctx) {
@@ -10816,7 +9366,7 @@ const char* TransportRoutes::_InternalParse(const char* ptr, ::_pbi::ParseContex
     }
     ptr = UnknownFieldParse(
         tag,
-        _internal_metadata_.mutable_unknown_fields<::PROTOBUF_NAMESPACE_ID::UnknownFieldSet>(),
+        _internal_metadata_.mutable_unknown_fields<std::string>(),
         ptr, ctx);
     CHK_(ptr != nullptr);
   }  // while
@@ -10843,8 +9393,8 @@ uint8_t* TransportRoutes::_InternalSerialize(
   }
 
   if (PROTOBUF_PREDICT_FALSE(_internal_metadata_.have_unknown_fields())) {
-    target = ::_pbi::WireFormat::InternalSerializeUnknownFieldsToArray(
-        _internal_metadata_.unknown_fields<::PROTOBUF_NAMESPACE_ID::UnknownFieldSet>(::PROTOBUF_NAMESPACE_ID::UnknownFieldSet::default_instance), target, stream);
+    target = stream->WriteRaw(_internal_metadata_.unknown_fields<std::string>(::PROTOBUF_NAMESPACE_ID::internal::GetEmptyString).data(),
+        static_cast<int>(_internal_metadata_.unknown_fields<std::string>(::PROTOBUF_NAMESPACE_ID::internal::GetEmptyString).size()), target);
   }
   // @@protoc_insertion_point(serialize_to_array_end:OsmAnd.OBF.TransportRoutes)
   return target;
@@ -10865,26 +9415,29 @@ size_t TransportRoutes::ByteSizeLong() const {
       ::PROTOBUF_NAMESPACE_ID::internal::WireFormatLite::MessageSize(msg);
   }
 
-  return MaybeComputeUnknownFieldsSize(total_size, &_impl_._cached_size_);
+  if (PROTOBUF_PREDICT_FALSE(_internal_metadata_.have_unknown_fields())) {
+    total_size += _internal_metadata_.unknown_fields<std::string>(::PROTOBUF_NAMESPACE_ID::internal::GetEmptyString).size();
+  }
+  int cached_size = ::_pbi::ToCachedSize(total_size);
+  SetCachedSize(cached_size);
+  return total_size;
 }
 
-const ::PROTOBUF_NAMESPACE_ID::Message::ClassData TransportRoutes::_class_data_ = {
-    ::PROTOBUF_NAMESPACE_ID::Message::CopyWithSourceCheck,
-    TransportRoutes::MergeImpl
-};
-const ::PROTOBUF_NAMESPACE_ID::Message::ClassData*TransportRoutes::GetClassData() const { return &_class_data_; }
+void TransportRoutes::CheckTypeAndMergeFrom(
+    const ::PROTOBUF_NAMESPACE_ID::MessageLite& from) {
+  MergeFrom(*::_pbi::DownCast<const TransportRoutes*>(
+      &from));
+}
 
-
-void TransportRoutes::MergeImpl(::PROTOBUF_NAMESPACE_ID::Message& to_msg, const ::PROTOBUF_NAMESPACE_ID::Message& from_msg) {
-  auto* const _this = static_cast<TransportRoutes*>(&to_msg);
-  auto& from = static_cast<const TransportRoutes&>(from_msg);
+void TransportRoutes::MergeFrom(const TransportRoutes& from) {
+  TransportRoutes* const _this = this;
   // @@protoc_insertion_point(class_specific_merge_from_start:OsmAnd.OBF.TransportRoutes)
   GOOGLE_DCHECK_NE(&from, _this);
   uint32_t cached_has_bits = 0;
   (void) cached_has_bits;
 
   _this->_impl_.routes_.MergeFrom(from._impl_.routes_);
-  _this->_internal_metadata_.MergeFrom<::PROTOBUF_NAMESPACE_ID::UnknownFieldSet>(from._internal_metadata_);
+  _this->_internal_metadata_.MergeFrom<std::string>(from._internal_metadata_);
 }
 
 void TransportRoutes::CopyFrom(const TransportRoutes& from) {
@@ -10906,11 +9459,10 @@ void TransportRoutes::InternalSwap(TransportRoutes* other) {
   _impl_.routes_.InternalSwap(&other->_impl_.routes_);
 }
 
-::PROTOBUF_NAMESPACE_ID::Metadata TransportRoutes::GetMetadata() const {
-  return ::_pbi::AssignDescriptors(
-      &descriptor_table_OBF_2eproto_getter, &descriptor_table_OBF_2eproto_once,
-      file_level_metadata_OBF_2eproto[20]);
+std::string TransportRoutes::GetTypeName() const {
+  return "OsmAnd.OBF.TransportRoutes";
 }
+
 
 // ===================================================================
 
@@ -10951,12 +9503,12 @@ class TransportRoute::_Internal {
 
 TransportRoute::TransportRoute(::PROTOBUF_NAMESPACE_ID::Arena* arena,
                          bool is_message_owned)
-  : ::PROTOBUF_NAMESPACE_ID::Message(arena, is_message_owned) {
+  : ::PROTOBUF_NAMESPACE_ID::MessageLite(arena, is_message_owned) {
   SharedCtor(arena, is_message_owned);
   // @@protoc_insertion_point(arena_constructor:OsmAnd.OBF.TransportRoute)
 }
 TransportRoute::TransportRoute(const TransportRoute& from)
-  : ::PROTOBUF_NAMESPACE_ID::Message() {
+  : ::PROTOBUF_NAMESPACE_ID::MessageLite() {
   TransportRoute* const _this = this; (void)_this;
   new (&_impl_) Impl_{
       decltype(_impl_._has_bits_){from._impl_._has_bits_}
@@ -10976,7 +9528,7 @@ TransportRoute::TransportRoute(const TransportRoute& from)
     , decltype(_impl_.distance_){}
     , decltype(_impl_.color_){}};
 
-  _internal_metadata_.MergeFrom<::PROTOBUF_NAMESPACE_ID::UnknownFieldSet>(from._internal_metadata_);
+  _internal_metadata_.MergeFrom<std::string>(from._internal_metadata_);
   _impl_.ref_.InitDefault();
   #ifdef PROTOBUF_FORCE_COPY_DEFAULT_STRING
     _impl_.ref_.Set("", GetArenaForAllocation());
@@ -11033,7 +9585,7 @@ inline void TransportRoute::SharedCtor(
 
 TransportRoute::~TransportRoute() {
   // @@protoc_insertion_point(destructor:OsmAnd.OBF.TransportRoute)
-  if (auto *arena = _internal_metadata_.DeleteReturnArena<::PROTOBUF_NAMESPACE_ID::UnknownFieldSet>()) {
+  if (auto *arena = _internal_metadata_.DeleteReturnArena<std::string>()) {
   (void)arena;
     return;
   }
@@ -11082,7 +9634,7 @@ void TransportRoute::Clear() {
   }
   _impl_.color_ = 0u;
   _impl_._has_bits_.Clear();
-  _internal_metadata_.Clear<::PROTOBUF_NAMESPACE_ID::UnknownFieldSet>();
+  _internal_metadata_.Clear<std::string>();
 }
 
 const char* TransportRoute::_InternalParse(const char* ptr, ::_pbi::ParseContext* ctx) {
@@ -11125,9 +9677,6 @@ const char* TransportRoute::_InternalParse(const char* ptr, ::_pbi::ParseContext
           auto str = _internal_mutable_ref();
           ptr = ::_pbi::InlineGreedyStringParser(str, ptr, ctx);
           CHK_(ptr);
-          #ifndef NDEBUG
-          ::_pbi::VerifyUTF8(str, "OsmAnd.OBF.TransportRoute.ref");
-          #endif  // !NDEBUG
         } else
           goto handle_unusual;
         continue;
@@ -11256,7 +9805,7 @@ const char* TransportRoute::_InternalParse(const char* ptr, ::_pbi::ParseContext
     }
     ptr = UnknownFieldParse(
         tag,
-        _internal_metadata_.mutable_unknown_fields<::PROTOBUF_NAMESPACE_ID::UnknownFieldSet>(),
+        _internal_metadata_.mutable_unknown_fields<std::string>(),
         ptr, ctx);
     CHK_(ptr != nullptr);
   }  // while
@@ -11296,10 +9845,6 @@ uint8_t* TransportRoute::_InternalSerialize(
 
   // optional string ref = 5;
   if (cached_has_bits & 0x00000001u) {
-    ::PROTOBUF_NAMESPACE_ID::internal::WireFormat::VerifyUTF8StringNamedField(
-      this->_internal_ref().data(), static_cast<int>(this->_internal_ref().length()),
-      ::PROTOBUF_NAMESPACE_ID::internal::WireFormat::SERIALIZE,
-      "OsmAnd.OBF.TransportRoute.ref");
     target = stream->WriteStringMaybeAliased(
         5, this->_internal_ref(), target);
   }
@@ -11371,8 +9916,8 @@ uint8_t* TransportRoute::_InternalSerialize(
   }
 
   if (PROTOBUF_PREDICT_FALSE(_internal_metadata_.have_unknown_fields())) {
-    target = ::_pbi::WireFormat::InternalSerializeUnknownFieldsToArray(
-        _internal_metadata_.unknown_fields<::PROTOBUF_NAMESPACE_ID::UnknownFieldSet>(::PROTOBUF_NAMESPACE_ID::UnknownFieldSet::default_instance), target, stream);
+    target = stream->WriteRaw(_internal_metadata_.unknown_fields<std::string>(::PROTOBUF_NAMESPACE_ID::internal::GetEmptyString).data(),
+        static_cast<int>(_internal_metadata_.unknown_fields<std::string>(::PROTOBUF_NAMESPACE_ID::internal::GetEmptyString).size()), target);
   }
   // @@protoc_insertion_point(serialize_to_array_end:OsmAnd.OBF.TransportRoute)
   return target;
@@ -11477,19 +10022,22 @@ size_t TransportRoute::ByteSizeLong() const {
     total_size += ::_pbi::WireFormatLite::UInt32SizePlusOne(this->_internal_color());
   }
 
-  return MaybeComputeUnknownFieldsSize(total_size, &_impl_._cached_size_);
+  if (PROTOBUF_PREDICT_FALSE(_internal_metadata_.have_unknown_fields())) {
+    total_size += _internal_metadata_.unknown_fields<std::string>(::PROTOBUF_NAMESPACE_ID::internal::GetEmptyString).size();
+  }
+  int cached_size = ::_pbi::ToCachedSize(total_size);
+  SetCachedSize(cached_size);
+  return total_size;
 }
 
-const ::PROTOBUF_NAMESPACE_ID::Message::ClassData TransportRoute::_class_data_ = {
-    ::PROTOBUF_NAMESPACE_ID::Message::CopyWithSourceCheck,
-    TransportRoute::MergeImpl
-};
-const ::PROTOBUF_NAMESPACE_ID::Message::ClassData*TransportRoute::GetClassData() const { return &_class_data_; }
+void TransportRoute::CheckTypeAndMergeFrom(
+    const ::PROTOBUF_NAMESPACE_ID::MessageLite& from) {
+  MergeFrom(*::_pbi::DownCast<const TransportRoute*>(
+      &from));
+}
 
-
-void TransportRoute::MergeImpl(::PROTOBUF_NAMESPACE_ID::Message& to_msg, const ::PROTOBUF_NAMESPACE_ID::Message& from_msg) {
-  auto* const _this = static_cast<TransportRoute*>(&to_msg);
-  auto& from = static_cast<const TransportRoute&>(from_msg);
+void TransportRoute::MergeFrom(const TransportRoute& from) {
+  TransportRoute* const _this = this;
   // @@protoc_insertion_point(class_specific_merge_from_start:OsmAnd.OBF.TransportRoute)
   GOOGLE_DCHECK_NE(&from, _this);
   uint32_t cached_has_bits = 0;
@@ -11531,7 +10079,7 @@ void TransportRoute::MergeImpl(::PROTOBUF_NAMESPACE_ID::Message& to_msg, const :
   if (cached_has_bits & 0x00000100u) {
     _this->_internal_set_color(from._internal_color());
   }
-  _this->_internal_metadata_.MergeFrom<::PROTOBUF_NAMESPACE_ID::UnknownFieldSet>(from._internal_metadata_);
+  _this->_internal_metadata_.MergeFrom<std::string>(from._internal_metadata_);
 }
 
 void TransportRoute::CopyFrom(const TransportRoute& from) {
@@ -11577,11 +10125,10 @@ void TransportRoute::InternalSwap(TransportRoute* other) {
           reinterpret_cast<char*>(&other->_impl_.id_));
 }
 
-::PROTOBUF_NAMESPACE_ID::Metadata TransportRoute::GetMetadata() const {
-  return ::_pbi::AssignDescriptors(
-      &descriptor_table_OBF_2eproto_getter, &descriptor_table_OBF_2eproto_once,
-      file_level_metadata_OBF_2eproto[21]);
+std::string TransportRoute::GetTypeName() const {
+  return "OsmAnd.OBF.TransportRoute";
 }
+
 
 // ===================================================================
 
@@ -11591,18 +10138,18 @@ class IncompleteTransportRoutes::_Internal {
 
 IncompleteTransportRoutes::IncompleteTransportRoutes(::PROTOBUF_NAMESPACE_ID::Arena* arena,
                          bool is_message_owned)
-  : ::PROTOBUF_NAMESPACE_ID::Message(arena, is_message_owned) {
+  : ::PROTOBUF_NAMESPACE_ID::MessageLite(arena, is_message_owned) {
   SharedCtor(arena, is_message_owned);
   // @@protoc_insertion_point(arena_constructor:OsmAnd.OBF.IncompleteTransportRoutes)
 }
 IncompleteTransportRoutes::IncompleteTransportRoutes(const IncompleteTransportRoutes& from)
-  : ::PROTOBUF_NAMESPACE_ID::Message() {
+  : ::PROTOBUF_NAMESPACE_ID::MessageLite() {
   IncompleteTransportRoutes* const _this = this; (void)_this;
   new (&_impl_) Impl_{
       decltype(_impl_.routes_){from._impl_.routes_}
     , /*decltype(_impl_._cached_size_)*/{}};
 
-  _internal_metadata_.MergeFrom<::PROTOBUF_NAMESPACE_ID::UnknownFieldSet>(from._internal_metadata_);
+  _internal_metadata_.MergeFrom<std::string>(from._internal_metadata_);
   // @@protoc_insertion_point(copy_constructor:OsmAnd.OBF.IncompleteTransportRoutes)
 }
 
@@ -11618,7 +10165,7 @@ inline void IncompleteTransportRoutes::SharedCtor(
 
 IncompleteTransportRoutes::~IncompleteTransportRoutes() {
   // @@protoc_insertion_point(destructor:OsmAnd.OBF.IncompleteTransportRoutes)
-  if (auto *arena = _internal_metadata_.DeleteReturnArena<::PROTOBUF_NAMESPACE_ID::UnknownFieldSet>()) {
+  if (auto *arena = _internal_metadata_.DeleteReturnArena<std::string>()) {
   (void)arena;
     return;
   }
@@ -11641,7 +10188,7 @@ void IncompleteTransportRoutes::Clear() {
   (void) cached_has_bits;
 
   _impl_.routes_.Clear();
-  _internal_metadata_.Clear<::PROTOBUF_NAMESPACE_ID::UnknownFieldSet>();
+  _internal_metadata_.Clear<std::string>();
 }
 
 const char* IncompleteTransportRoutes::_InternalParse(const char* ptr, ::_pbi::ParseContext* ctx) {
@@ -11674,7 +10221,7 @@ const char* IncompleteTransportRoutes::_InternalParse(const char* ptr, ::_pbi::P
     }
     ptr = UnknownFieldParse(
         tag,
-        _internal_metadata_.mutable_unknown_fields<::PROTOBUF_NAMESPACE_ID::UnknownFieldSet>(),
+        _internal_metadata_.mutable_unknown_fields<std::string>(),
         ptr, ctx);
     CHK_(ptr != nullptr);
   }  // while
@@ -11701,8 +10248,8 @@ uint8_t* IncompleteTransportRoutes::_InternalSerialize(
   }
 
   if (PROTOBUF_PREDICT_FALSE(_internal_metadata_.have_unknown_fields())) {
-    target = ::_pbi::WireFormat::InternalSerializeUnknownFieldsToArray(
-        _internal_metadata_.unknown_fields<::PROTOBUF_NAMESPACE_ID::UnknownFieldSet>(::PROTOBUF_NAMESPACE_ID::UnknownFieldSet::default_instance), target, stream);
+    target = stream->WriteRaw(_internal_metadata_.unknown_fields<std::string>(::PROTOBUF_NAMESPACE_ID::internal::GetEmptyString).data(),
+        static_cast<int>(_internal_metadata_.unknown_fields<std::string>(::PROTOBUF_NAMESPACE_ID::internal::GetEmptyString).size()), target);
   }
   // @@protoc_insertion_point(serialize_to_array_end:OsmAnd.OBF.IncompleteTransportRoutes)
   return target;
@@ -11723,26 +10270,29 @@ size_t IncompleteTransportRoutes::ByteSizeLong() const {
       ::PROTOBUF_NAMESPACE_ID::internal::WireFormatLite::MessageSize(msg);
   }
 
-  return MaybeComputeUnknownFieldsSize(total_size, &_impl_._cached_size_);
+  if (PROTOBUF_PREDICT_FALSE(_internal_metadata_.have_unknown_fields())) {
+    total_size += _internal_metadata_.unknown_fields<std::string>(::PROTOBUF_NAMESPACE_ID::internal::GetEmptyString).size();
+  }
+  int cached_size = ::_pbi::ToCachedSize(total_size);
+  SetCachedSize(cached_size);
+  return total_size;
 }
 
-const ::PROTOBUF_NAMESPACE_ID::Message::ClassData IncompleteTransportRoutes::_class_data_ = {
-    ::PROTOBUF_NAMESPACE_ID::Message::CopyWithSourceCheck,
-    IncompleteTransportRoutes::MergeImpl
-};
-const ::PROTOBUF_NAMESPACE_ID::Message::ClassData*IncompleteTransportRoutes::GetClassData() const { return &_class_data_; }
+void IncompleteTransportRoutes::CheckTypeAndMergeFrom(
+    const ::PROTOBUF_NAMESPACE_ID::MessageLite& from) {
+  MergeFrom(*::_pbi::DownCast<const IncompleteTransportRoutes*>(
+      &from));
+}
 
-
-void IncompleteTransportRoutes::MergeImpl(::PROTOBUF_NAMESPACE_ID::Message& to_msg, const ::PROTOBUF_NAMESPACE_ID::Message& from_msg) {
-  auto* const _this = static_cast<IncompleteTransportRoutes*>(&to_msg);
-  auto& from = static_cast<const IncompleteTransportRoutes&>(from_msg);
+void IncompleteTransportRoutes::MergeFrom(const IncompleteTransportRoutes& from) {
+  IncompleteTransportRoutes* const _this = this;
   // @@protoc_insertion_point(class_specific_merge_from_start:OsmAnd.OBF.IncompleteTransportRoutes)
   GOOGLE_DCHECK_NE(&from, _this);
   uint32_t cached_has_bits = 0;
   (void) cached_has_bits;
 
   _this->_impl_.routes_.MergeFrom(from._impl_.routes_);
-  _this->_internal_metadata_.MergeFrom<::PROTOBUF_NAMESPACE_ID::UnknownFieldSet>(from._internal_metadata_);
+  _this->_internal_metadata_.MergeFrom<std::string>(from._internal_metadata_);
 }
 
 void IncompleteTransportRoutes::CopyFrom(const IncompleteTransportRoutes& from) {
@@ -11764,11 +10314,10 @@ void IncompleteTransportRoutes::InternalSwap(IncompleteTransportRoutes* other) {
   _impl_.routes_.InternalSwap(&other->_impl_.routes_);
 }
 
-::PROTOBUF_NAMESPACE_ID::Metadata IncompleteTransportRoutes::GetMetadata() const {
-  return ::_pbi::AssignDescriptors(
-      &descriptor_table_OBF_2eproto_getter, &descriptor_table_OBF_2eproto_once,
-      file_level_metadata_OBF_2eproto[22]);
+std::string IncompleteTransportRoutes::GetTypeName() const {
+  return "OsmAnd.OBF.IncompleteTransportRoutes";
 }
+
 
 // ===================================================================
 
@@ -11797,12 +10346,12 @@ class IncompleteTransportRoute::_Internal {
 
 IncompleteTransportRoute::IncompleteTransportRoute(::PROTOBUF_NAMESPACE_ID::Arena* arena,
                          bool is_message_owned)
-  : ::PROTOBUF_NAMESPACE_ID::Message(arena, is_message_owned) {
+  : ::PROTOBUF_NAMESPACE_ID::MessageLite(arena, is_message_owned) {
   SharedCtor(arena, is_message_owned);
   // @@protoc_insertion_point(arena_constructor:OsmAnd.OBF.IncompleteTransportRoute)
 }
 IncompleteTransportRoute::IncompleteTransportRoute(const IncompleteTransportRoute& from)
-  : ::PROTOBUF_NAMESPACE_ID::Message() {
+  : ::PROTOBUF_NAMESPACE_ID::MessageLite() {
   IncompleteTransportRoute* const _this = this; (void)_this;
   new (&_impl_) Impl_{
       decltype(_impl_._has_bits_){from._impl_._has_bits_}
@@ -11814,7 +10363,7 @@ IncompleteTransportRoute::IncompleteTransportRoute(const IncompleteTransportRout
     , decltype(_impl_.ref_){}
     , decltype(_impl_.routeref_){}};
 
-  _internal_metadata_.MergeFrom<::PROTOBUF_NAMESPACE_ID::UnknownFieldSet>(from._internal_metadata_);
+  _internal_metadata_.MergeFrom<std::string>(from._internal_metadata_);
   ::memcpy(&_impl_.id_, &from._impl_.id_,
     static_cast<size_t>(reinterpret_cast<char*>(&_impl_.routeref_) -
     reinterpret_cast<char*>(&_impl_.id_)) + sizeof(_impl_.routeref_));
@@ -11839,7 +10388,7 @@ inline void IncompleteTransportRoute::SharedCtor(
 
 IncompleteTransportRoute::~IncompleteTransportRoute() {
   // @@protoc_insertion_point(destructor:OsmAnd.OBF.IncompleteTransportRoute)
-  if (auto *arena = _internal_metadata_.DeleteReturnArena<::PROTOBUF_NAMESPACE_ID::UnknownFieldSet>()) {
+  if (auto *arena = _internal_metadata_.DeleteReturnArena<std::string>()) {
   (void)arena;
     return;
   }
@@ -11869,7 +10418,7 @@ void IncompleteTransportRoute::Clear() {
         reinterpret_cast<char*>(&_impl_.id_)) + sizeof(_impl_.routeref_));
   }
   _impl_._has_bits_.Clear();
-  _internal_metadata_.Clear<::PROTOBUF_NAMESPACE_ID::UnknownFieldSet>();
+  _internal_metadata_.Clear<std::string>();
 }
 
 const char* IncompleteTransportRoute::_InternalParse(const char* ptr, ::_pbi::ParseContext* ctx) {
@@ -11951,7 +10500,7 @@ const char* IncompleteTransportRoute::_InternalParse(const char* ptr, ::_pbi::Pa
     }
     ptr = UnknownFieldParse(
         tag,
-        _internal_metadata_.mutable_unknown_fields<::PROTOBUF_NAMESPACE_ID::UnknownFieldSet>(),
+        _internal_metadata_.mutable_unknown_fields<std::string>(),
         ptr, ctx);
     CHK_(ptr != nullptr);
   }  // while
@@ -12008,8 +10557,8 @@ uint8_t* IncompleteTransportRoute::_InternalSerialize(
   }
 
   if (PROTOBUF_PREDICT_FALSE(_internal_metadata_.have_unknown_fields())) {
-    target = ::_pbi::WireFormat::InternalSerializeUnknownFieldsToArray(
-        _internal_metadata_.unknown_fields<::PROTOBUF_NAMESPACE_ID::UnknownFieldSet>(::PROTOBUF_NAMESPACE_ID::UnknownFieldSet::default_instance), target, stream);
+    target = stream->WriteRaw(_internal_metadata_.unknown_fields<std::string>(::PROTOBUF_NAMESPACE_ID::internal::GetEmptyString).data(),
+        static_cast<int>(_internal_metadata_.unknown_fields<std::string>(::PROTOBUF_NAMESPACE_ID::internal::GetEmptyString).size()), target);
   }
   // @@protoc_insertion_point(serialize_to_array_end:OsmAnd.OBF.IncompleteTransportRoute)
   return target;
@@ -12076,19 +10625,22 @@ size_t IncompleteTransportRoute::ByteSizeLong() const {
     }
 
   }
-  return MaybeComputeUnknownFieldsSize(total_size, &_impl_._cached_size_);
+  if (PROTOBUF_PREDICT_FALSE(_internal_metadata_.have_unknown_fields())) {
+    total_size += _internal_metadata_.unknown_fields<std::string>(::PROTOBUF_NAMESPACE_ID::internal::GetEmptyString).size();
+  }
+  int cached_size = ::_pbi::ToCachedSize(total_size);
+  SetCachedSize(cached_size);
+  return total_size;
 }
 
-const ::PROTOBUF_NAMESPACE_ID::Message::ClassData IncompleteTransportRoute::_class_data_ = {
-    ::PROTOBUF_NAMESPACE_ID::Message::CopyWithSourceCheck,
-    IncompleteTransportRoute::MergeImpl
-};
-const ::PROTOBUF_NAMESPACE_ID::Message::ClassData*IncompleteTransportRoute::GetClassData() const { return &_class_data_; }
+void IncompleteTransportRoute::CheckTypeAndMergeFrom(
+    const ::PROTOBUF_NAMESPACE_ID::MessageLite& from) {
+  MergeFrom(*::_pbi::DownCast<const IncompleteTransportRoute*>(
+      &from));
+}
 
-
-void IncompleteTransportRoute::MergeImpl(::PROTOBUF_NAMESPACE_ID::Message& to_msg, const ::PROTOBUF_NAMESPACE_ID::Message& from_msg) {
-  auto* const _this = static_cast<IncompleteTransportRoute*>(&to_msg);
-  auto& from = static_cast<const IncompleteTransportRoute&>(from_msg);
+void IncompleteTransportRoute::MergeFrom(const IncompleteTransportRoute& from) {
+  IncompleteTransportRoute* const _this = this;
   // @@protoc_insertion_point(class_specific_merge_from_start:OsmAnd.OBF.IncompleteTransportRoute)
   GOOGLE_DCHECK_NE(&from, _this);
   uint32_t cached_has_bits = 0;
@@ -12114,7 +10666,7 @@ void IncompleteTransportRoute::MergeImpl(::PROTOBUF_NAMESPACE_ID::Message& to_ms
     }
     _this->_impl_._has_bits_[0] |= cached_has_bits;
   }
-  _this->_internal_metadata_.MergeFrom<::PROTOBUF_NAMESPACE_ID::UnknownFieldSet>(from._internal_metadata_);
+  _this->_internal_metadata_.MergeFrom<std::string>(from._internal_metadata_);
 }
 
 void IncompleteTransportRoute::CopyFrom(const IncompleteTransportRoute& from) {
@@ -12142,11 +10694,10 @@ void IncompleteTransportRoute::InternalSwap(IncompleteTransportRoute* other) {
           reinterpret_cast<char*>(&other->_impl_.id_));
 }
 
-::PROTOBUF_NAMESPACE_ID::Metadata IncompleteTransportRoute::GetMetadata() const {
-  return ::_pbi::AssignDescriptors(
-      &descriptor_table_OBF_2eproto_getter, &descriptor_table_OBF_2eproto_once,
-      file_level_metadata_OBF_2eproto[23]);
+std::string IncompleteTransportRoute::GetTypeName() const {
+  return "OsmAnd.OBF.IncompleteTransportRoute";
 }
+
 
 // ===================================================================
 
@@ -12166,12 +10717,12 @@ class TransportRouteSchedule::_Internal {
 
 TransportRouteSchedule::TransportRouteSchedule(::PROTOBUF_NAMESPACE_ID::Arena* arena,
                          bool is_message_owned)
-  : ::PROTOBUF_NAMESPACE_ID::Message(arena, is_message_owned) {
+  : ::PROTOBUF_NAMESPACE_ID::MessageLite(arena, is_message_owned) {
   SharedCtor(arena, is_message_owned);
   // @@protoc_insertion_point(arena_constructor:OsmAnd.OBF.TransportRouteSchedule)
 }
 TransportRouteSchedule::TransportRouteSchedule(const TransportRouteSchedule& from)
-  : ::PROTOBUF_NAMESPACE_ID::Message() {
+  : ::PROTOBUF_NAMESPACE_ID::MessageLite() {
   TransportRouteSchedule* const _this = this; (void)_this;
   new (&_impl_) Impl_{
       decltype(_impl_._has_bits_){from._impl_._has_bits_}
@@ -12181,7 +10732,7 @@ TransportRouteSchedule::TransportRouteSchedule(const TransportRouteSchedule& fro
     , decltype(_impl_.avgwaitintervals_){}
     , decltype(_impl_.tripintervals_){}};
 
-  _internal_metadata_.MergeFrom<::PROTOBUF_NAMESPACE_ID::UnknownFieldSet>(from._internal_metadata_);
+  _internal_metadata_.MergeFrom<std::string>(from._internal_metadata_);
   _impl_.avgstopintervals_.InitDefault();
   #ifdef PROTOBUF_FORCE_COPY_DEFAULT_STRING
     _impl_.avgstopintervals_.Set("", GetArenaForAllocation());
@@ -12237,7 +10788,7 @@ inline void TransportRouteSchedule::SharedCtor(
 
 TransportRouteSchedule::~TransportRouteSchedule() {
   // @@protoc_insertion_point(destructor:OsmAnd.OBF.TransportRouteSchedule)
-  if (auto *arena = _internal_metadata_.DeleteReturnArena<::PROTOBUF_NAMESPACE_ID::UnknownFieldSet>()) {
+  if (auto *arena = _internal_metadata_.DeleteReturnArena<std::string>()) {
   (void)arena;
     return;
   }
@@ -12276,7 +10827,7 @@ void TransportRouteSchedule::Clear() {
     }
   }
   _impl_._has_bits_.Clear();
-  _internal_metadata_.Clear<::PROTOBUF_NAMESPACE_ID::UnknownFieldSet>();
+  _internal_metadata_.Clear<std::string>();
 }
 
 const char* TransportRouteSchedule::_InternalParse(const char* ptr, ::_pbi::ParseContext* ctx) {
@@ -12337,7 +10888,7 @@ const char* TransportRouteSchedule::_InternalParse(const char* ptr, ::_pbi::Pars
     }
     ptr = UnknownFieldParse(
         tag,
-        _internal_metadata_.mutable_unknown_fields<::PROTOBUF_NAMESPACE_ID::UnknownFieldSet>(),
+        _internal_metadata_.mutable_unknown_fields<std::string>(),
         ptr, ctx);
     CHK_(ptr != nullptr);
   }  // while
@@ -12384,8 +10935,8 @@ uint8_t* TransportRouteSchedule::_InternalSerialize(
   }
 
   if (PROTOBUF_PREDICT_FALSE(_internal_metadata_.have_unknown_fields())) {
-    target = ::_pbi::WireFormat::InternalSerializeUnknownFieldsToArray(
-        _internal_metadata_.unknown_fields<::PROTOBUF_NAMESPACE_ID::UnknownFieldSet>(::PROTOBUF_NAMESPACE_ID::UnknownFieldSet::default_instance), target, stream);
+    target = stream->WriteRaw(_internal_metadata_.unknown_fields<std::string>(::PROTOBUF_NAMESPACE_ID::internal::GetEmptyString).data(),
+        static_cast<int>(_internal_metadata_.unknown_fields<std::string>(::PROTOBUF_NAMESPACE_ID::internal::GetEmptyString).size()), target);
   }
   // @@protoc_insertion_point(serialize_to_array_end:OsmAnd.OBF.TransportRouteSchedule)
   return target;
@@ -12430,19 +10981,22 @@ size_t TransportRouteSchedule::ByteSizeLong() const {
     }
 
   }
-  return MaybeComputeUnknownFieldsSize(total_size, &_impl_._cached_size_);
+  if (PROTOBUF_PREDICT_FALSE(_internal_metadata_.have_unknown_fields())) {
+    total_size += _internal_metadata_.unknown_fields<std::string>(::PROTOBUF_NAMESPACE_ID::internal::GetEmptyString).size();
+  }
+  int cached_size = ::_pbi::ToCachedSize(total_size);
+  SetCachedSize(cached_size);
+  return total_size;
 }
 
-const ::PROTOBUF_NAMESPACE_ID::Message::ClassData TransportRouteSchedule::_class_data_ = {
-    ::PROTOBUF_NAMESPACE_ID::Message::CopyWithSourceCheck,
-    TransportRouteSchedule::MergeImpl
-};
-const ::PROTOBUF_NAMESPACE_ID::Message::ClassData*TransportRouteSchedule::GetClassData() const { return &_class_data_; }
+void TransportRouteSchedule::CheckTypeAndMergeFrom(
+    const ::PROTOBUF_NAMESPACE_ID::MessageLite& from) {
+  MergeFrom(*::_pbi::DownCast<const TransportRouteSchedule*>(
+      &from));
+}
 
-
-void TransportRouteSchedule::MergeImpl(::PROTOBUF_NAMESPACE_ID::Message& to_msg, const ::PROTOBUF_NAMESPACE_ID::Message& from_msg) {
-  auto* const _this = static_cast<TransportRouteSchedule*>(&to_msg);
-  auto& from = static_cast<const TransportRouteSchedule&>(from_msg);
+void TransportRouteSchedule::MergeFrom(const TransportRouteSchedule& from) {
+  TransportRouteSchedule* const _this = this;
   // @@protoc_insertion_point(class_specific_merge_from_start:OsmAnd.OBF.TransportRouteSchedule)
   GOOGLE_DCHECK_NE(&from, _this);
   uint32_t cached_has_bits = 0;
@@ -12461,7 +11015,7 @@ void TransportRouteSchedule::MergeImpl(::PROTOBUF_NAMESPACE_ID::Message& to_msg,
       _this->_internal_set_tripintervals(from._internal_tripintervals());
     }
   }
-  _this->_internal_metadata_.MergeFrom<::PROTOBUF_NAMESPACE_ID::UnknownFieldSet>(from._internal_metadata_);
+  _this->_internal_metadata_.MergeFrom<std::string>(from._internal_metadata_);
 }
 
 void TransportRouteSchedule::CopyFrom(const TransportRouteSchedule& from) {
@@ -12496,11 +11050,10 @@ void TransportRouteSchedule::InternalSwap(TransportRouteSchedule* other) {
   );
 }
 
-::PROTOBUF_NAMESPACE_ID::Metadata TransportRouteSchedule::GetMetadata() const {
-  return ::_pbi::AssignDescriptors(
-      &descriptor_table_OBF_2eproto_getter, &descriptor_table_OBF_2eproto_once,
-      file_level_metadata_OBF_2eproto[24]);
+std::string TransportRouteSchedule::GetTypeName() const {
+  return "OsmAnd.OBF.TransportRouteSchedule";
 }
+
 
 // ===================================================================
 
@@ -12514,12 +11067,12 @@ class TransportRouteScheduleException::_Internal {
 
 TransportRouteScheduleException::TransportRouteScheduleException(::PROTOBUF_NAMESPACE_ID::Arena* arena,
                          bool is_message_owned)
-  : ::PROTOBUF_NAMESPACE_ID::Message(arena, is_message_owned) {
+  : ::PROTOBUF_NAMESPACE_ID::MessageLite(arena, is_message_owned) {
   SharedCtor(arena, is_message_owned);
   // @@protoc_insertion_point(arena_constructor:OsmAnd.OBF.TransportRouteScheduleException)
 }
 TransportRouteScheduleException::TransportRouteScheduleException(const TransportRouteScheduleException& from)
-  : ::PROTOBUF_NAMESPACE_ID::Message() {
+  : ::PROTOBUF_NAMESPACE_ID::MessageLite() {
   TransportRouteScheduleException* const _this = this; (void)_this;
   new (&_impl_) Impl_{
       decltype(_impl_._has_bits_){from._impl_._has_bits_}
@@ -12532,7 +11085,7 @@ TransportRouteScheduleException::TransportRouteScheduleException(const Transport
     , decltype(_impl_.dayofyearrestriction_){from._impl_.dayofyearrestriction_}
     , decltype(_impl_.available_){}};
 
-  _internal_metadata_.MergeFrom<::PROTOBUF_NAMESPACE_ID::UnknownFieldSet>(from._internal_metadata_);
+  _internal_metadata_.MergeFrom<std::string>(from._internal_metadata_);
   _this->_impl_.available_ = from._impl_.available_;
   // @@protoc_insertion_point(copy_constructor:OsmAnd.OBF.TransportRouteScheduleException)
 }
@@ -12556,7 +11109,7 @@ inline void TransportRouteScheduleException::SharedCtor(
 
 TransportRouteScheduleException::~TransportRouteScheduleException() {
   // @@protoc_insertion_point(destructor:OsmAnd.OBF.TransportRouteScheduleException)
-  if (auto *arena = _internal_metadata_.DeleteReturnArena<::PROTOBUF_NAMESPACE_ID::UnknownFieldSet>()) {
+  if (auto *arena = _internal_metadata_.DeleteReturnArena<std::string>()) {
   (void)arena;
     return;
   }
@@ -12591,7 +11144,7 @@ void TransportRouteScheduleException::Clear() {
   _impl_.dayofyearrestriction_.Clear();
   _impl_.available_ = false;
   _impl_._has_bits_.Clear();
-  _internal_metadata_.Clear<::PROTOBUF_NAMESPACE_ID::UnknownFieldSet>();
+  _internal_metadata_.Clear<std::string>();
 }
 
 const char* TransportRouteScheduleException::_InternalParse(const char* ptr, ::_pbi::ParseContext* ctx) {
@@ -12717,7 +11270,7 @@ const char* TransportRouteScheduleException::_InternalParse(const char* ptr, ::_
     }
     ptr = UnknownFieldParse(
         tag,
-        _internal_metadata_.mutable_unknown_fields<::PROTOBUF_NAMESPACE_ID::UnknownFieldSet>(),
+        _internal_metadata_.mutable_unknown_fields<std::string>(),
         ptr, ctx);
     CHK_(ptr != nullptr);
   }  // while
@@ -12780,8 +11333,8 @@ uint8_t* TransportRouteScheduleException::_InternalSerialize(
   }
 
   if (PROTOBUF_PREDICT_FALSE(_internal_metadata_.have_unknown_fields())) {
-    target = ::_pbi::WireFormat::InternalSerializeUnknownFieldsToArray(
-        _internal_metadata_.unknown_fields<::PROTOBUF_NAMESPACE_ID::UnknownFieldSet>(::PROTOBUF_NAMESPACE_ID::UnknownFieldSet::default_instance), target, stream);
+    target = stream->WriteRaw(_internal_metadata_.unknown_fields<std::string>(::PROTOBUF_NAMESPACE_ID::internal::GetEmptyString).data(),
+        static_cast<int>(_internal_metadata_.unknown_fields<std::string>(::PROTOBUF_NAMESPACE_ID::internal::GetEmptyString).size()), target);
   }
   // @@protoc_insertion_point(serialize_to_array_end:OsmAnd.OBF.TransportRouteScheduleException)
   return target;
@@ -12855,19 +11408,22 @@ size_t TransportRouteScheduleException::ByteSizeLong() const {
     total_size += 1 + 1;
   }
 
-  return MaybeComputeUnknownFieldsSize(total_size, &_impl_._cached_size_);
+  if (PROTOBUF_PREDICT_FALSE(_internal_metadata_.have_unknown_fields())) {
+    total_size += _internal_metadata_.unknown_fields<std::string>(::PROTOBUF_NAMESPACE_ID::internal::GetEmptyString).size();
+  }
+  int cached_size = ::_pbi::ToCachedSize(total_size);
+  SetCachedSize(cached_size);
+  return total_size;
 }
 
-const ::PROTOBUF_NAMESPACE_ID::Message::ClassData TransportRouteScheduleException::_class_data_ = {
-    ::PROTOBUF_NAMESPACE_ID::Message::CopyWithSourceCheck,
-    TransportRouteScheduleException::MergeImpl
-};
-const ::PROTOBUF_NAMESPACE_ID::Message::ClassData*TransportRouteScheduleException::GetClassData() const { return &_class_data_; }
+void TransportRouteScheduleException::CheckTypeAndMergeFrom(
+    const ::PROTOBUF_NAMESPACE_ID::MessageLite& from) {
+  MergeFrom(*::_pbi::DownCast<const TransportRouteScheduleException*>(
+      &from));
+}
 
-
-void TransportRouteScheduleException::MergeImpl(::PROTOBUF_NAMESPACE_ID::Message& to_msg, const ::PROTOBUF_NAMESPACE_ID::Message& from_msg) {
-  auto* const _this = static_cast<TransportRouteScheduleException*>(&to_msg);
-  auto& from = static_cast<const TransportRouteScheduleException&>(from_msg);
+void TransportRouteScheduleException::MergeFrom(const TransportRouteScheduleException& from) {
+  TransportRouteScheduleException* const _this = this;
   // @@protoc_insertion_point(class_specific_merge_from_start:OsmAnd.OBF.TransportRouteScheduleException)
   GOOGLE_DCHECK_NE(&from, _this);
   uint32_t cached_has_bits = 0;
@@ -12882,7 +11438,7 @@ void TransportRouteScheduleException::MergeImpl(::PROTOBUF_NAMESPACE_ID::Message
   if (from._internal_has_available()) {
     _this->_internal_set_available(from._internal_available());
   }
-  _this->_internal_metadata_.MergeFrom<::PROTOBUF_NAMESPACE_ID::UnknownFieldSet>(from._internal_metadata_);
+  _this->_internal_metadata_.MergeFrom<std::string>(from._internal_metadata_);
 }
 
 void TransportRouteScheduleException::CopyFrom(const TransportRouteScheduleException& from) {
@@ -12909,11 +11465,10 @@ void TransportRouteScheduleException::InternalSwap(TransportRouteScheduleExcepti
   swap(_impl_.available_, other->_impl_.available_);
 }
 
-::PROTOBUF_NAMESPACE_ID::Metadata TransportRouteScheduleException::GetMetadata() const {
-  return ::_pbi::AssignDescriptors(
-      &descriptor_table_OBF_2eproto_getter, &descriptor_table_OBF_2eproto_once,
-      file_level_metadata_OBF_2eproto[25]);
+std::string TransportRouteScheduleException::GetTypeName() const {
+  return "OsmAnd.OBF.TransportRouteScheduleException";
 }
+
 
 // ===================================================================
 
@@ -12945,12 +11500,12 @@ class TransportRouteStop::_Internal {
 
 TransportRouteStop::TransportRouteStop(::PROTOBUF_NAMESPACE_ID::Arena* arena,
                          bool is_message_owned)
-  : ::PROTOBUF_NAMESPACE_ID::Message(arena, is_message_owned) {
+  : ::PROTOBUF_NAMESPACE_ID::MessageLite(arena, is_message_owned) {
   SharedCtor(arena, is_message_owned);
   // @@protoc_insertion_point(arena_constructor:OsmAnd.OBF.TransportRouteStop)
 }
 TransportRouteStop::TransportRouteStop(const TransportRouteStop& from)
-  : ::PROTOBUF_NAMESPACE_ID::Message() {
+  : ::PROTOBUF_NAMESPACE_ID::MessageLite() {
   TransportRouteStop* const _this = this; (void)_this;
   new (&_impl_) Impl_{
       decltype(_impl_._has_bits_){from._impl_._has_bits_}
@@ -12962,7 +11517,7 @@ TransportRouteStop::TransportRouteStop(const TransportRouteStop& from)
     , decltype(_impl_.name_en_){}
     , decltype(_impl_.traveltime_){}};
 
-  _internal_metadata_.MergeFrom<::PROTOBUF_NAMESPACE_ID::UnknownFieldSet>(from._internal_metadata_);
+  _internal_metadata_.MergeFrom<std::string>(from._internal_metadata_);
   ::memcpy(&_impl_.id_, &from._impl_.id_,
     static_cast<size_t>(reinterpret_cast<char*>(&_impl_.traveltime_) -
     reinterpret_cast<char*>(&_impl_.id_)) + sizeof(_impl_.traveltime_));
@@ -12987,7 +11542,7 @@ inline void TransportRouteStop::SharedCtor(
 
 TransportRouteStop::~TransportRouteStop() {
   // @@protoc_insertion_point(destructor:OsmAnd.OBF.TransportRouteStop)
-  if (auto *arena = _internal_metadata_.DeleteReturnArena<::PROTOBUF_NAMESPACE_ID::UnknownFieldSet>()) {
+  if (auto *arena = _internal_metadata_.DeleteReturnArena<std::string>()) {
   (void)arena;
     return;
   }
@@ -13015,7 +11570,7 @@ void TransportRouteStop::Clear() {
         reinterpret_cast<char*>(&_impl_.id_)) + sizeof(_impl_.traveltime_));
   }
   _impl_._has_bits_.Clear();
-  _internal_metadata_.Clear<::PROTOBUF_NAMESPACE_ID::UnknownFieldSet>();
+  _internal_metadata_.Clear<std::string>();
 }
 
 const char* TransportRouteStop::_InternalParse(const char* ptr, ::_pbi::ParseContext* ctx) {
@@ -13090,7 +11645,7 @@ const char* TransportRouteStop::_InternalParse(const char* ptr, ::_pbi::ParseCon
     }
     ptr = UnknownFieldParse(
         tag,
-        _internal_metadata_.mutable_unknown_fields<::PROTOBUF_NAMESPACE_ID::UnknownFieldSet>(),
+        _internal_metadata_.mutable_unknown_fields<std::string>(),
         ptr, ctx);
     CHK_(ptr != nullptr);
   }  // while
@@ -13147,8 +11702,8 @@ uint8_t* TransportRouteStop::_InternalSerialize(
   }
 
   if (PROTOBUF_PREDICT_FALSE(_internal_metadata_.have_unknown_fields())) {
-    target = ::_pbi::WireFormat::InternalSerializeUnknownFieldsToArray(
-        _internal_metadata_.unknown_fields<::PROTOBUF_NAMESPACE_ID::UnknownFieldSet>(::PROTOBUF_NAMESPACE_ID::UnknownFieldSet::default_instance), target, stream);
+    target = stream->WriteRaw(_internal_metadata_.unknown_fields<std::string>(::PROTOBUF_NAMESPACE_ID::internal::GetEmptyString).data(),
+        static_cast<int>(_internal_metadata_.unknown_fields<std::string>(::PROTOBUF_NAMESPACE_ID::internal::GetEmptyString).size()), target);
   }
   // @@protoc_insertion_point(serialize_to_array_end:OsmAnd.OBF.TransportRouteStop)
   return target;
@@ -13217,19 +11772,22 @@ size_t TransportRouteStop::ByteSizeLong() const {
     }
 
   }
-  return MaybeComputeUnknownFieldsSize(total_size, &_impl_._cached_size_);
+  if (PROTOBUF_PREDICT_FALSE(_internal_metadata_.have_unknown_fields())) {
+    total_size += _internal_metadata_.unknown_fields<std::string>(::PROTOBUF_NAMESPACE_ID::internal::GetEmptyString).size();
+  }
+  int cached_size = ::_pbi::ToCachedSize(total_size);
+  SetCachedSize(cached_size);
+  return total_size;
 }
 
-const ::PROTOBUF_NAMESPACE_ID::Message::ClassData TransportRouteStop::_class_data_ = {
-    ::PROTOBUF_NAMESPACE_ID::Message::CopyWithSourceCheck,
-    TransportRouteStop::MergeImpl
-};
-const ::PROTOBUF_NAMESPACE_ID::Message::ClassData*TransportRouteStop::GetClassData() const { return &_class_data_; }
+void TransportRouteStop::CheckTypeAndMergeFrom(
+    const ::PROTOBUF_NAMESPACE_ID::MessageLite& from) {
+  MergeFrom(*::_pbi::DownCast<const TransportRouteStop*>(
+      &from));
+}
 
-
-void TransportRouteStop::MergeImpl(::PROTOBUF_NAMESPACE_ID::Message& to_msg, const ::PROTOBUF_NAMESPACE_ID::Message& from_msg) {
-  auto* const _this = static_cast<TransportRouteStop*>(&to_msg);
-  auto& from = static_cast<const TransportRouteStop&>(from_msg);
+void TransportRouteStop::MergeFrom(const TransportRouteStop& from) {
+  TransportRouteStop* const _this = this;
   // @@protoc_insertion_point(class_specific_merge_from_start:OsmAnd.OBF.TransportRouteStop)
   GOOGLE_DCHECK_NE(&from, _this);
   uint32_t cached_has_bits = 0;
@@ -13257,7 +11815,7 @@ void TransportRouteStop::MergeImpl(::PROTOBUF_NAMESPACE_ID::Message& to_msg, con
     }
     _this->_impl_._has_bits_[0] |= cached_has_bits;
   }
-  _this->_internal_metadata_.MergeFrom<::PROTOBUF_NAMESPACE_ID::UnknownFieldSet>(from._internal_metadata_);
+  _this->_internal_metadata_.MergeFrom<std::string>(from._internal_metadata_);
 }
 
 void TransportRouteStop::CopyFrom(const TransportRouteStop& from) {
@@ -13284,11 +11842,10 @@ void TransportRouteStop::InternalSwap(TransportRouteStop* other) {
           reinterpret_cast<char*>(&other->_impl_.id_));
 }
 
-::PROTOBUF_NAMESPACE_ID::Metadata TransportRouteStop::GetMetadata() const {
-  return ::_pbi::AssignDescriptors(
-      &descriptor_table_OBF_2eproto_getter, &descriptor_table_OBF_2eproto_once,
-      file_level_metadata_OBF_2eproto[26]);
+std::string TransportRouteStop::GetTypeName() const {
+  return "OsmAnd.OBF.TransportRouteStop";
 }
+
 
 // ===================================================================
 
@@ -13320,12 +11877,12 @@ class TransportStop::_Internal {
 
 TransportStop::TransportStop(::PROTOBUF_NAMESPACE_ID::Arena* arena,
                          bool is_message_owned)
-  : ::PROTOBUF_NAMESPACE_ID::Message(arena, is_message_owned) {
+  : ::PROTOBUF_NAMESPACE_ID::MessageLite(arena, is_message_owned) {
   SharedCtor(arena, is_message_owned);
   // @@protoc_insertion_point(arena_constructor:OsmAnd.OBF.TransportStop)
 }
 TransportStop::TransportStop(const TransportStop& from)
-  : ::PROTOBUF_NAMESPACE_ID::Message() {
+  : ::PROTOBUF_NAMESPACE_ID::MessageLite() {
   TransportStop* const _this = this; (void)_this;
   new (&_impl_) Impl_{
       decltype(_impl_._has_bits_){from._impl_._has_bits_}
@@ -13341,7 +11898,7 @@ TransportStop::TransportStop(const TransportStop& from)
     , decltype(_impl_.name_){}
     , decltype(_impl_.name_en_){}};
 
-  _internal_metadata_.MergeFrom<::PROTOBUF_NAMESPACE_ID::UnknownFieldSet>(from._internal_metadata_);
+  _internal_metadata_.MergeFrom<std::string>(from._internal_metadata_);
   _impl_.additionalnamepairs_.InitDefault();
   #ifdef PROTOBUF_FORCE_COPY_DEFAULT_STRING
     _impl_.additionalnamepairs_.Set("", GetArenaForAllocation());
@@ -13382,7 +11939,7 @@ inline void TransportStop::SharedCtor(
 
 TransportStop::~TransportStop() {
   // @@protoc_insertion_point(destructor:OsmAnd.OBF.TransportStop)
-  if (auto *arena = _internal_metadata_.DeleteReturnArena<::PROTOBUF_NAMESPACE_ID::UnknownFieldSet>()) {
+  if (auto *arena = _internal_metadata_.DeleteReturnArena<std::string>()) {
   (void)arena;
     return;
   }
@@ -13422,7 +11979,7 @@ void TransportStop::Clear() {
         reinterpret_cast<char*>(&_impl_.dx_)) + sizeof(_impl_.name_en_));
   }
   _impl_._has_bits_.Clear();
-  _internal_metadata_.Clear<::PROTOBUF_NAMESPACE_ID::UnknownFieldSet>();
+  _internal_metadata_.Clear<std::string>();
 }
 
 const char* TransportStop::_InternalParse(const char* ptr, ::_pbi::ParseContext* ctx) {
@@ -13558,7 +12115,7 @@ const char* TransportStop::_InternalParse(const char* ptr, ::_pbi::ParseContext*
     }
     ptr = UnknownFieldParse(
         tag,
-        _internal_metadata_.mutable_unknown_fields<::PROTOBUF_NAMESPACE_ID::UnknownFieldSet>(),
+        _internal_metadata_.mutable_unknown_fields<std::string>(),
         ptr, ctx);
     CHK_(ptr != nullptr);
   }  // while
@@ -13641,8 +12198,8 @@ uint8_t* TransportStop::_InternalSerialize(
   }
 
   if (PROTOBUF_PREDICT_FALSE(_internal_metadata_.have_unknown_fields())) {
-    target = ::_pbi::WireFormat::InternalSerializeUnknownFieldsToArray(
-        _internal_metadata_.unknown_fields<::PROTOBUF_NAMESPACE_ID::UnknownFieldSet>(::PROTOBUF_NAMESPACE_ID::UnknownFieldSet::default_instance), target, stream);
+    target = stream->WriteRaw(_internal_metadata_.unknown_fields<std::string>(::PROTOBUF_NAMESPACE_ID::internal::GetEmptyString).data(),
+        static_cast<int>(_internal_metadata_.unknown_fields<std::string>(::PROTOBUF_NAMESPACE_ID::internal::GetEmptyString).size()), target);
   }
   // @@protoc_insertion_point(serialize_to_array_end:OsmAnd.OBF.TransportStop)
   return target;
@@ -13745,19 +12302,22 @@ size_t TransportStop::ByteSizeLong() const {
     total_size += ::_pbi::WireFormatLite::UInt32SizePlusOne(this->_internal_name_en());
   }
 
-  return MaybeComputeUnknownFieldsSize(total_size, &_impl_._cached_size_);
+  if (PROTOBUF_PREDICT_FALSE(_internal_metadata_.have_unknown_fields())) {
+    total_size += _internal_metadata_.unknown_fields<std::string>(::PROTOBUF_NAMESPACE_ID::internal::GetEmptyString).size();
+  }
+  int cached_size = ::_pbi::ToCachedSize(total_size);
+  SetCachedSize(cached_size);
+  return total_size;
 }
 
-const ::PROTOBUF_NAMESPACE_ID::Message::ClassData TransportStop::_class_data_ = {
-    ::PROTOBUF_NAMESPACE_ID::Message::CopyWithSourceCheck,
-    TransportStop::MergeImpl
-};
-const ::PROTOBUF_NAMESPACE_ID::Message::ClassData*TransportStop::GetClassData() const { return &_class_data_; }
+void TransportStop::CheckTypeAndMergeFrom(
+    const ::PROTOBUF_NAMESPACE_ID::MessageLite& from) {
+  MergeFrom(*::_pbi::DownCast<const TransportStop*>(
+      &from));
+}
 
-
-void TransportStop::MergeImpl(::PROTOBUF_NAMESPACE_ID::Message& to_msg, const ::PROTOBUF_NAMESPACE_ID::Message& from_msg) {
-  auto* const _this = static_cast<TransportStop*>(&to_msg);
-  auto& from = static_cast<const TransportStop&>(from_msg);
+void TransportStop::MergeFrom(const TransportStop& from) {
+  TransportStop* const _this = this;
   // @@protoc_insertion_point(class_specific_merge_from_start:OsmAnd.OBF.TransportStop)
   GOOGLE_DCHECK_NE(&from, _this);
   uint32_t cached_has_bits = 0;
@@ -13789,7 +12349,7 @@ void TransportStop::MergeImpl(::PROTOBUF_NAMESPACE_ID::Message& to_msg, const ::
     }
     _this->_impl_._has_bits_[0] |= cached_has_bits;
   }
-  _this->_internal_metadata_.MergeFrom<::PROTOBUF_NAMESPACE_ID::UnknownFieldSet>(from._internal_metadata_);
+  _this->_internal_metadata_.MergeFrom<std::string>(from._internal_metadata_);
 }
 
 void TransportStop::CopyFrom(const TransportStop& from) {
@@ -13828,11 +12388,10 @@ void TransportStop::InternalSwap(TransportStop* other) {
           reinterpret_cast<char*>(&other->_impl_.dx_));
 }
 
-::PROTOBUF_NAMESPACE_ID::Metadata TransportStop::GetMetadata() const {
-  return ::_pbi::AssignDescriptors(
-      &descriptor_table_OBF_2eproto_getter, &descriptor_table_OBF_2eproto_once,
-      file_level_metadata_OBF_2eproto[27]);
+std::string TransportStop::GetTypeName() const {
+  return "OsmAnd.OBF.TransportStop";
 }
+
 
 // ===================================================================
 
@@ -13855,12 +12414,12 @@ class TransportStopExit::_Internal {
 
 TransportStopExit::TransportStopExit(::PROTOBUF_NAMESPACE_ID::Arena* arena,
                          bool is_message_owned)
-  : ::PROTOBUF_NAMESPACE_ID::Message(arena, is_message_owned) {
+  : ::PROTOBUF_NAMESPACE_ID::MessageLite(arena, is_message_owned) {
   SharedCtor(arena, is_message_owned);
   // @@protoc_insertion_point(arena_constructor:OsmAnd.OBF.TransportStopExit)
 }
 TransportStopExit::TransportStopExit(const TransportStopExit& from)
-  : ::PROTOBUF_NAMESPACE_ID::Message() {
+  : ::PROTOBUF_NAMESPACE_ID::MessageLite() {
   TransportStopExit* const _this = this; (void)_this;
   new (&_impl_) Impl_{
       decltype(_impl_._has_bits_){from._impl_._has_bits_}
@@ -13869,7 +12428,7 @@ TransportStopExit::TransportStopExit(const TransportStopExit& from)
     , decltype(_impl_.dy_){}
     , decltype(_impl_.ref_){}};
 
-  _internal_metadata_.MergeFrom<::PROTOBUF_NAMESPACE_ID::UnknownFieldSet>(from._internal_metadata_);
+  _internal_metadata_.MergeFrom<std::string>(from._internal_metadata_);
   ::memcpy(&_impl_.dx_, &from._impl_.dx_,
     static_cast<size_t>(reinterpret_cast<char*>(&_impl_.ref_) -
     reinterpret_cast<char*>(&_impl_.dx_)) + sizeof(_impl_.ref_));
@@ -13891,7 +12450,7 @@ inline void TransportStopExit::SharedCtor(
 
 TransportStopExit::~TransportStopExit() {
   // @@protoc_insertion_point(destructor:OsmAnd.OBF.TransportStopExit)
-  if (auto *arena = _internal_metadata_.DeleteReturnArena<::PROTOBUF_NAMESPACE_ID::UnknownFieldSet>()) {
+  if (auto *arena = _internal_metadata_.DeleteReturnArena<std::string>()) {
   (void)arena;
     return;
   }
@@ -13919,7 +12478,7 @@ void TransportStopExit::Clear() {
         reinterpret_cast<char*>(&_impl_.dx_)) + sizeof(_impl_.ref_));
   }
   _impl_._has_bits_.Clear();
-  _internal_metadata_.Clear<::PROTOBUF_NAMESPACE_ID::UnknownFieldSet>();
+  _internal_metadata_.Clear<std::string>();
 }
 
 const char* TransportStopExit::_InternalParse(const char* ptr, ::_pbi::ParseContext* ctx) {
@@ -13967,7 +12526,7 @@ const char* TransportStopExit::_InternalParse(const char* ptr, ::_pbi::ParseCont
     }
     ptr = UnknownFieldParse(
         tag,
-        _internal_metadata_.mutable_unknown_fields<::PROTOBUF_NAMESPACE_ID::UnknownFieldSet>(),
+        _internal_metadata_.mutable_unknown_fields<std::string>(),
         ptr, ctx);
     CHK_(ptr != nullptr);
   }  // while
@@ -14006,8 +12565,8 @@ uint8_t* TransportStopExit::_InternalSerialize(
   }
 
   if (PROTOBUF_PREDICT_FALSE(_internal_metadata_.have_unknown_fields())) {
-    target = ::_pbi::WireFormat::InternalSerializeUnknownFieldsToArray(
-        _internal_metadata_.unknown_fields<::PROTOBUF_NAMESPACE_ID::UnknownFieldSet>(::PROTOBUF_NAMESPACE_ID::UnknownFieldSet::default_instance), target, stream);
+    target = stream->WriteRaw(_internal_metadata_.unknown_fields<std::string>(::PROTOBUF_NAMESPACE_ID::internal::GetEmptyString).data(),
+        static_cast<int>(_internal_metadata_.unknown_fields<std::string>(::PROTOBUF_NAMESPACE_ID::internal::GetEmptyString).size()), target);
   }
   // @@protoc_insertion_point(serialize_to_array_end:OsmAnd.OBF.TransportStopExit)
   return target;
@@ -14055,19 +12614,22 @@ size_t TransportStopExit::ByteSizeLong() const {
   // Prevent compiler warnings about cached_has_bits being unused
   (void) cached_has_bits;
 
-  return MaybeComputeUnknownFieldsSize(total_size, &_impl_._cached_size_);
+  if (PROTOBUF_PREDICT_FALSE(_internal_metadata_.have_unknown_fields())) {
+    total_size += _internal_metadata_.unknown_fields<std::string>(::PROTOBUF_NAMESPACE_ID::internal::GetEmptyString).size();
+  }
+  int cached_size = ::_pbi::ToCachedSize(total_size);
+  SetCachedSize(cached_size);
+  return total_size;
 }
 
-const ::PROTOBUF_NAMESPACE_ID::Message::ClassData TransportStopExit::_class_data_ = {
-    ::PROTOBUF_NAMESPACE_ID::Message::CopyWithSourceCheck,
-    TransportStopExit::MergeImpl
-};
-const ::PROTOBUF_NAMESPACE_ID::Message::ClassData*TransportStopExit::GetClassData() const { return &_class_data_; }
+void TransportStopExit::CheckTypeAndMergeFrom(
+    const ::PROTOBUF_NAMESPACE_ID::MessageLite& from) {
+  MergeFrom(*::_pbi::DownCast<const TransportStopExit*>(
+      &from));
+}
 
-
-void TransportStopExit::MergeImpl(::PROTOBUF_NAMESPACE_ID::Message& to_msg, const ::PROTOBUF_NAMESPACE_ID::Message& from_msg) {
-  auto* const _this = static_cast<TransportStopExit*>(&to_msg);
-  auto& from = static_cast<const TransportStopExit&>(from_msg);
+void TransportStopExit::MergeFrom(const TransportStopExit& from) {
+  TransportStopExit* const _this = this;
   // @@protoc_insertion_point(class_specific_merge_from_start:OsmAnd.OBF.TransportStopExit)
   GOOGLE_DCHECK_NE(&from, _this);
   uint32_t cached_has_bits = 0;
@@ -14086,7 +12648,7 @@ void TransportStopExit::MergeImpl(::PROTOBUF_NAMESPACE_ID::Message& to_msg, cons
     }
     _this->_impl_._has_bits_[0] |= cached_has_bits;
   }
-  _this->_internal_metadata_.MergeFrom<::PROTOBUF_NAMESPACE_ID::UnknownFieldSet>(from._internal_metadata_);
+  _this->_internal_metadata_.MergeFrom<std::string>(from._internal_metadata_);
 }
 
 void TransportStopExit::CopyFrom(const TransportStopExit& from) {
@@ -14113,11 +12675,10 @@ void TransportStopExit::InternalSwap(TransportStopExit* other) {
           reinterpret_cast<char*>(&other->_impl_.dx_));
 }
 
-::PROTOBUF_NAMESPACE_ID::Metadata TransportStopExit::GetMetadata() const {
-  return ::_pbi::AssignDescriptors(
-      &descriptor_table_OBF_2eproto_getter, &descriptor_table_OBF_2eproto_once,
-      file_level_metadata_OBF_2eproto[28]);
+std::string TransportStopExit::GetTypeName() const {
+  return "OsmAnd.OBF.TransportStopExit";
 }
+
 
 // ===================================================================
 
@@ -14146,12 +12707,12 @@ class TransportStopsTree::_Internal {
 
 TransportStopsTree::TransportStopsTree(::PROTOBUF_NAMESPACE_ID::Arena* arena,
                          bool is_message_owned)
-  : ::PROTOBUF_NAMESPACE_ID::Message(arena, is_message_owned) {
+  : ::PROTOBUF_NAMESPACE_ID::MessageLite(arena, is_message_owned) {
   SharedCtor(arena, is_message_owned);
   // @@protoc_insertion_point(arena_constructor:OsmAnd.OBF.TransportStopsTree)
 }
 TransportStopsTree::TransportStopsTree(const TransportStopsTree& from)
-  : ::PROTOBUF_NAMESPACE_ID::Message() {
+  : ::PROTOBUF_NAMESPACE_ID::MessageLite() {
   TransportStopsTree* const _this = this; (void)_this;
   new (&_impl_) Impl_{
       decltype(_impl_._has_bits_){from._impl_._has_bits_}
@@ -14164,7 +12725,7 @@ TransportStopsTree::TransportStopsTree(const TransportStopsTree& from)
     , decltype(_impl_.bottom_){}
     , decltype(_impl_.baseid_){}};
 
-  _internal_metadata_.MergeFrom<::PROTOBUF_NAMESPACE_ID::UnknownFieldSet>(from._internal_metadata_);
+  _internal_metadata_.MergeFrom<std::string>(from._internal_metadata_);
   ::memcpy(&_impl_.left_, &from._impl_.left_,
     static_cast<size_t>(reinterpret_cast<char*>(&_impl_.baseid_) -
     reinterpret_cast<char*>(&_impl_.left_)) + sizeof(_impl_.baseid_));
@@ -14190,7 +12751,7 @@ inline void TransportStopsTree::SharedCtor(
 
 TransportStopsTree::~TransportStopsTree() {
   // @@protoc_insertion_point(destructor:OsmAnd.OBF.TransportStopsTree)
-  if (auto *arena = _internal_metadata_.DeleteReturnArena<::PROTOBUF_NAMESPACE_ID::UnknownFieldSet>()) {
+  if (auto *arena = _internal_metadata_.DeleteReturnArena<std::string>()) {
   (void)arena;
     return;
   }
@@ -14222,7 +12783,7 @@ void TransportStopsTree::Clear() {
         reinterpret_cast<char*>(&_impl_.left_)) + sizeof(_impl_.baseid_));
   }
   _impl_._has_bits_.Clear();
-  _internal_metadata_.Clear<::PROTOBUF_NAMESPACE_ID::UnknownFieldSet>();
+  _internal_metadata_.Clear<std::string>();
 }
 
 const char* TransportStopsTree::_InternalParse(const char* ptr, ::_pbi::ParseContext* ctx) {
@@ -14314,7 +12875,7 @@ const char* TransportStopsTree::_InternalParse(const char* ptr, ::_pbi::ParseCon
     }
     ptr = UnknownFieldParse(
         tag,
-        _internal_metadata_.mutable_unknown_fields<::PROTOBUF_NAMESPACE_ID::UnknownFieldSet>(),
+        _internal_metadata_.mutable_unknown_fields<std::string>(),
         ptr, ctx);
     CHK_(ptr != nullptr);
   }  // while
@@ -14381,8 +12942,8 @@ uint8_t* TransportStopsTree::_InternalSerialize(
   }
 
   if (PROTOBUF_PREDICT_FALSE(_internal_metadata_.have_unknown_fields())) {
-    target = ::_pbi::WireFormat::InternalSerializeUnknownFieldsToArray(
-        _internal_metadata_.unknown_fields<::PROTOBUF_NAMESPACE_ID::UnknownFieldSet>(::PROTOBUF_NAMESPACE_ID::UnknownFieldSet::default_instance), target, stream);
+    target = stream->WriteRaw(_internal_metadata_.unknown_fields<std::string>(::PROTOBUF_NAMESPACE_ID::internal::GetEmptyString).data(),
+        static_cast<int>(_internal_metadata_.unknown_fields<std::string>(::PROTOBUF_NAMESPACE_ID::internal::GetEmptyString).size()), target);
   }
   // @@protoc_insertion_point(serialize_to_array_end:OsmAnd.OBF.TransportStopsTree)
   return target;
@@ -14460,19 +13021,22 @@ size_t TransportStopsTree::ByteSizeLong() const {
         this->_internal_baseid());
   }
 
-  return MaybeComputeUnknownFieldsSize(total_size, &_impl_._cached_size_);
+  if (PROTOBUF_PREDICT_FALSE(_internal_metadata_.have_unknown_fields())) {
+    total_size += _internal_metadata_.unknown_fields<std::string>(::PROTOBUF_NAMESPACE_ID::internal::GetEmptyString).size();
+  }
+  int cached_size = ::_pbi::ToCachedSize(total_size);
+  SetCachedSize(cached_size);
+  return total_size;
 }
 
-const ::PROTOBUF_NAMESPACE_ID::Message::ClassData TransportStopsTree::_class_data_ = {
-    ::PROTOBUF_NAMESPACE_ID::Message::CopyWithSourceCheck,
-    TransportStopsTree::MergeImpl
-};
-const ::PROTOBUF_NAMESPACE_ID::Message::ClassData*TransportStopsTree::GetClassData() const { return &_class_data_; }
+void TransportStopsTree::CheckTypeAndMergeFrom(
+    const ::PROTOBUF_NAMESPACE_ID::MessageLite& from) {
+  MergeFrom(*::_pbi::DownCast<const TransportStopsTree*>(
+      &from));
+}
 
-
-void TransportStopsTree::MergeImpl(::PROTOBUF_NAMESPACE_ID::Message& to_msg, const ::PROTOBUF_NAMESPACE_ID::Message& from_msg) {
-  auto* const _this = static_cast<TransportStopsTree*>(&to_msg);
-  auto& from = static_cast<const TransportStopsTree&>(from_msg);
+void TransportStopsTree::MergeFrom(const TransportStopsTree& from) {
+  TransportStopsTree* const _this = this;
   // @@protoc_insertion_point(class_specific_merge_from_start:OsmAnd.OBF.TransportStopsTree)
   GOOGLE_DCHECK_NE(&from, _this);
   uint32_t cached_has_bits = 0;
@@ -14499,7 +13063,7 @@ void TransportStopsTree::MergeImpl(::PROTOBUF_NAMESPACE_ID::Message& to_msg, con
     }
     _this->_impl_._has_bits_[0] |= cached_has_bits;
   }
-  _this->_internal_metadata_.MergeFrom<::PROTOBUF_NAMESPACE_ID::UnknownFieldSet>(from._internal_metadata_);
+  _this->_internal_metadata_.MergeFrom<std::string>(from._internal_metadata_);
 }
 
 void TransportStopsTree::CopyFrom(const TransportStopsTree& from) {
@@ -14532,11 +13096,10 @@ void TransportStopsTree::InternalSwap(TransportStopsTree* other) {
           reinterpret_cast<char*>(&other->_impl_.left_));
 }
 
-::PROTOBUF_NAMESPACE_ID::Metadata TransportStopsTree::GetMetadata() const {
-  return ::_pbi::AssignDescriptors(
-      &descriptor_table_OBF_2eproto_getter, &descriptor_table_OBF_2eproto_once,
-      file_level_metadata_OBF_2eproto[29]);
+std::string TransportStopsTree::GetTypeName() const {
+  return "OsmAnd.OBF.TransportStopsTree";
 }
+
 
 // ===================================================================
 
@@ -14585,12 +13148,12 @@ OsmAndTransportIndex::_Internal::stringtable(const OsmAndTransportIndex* msg) {
 }
 OsmAndTransportIndex::OsmAndTransportIndex(::PROTOBUF_NAMESPACE_ID::Arena* arena,
                          bool is_message_owned)
-  : ::PROTOBUF_NAMESPACE_ID::Message(arena, is_message_owned) {
+  : ::PROTOBUF_NAMESPACE_ID::MessageLite(arena, is_message_owned) {
   SharedCtor(arena, is_message_owned);
   // @@protoc_insertion_point(arena_constructor:OsmAnd.OBF.OsmAndTransportIndex)
 }
 OsmAndTransportIndex::OsmAndTransportIndex(const OsmAndTransportIndex& from)
-  : ::PROTOBUF_NAMESPACE_ID::Message() {
+  : ::PROTOBUF_NAMESPACE_ID::MessageLite() {
   OsmAndTransportIndex* const _this = this; (void)_this;
   new (&_impl_) Impl_{
       decltype(_impl_._has_bits_){from._impl_._has_bits_}
@@ -14601,7 +13164,7 @@ OsmAndTransportIndex::OsmAndTransportIndex(const OsmAndTransportIndex& from)
     , decltype(_impl_.incompleteroutes_){nullptr}
     , decltype(_impl_.stringtable_){nullptr}};
 
-  _internal_metadata_.MergeFrom<::PROTOBUF_NAMESPACE_ID::UnknownFieldSet>(from._internal_metadata_);
+  _internal_metadata_.MergeFrom<std::string>(from._internal_metadata_);
   _impl_.name_.InitDefault();
   #ifdef PROTOBUF_FORCE_COPY_DEFAULT_STRING
     _impl_.name_.Set("", GetArenaForAllocation());
@@ -14646,7 +13209,7 @@ inline void OsmAndTransportIndex::SharedCtor(
 
 OsmAndTransportIndex::~OsmAndTransportIndex() {
   // @@protoc_insertion_point(destructor:OsmAnd.OBF.OsmAndTransportIndex)
-  if (auto *arena = _internal_metadata_.DeleteReturnArena<::PROTOBUF_NAMESPACE_ID::UnknownFieldSet>()) {
+  if (auto *arena = _internal_metadata_.DeleteReturnArena<std::string>()) {
   (void)arena;
     return;
   }
@@ -14695,7 +13258,7 @@ void OsmAndTransportIndex::Clear() {
     }
   }
   _impl_._has_bits_.Clear();
-  _internal_metadata_.Clear<::PROTOBUF_NAMESPACE_ID::UnknownFieldSet>();
+  _internal_metadata_.Clear<std::string>();
 }
 
 const char* OsmAndTransportIndex::_InternalParse(const char* ptr, ::_pbi::ParseContext* ctx) {
@@ -14711,9 +13274,6 @@ const char* OsmAndTransportIndex::_InternalParse(const char* ptr, ::_pbi::ParseC
           auto str = _internal_mutable_name();
           ptr = ::_pbi::InlineGreedyStringParser(str, ptr, ctx);
           CHK_(ptr);
-          #ifndef NDEBUG
-          ::_pbi::VerifyUTF8(str, "OsmAnd.OBF.OsmAndTransportIndex.name");
-          #endif  // !NDEBUG
         } else
           goto handle_unusual;
         continue;
@@ -14760,7 +13320,7 @@ const char* OsmAndTransportIndex::_InternalParse(const char* ptr, ::_pbi::ParseC
     }
     ptr = UnknownFieldParse(
         tag,
-        _internal_metadata_.mutable_unknown_fields<::PROTOBUF_NAMESPACE_ID::UnknownFieldSet>(),
+        _internal_metadata_.mutable_unknown_fields<std::string>(),
         ptr, ctx);
     CHK_(ptr != nullptr);
   }  // while
@@ -14782,10 +13342,6 @@ uint8_t* OsmAndTransportIndex::_InternalSerialize(
   cached_has_bits = _impl_._has_bits_[0];
   // optional string name = 1;
   if (cached_has_bits & 0x00000001u) {
-    ::PROTOBUF_NAMESPACE_ID::internal::WireFormat::VerifyUTF8StringNamedField(
-      this->_internal_name().data(), static_cast<int>(this->_internal_name().length()),
-      ::PROTOBUF_NAMESPACE_ID::internal::WireFormat::SERIALIZE,
-      "OsmAnd.OBF.OsmAndTransportIndex.name");
     target = stream->WriteStringMaybeAliased(
         1, this->_internal_name(), target);
   }
@@ -14819,8 +13375,8 @@ uint8_t* OsmAndTransportIndex::_InternalSerialize(
   }
 
   if (PROTOBUF_PREDICT_FALSE(_internal_metadata_.have_unknown_fields())) {
-    target = ::_pbi::WireFormat::InternalSerializeUnknownFieldsToArray(
-        _internal_metadata_.unknown_fields<::PROTOBUF_NAMESPACE_ID::UnknownFieldSet>(::PROTOBUF_NAMESPACE_ID::UnknownFieldSet::default_instance), target, stream);
+    target = stream->WriteRaw(_internal_metadata_.unknown_fields<std::string>(::PROTOBUF_NAMESPACE_ID::internal::GetEmptyString).data(),
+        static_cast<int>(_internal_metadata_.unknown_fields<std::string>(::PROTOBUF_NAMESPACE_ID::internal::GetEmptyString).size()), target);
   }
   // @@protoc_insertion_point(serialize_to_array_end:OsmAnd.OBF.OsmAndTransportIndex)
   return target;
@@ -14871,19 +13427,22 @@ size_t OsmAndTransportIndex::ByteSizeLong() const {
     }
 
   }
-  return MaybeComputeUnknownFieldsSize(total_size, &_impl_._cached_size_);
+  if (PROTOBUF_PREDICT_FALSE(_internal_metadata_.have_unknown_fields())) {
+    total_size += _internal_metadata_.unknown_fields<std::string>(::PROTOBUF_NAMESPACE_ID::internal::GetEmptyString).size();
+  }
+  int cached_size = ::_pbi::ToCachedSize(total_size);
+  SetCachedSize(cached_size);
+  return total_size;
 }
 
-const ::PROTOBUF_NAMESPACE_ID::Message::ClassData OsmAndTransportIndex::_class_data_ = {
-    ::PROTOBUF_NAMESPACE_ID::Message::CopyWithSourceCheck,
-    OsmAndTransportIndex::MergeImpl
-};
-const ::PROTOBUF_NAMESPACE_ID::Message::ClassData*OsmAndTransportIndex::GetClassData() const { return &_class_data_; }
+void OsmAndTransportIndex::CheckTypeAndMergeFrom(
+    const ::PROTOBUF_NAMESPACE_ID::MessageLite& from) {
+  MergeFrom(*::_pbi::DownCast<const OsmAndTransportIndex*>(
+      &from));
+}
 
-
-void OsmAndTransportIndex::MergeImpl(::PROTOBUF_NAMESPACE_ID::Message& to_msg, const ::PROTOBUF_NAMESPACE_ID::Message& from_msg) {
-  auto* const _this = static_cast<OsmAndTransportIndex*>(&to_msg);
-  auto& from = static_cast<const OsmAndTransportIndex&>(from_msg);
+void OsmAndTransportIndex::MergeFrom(const OsmAndTransportIndex& from) {
+  OsmAndTransportIndex* const _this = this;
   // @@protoc_insertion_point(class_specific_merge_from_start:OsmAnd.OBF.OsmAndTransportIndex)
   GOOGLE_DCHECK_NE(&from, _this);
   uint32_t cached_has_bits = 0;
@@ -14911,7 +13470,7 @@ void OsmAndTransportIndex::MergeImpl(::PROTOBUF_NAMESPACE_ID::Message& to_msg, c
           from._internal_stringtable());
     }
   }
-  _this->_internal_metadata_.MergeFrom<::PROTOBUF_NAMESPACE_ID::UnknownFieldSet>(from._internal_metadata_);
+  _this->_internal_metadata_.MergeFrom<std::string>(from._internal_metadata_);
 }
 
 void OsmAndTransportIndex::CopyFrom(const OsmAndTransportIndex& from) {
@@ -14953,11 +13512,10 @@ void OsmAndTransportIndex::InternalSwap(OsmAndTransportIndex* other) {
           reinterpret_cast<char*>(&other->_impl_.routes_));
 }
 
-::PROTOBUF_NAMESPACE_ID::Metadata OsmAndTransportIndex::GetMetadata() const {
-  return ::_pbi::AssignDescriptors(
-      &descriptor_table_OBF_2eproto_getter, &descriptor_table_OBF_2eproto_once,
-      file_level_metadata_OBF_2eproto[30]);
+std::string OsmAndTransportIndex::GetTypeName() const {
+  return "OsmAnd.OBF.OsmAndTransportIndex";
 }
+
 
 // ===================================================================
 
@@ -14998,12 +13556,12 @@ OsmAndPoiIndex::_Internal::subtypestable(const OsmAndPoiIndex* msg) {
 }
 OsmAndPoiIndex::OsmAndPoiIndex(::PROTOBUF_NAMESPACE_ID::Arena* arena,
                          bool is_message_owned)
-  : ::PROTOBUF_NAMESPACE_ID::Message(arena, is_message_owned) {
+  : ::PROTOBUF_NAMESPACE_ID::MessageLite(arena, is_message_owned) {
   SharedCtor(arena, is_message_owned);
   // @@protoc_insertion_point(arena_constructor:OsmAnd.OBF.OsmAndPoiIndex)
 }
 OsmAndPoiIndex::OsmAndPoiIndex(const OsmAndPoiIndex& from)
-  : ::PROTOBUF_NAMESPACE_ID::Message() {
+  : ::PROTOBUF_NAMESPACE_ID::MessageLite() {
   OsmAndPoiIndex* const _this = this; (void)_this;
   new (&_impl_) Impl_{
       decltype(_impl_._has_bits_){from._impl_._has_bits_}
@@ -15016,7 +13574,7 @@ OsmAndPoiIndex::OsmAndPoiIndex(const OsmAndPoiIndex& from)
     , decltype(_impl_.nameindex_){nullptr}
     , decltype(_impl_.subtypestable_){nullptr}};
 
-  _internal_metadata_.MergeFrom<::PROTOBUF_NAMESPACE_ID::UnknownFieldSet>(from._internal_metadata_);
+  _internal_metadata_.MergeFrom<std::string>(from._internal_metadata_);
   _impl_.name_.InitDefault();
   #ifdef PROTOBUF_FORCE_COPY_DEFAULT_STRING
     _impl_.name_.Set("", GetArenaForAllocation());
@@ -15060,7 +13618,7 @@ inline void OsmAndPoiIndex::SharedCtor(
 
 OsmAndPoiIndex::~OsmAndPoiIndex() {
   // @@protoc_insertion_point(destructor:OsmAnd.OBF.OsmAndPoiIndex)
-  if (auto *arena = _internal_metadata_.DeleteReturnArena<::PROTOBUF_NAMESPACE_ID::UnknownFieldSet>()) {
+  if (auto *arena = _internal_metadata_.DeleteReturnArena<std::string>()) {
   (void)arena;
     return;
   }
@@ -15110,7 +13668,7 @@ void OsmAndPoiIndex::Clear() {
     }
   }
   _impl_._has_bits_.Clear();
-  _internal_metadata_.Clear<::PROTOBUF_NAMESPACE_ID::UnknownFieldSet>();
+  _internal_metadata_.Clear<std::string>();
 }
 
 const char* OsmAndPoiIndex::_InternalParse(const char* ptr, ::_pbi::ParseContext* ctx) {
@@ -15126,9 +13684,6 @@ const char* OsmAndPoiIndex::_InternalParse(const char* ptr, ::_pbi::ParseContext
           auto str = _internal_mutable_name();
           ptr = ::_pbi::InlineGreedyStringParser(str, ptr, ctx);
           CHK_(ptr);
-          #ifndef NDEBUG
-          ::_pbi::VerifyUTF8(str, "OsmAnd.OBF.OsmAndPoiIndex.name");
-          #endif  // !NDEBUG
         } else
           goto handle_unusual;
         continue;
@@ -15206,7 +13761,7 @@ const char* OsmAndPoiIndex::_InternalParse(const char* ptr, ::_pbi::ParseContext
     }
     ptr = UnknownFieldParse(
         tag,
-        _internal_metadata_.mutable_unknown_fields<::PROTOBUF_NAMESPACE_ID::UnknownFieldSet>(),
+        _internal_metadata_.mutable_unknown_fields<std::string>(),
         ptr, ctx);
     CHK_(ptr != nullptr);
   }  // while
@@ -15228,10 +13783,6 @@ uint8_t* OsmAndPoiIndex::_InternalSerialize(
   cached_has_bits = _impl_._has_bits_[0];
   // required string name = 1;
   if (cached_has_bits & 0x00000001u) {
-    ::PROTOBUF_NAMESPACE_ID::internal::WireFormat::VerifyUTF8StringNamedField(
-      this->_internal_name().data(), static_cast<int>(this->_internal_name().length()),
-      ::PROTOBUF_NAMESPACE_ID::internal::WireFormat::SERIALIZE,
-      "OsmAnd.OBF.OsmAndPoiIndex.name");
     target = stream->WriteStringMaybeAliased(
         1, this->_internal_name(), target);
   }
@@ -15282,8 +13833,8 @@ uint8_t* OsmAndPoiIndex::_InternalSerialize(
   }
 
   if (PROTOBUF_PREDICT_FALSE(_internal_metadata_.have_unknown_fields())) {
-    target = ::_pbi::WireFormat::InternalSerializeUnknownFieldsToArray(
-        _internal_metadata_.unknown_fields<::PROTOBUF_NAMESPACE_ID::UnknownFieldSet>(::PROTOBUF_NAMESPACE_ID::UnknownFieldSet::default_instance), target, stream);
+    target = stream->WriteRaw(_internal_metadata_.unknown_fields<std::string>(::PROTOBUF_NAMESPACE_ID::internal::GetEmptyString).data(),
+        static_cast<int>(_internal_metadata_.unknown_fields<std::string>(::PROTOBUF_NAMESPACE_ID::internal::GetEmptyString).size()), target);
   }
   // @@protoc_insertion_point(serialize_to_array_end:OsmAnd.OBF.OsmAndPoiIndex)
   return target;
@@ -15369,19 +13920,22 @@ size_t OsmAndPoiIndex::ByteSizeLong() const {
     }
 
   }
-  return MaybeComputeUnknownFieldsSize(total_size, &_impl_._cached_size_);
+  if (PROTOBUF_PREDICT_FALSE(_internal_metadata_.have_unknown_fields())) {
+    total_size += _internal_metadata_.unknown_fields<std::string>(::PROTOBUF_NAMESPACE_ID::internal::GetEmptyString).size();
+  }
+  int cached_size = ::_pbi::ToCachedSize(total_size);
+  SetCachedSize(cached_size);
+  return total_size;
 }
 
-const ::PROTOBUF_NAMESPACE_ID::Message::ClassData OsmAndPoiIndex::_class_data_ = {
-    ::PROTOBUF_NAMESPACE_ID::Message::CopyWithSourceCheck,
-    OsmAndPoiIndex::MergeImpl
-};
-const ::PROTOBUF_NAMESPACE_ID::Message::ClassData*OsmAndPoiIndex::GetClassData() const { return &_class_data_; }
+void OsmAndPoiIndex::CheckTypeAndMergeFrom(
+    const ::PROTOBUF_NAMESPACE_ID::MessageLite& from) {
+  MergeFrom(*::_pbi::DownCast<const OsmAndPoiIndex*>(
+      &from));
+}
 
-
-void OsmAndPoiIndex::MergeImpl(::PROTOBUF_NAMESPACE_ID::Message& to_msg, const ::PROTOBUF_NAMESPACE_ID::Message& from_msg) {
-  auto* const _this = static_cast<OsmAndPoiIndex*>(&to_msg);
-  auto& from = static_cast<const OsmAndPoiIndex&>(from_msg);
+void OsmAndPoiIndex::MergeFrom(const OsmAndPoiIndex& from) {
+  OsmAndPoiIndex* const _this = this;
   // @@protoc_insertion_point(class_specific_merge_from_start:OsmAnd.OBF.OsmAndPoiIndex)
   GOOGLE_DCHECK_NE(&from, _this);
   uint32_t cached_has_bits = 0;
@@ -15408,7 +13962,7 @@ void OsmAndPoiIndex::MergeImpl(::PROTOBUF_NAMESPACE_ID::Message& to_msg, const :
           from._internal_subtypestable());
     }
   }
-  _this->_internal_metadata_.MergeFrom<::PROTOBUF_NAMESPACE_ID::UnknownFieldSet>(from._internal_metadata_);
+  _this->_internal_metadata_.MergeFrom<std::string>(from._internal_metadata_);
 }
 
 void OsmAndPoiIndex::CopyFrom(const OsmAndPoiIndex& from) {
@@ -15459,11 +14013,10 @@ void OsmAndPoiIndex::InternalSwap(OsmAndPoiIndex* other) {
           reinterpret_cast<char*>(&other->_impl_.boundaries_));
 }
 
-::PROTOBUF_NAMESPACE_ID::Metadata OsmAndPoiIndex::GetMetadata() const {
-  return ::_pbi::AssignDescriptors(
-      &descriptor_table_OBF_2eproto_getter, &descriptor_table_OBF_2eproto_once,
-      file_level_metadata_OBF_2eproto[31]);
+std::string OsmAndPoiIndex::GetTypeName() const {
+  return "OsmAnd.OBF.OsmAndPoiIndex";
 }
+
 
 // ===================================================================
 
@@ -15473,12 +14026,12 @@ class OsmAndPoiNameIndex_OsmAndPoiNameIndexData::_Internal {
 
 OsmAndPoiNameIndex_OsmAndPoiNameIndexData::OsmAndPoiNameIndex_OsmAndPoiNameIndexData(::PROTOBUF_NAMESPACE_ID::Arena* arena,
                          bool is_message_owned)
-  : ::PROTOBUF_NAMESPACE_ID::Message(arena, is_message_owned) {
+  : ::PROTOBUF_NAMESPACE_ID::MessageLite(arena, is_message_owned) {
   SharedCtor(arena, is_message_owned);
   // @@protoc_insertion_point(arena_constructor:OsmAnd.OBF.OsmAndPoiNameIndex.OsmAndPoiNameIndexData)
 }
 OsmAndPoiNameIndex_OsmAndPoiNameIndexData::OsmAndPoiNameIndex_OsmAndPoiNameIndexData(const OsmAndPoiNameIndex_OsmAndPoiNameIndexData& from)
-  : ::PROTOBUF_NAMESPACE_ID::Message() {
+  : ::PROTOBUF_NAMESPACE_ID::MessageLite() {
   OsmAndPoiNameIndex_OsmAndPoiNameIndexData* const _this = this; (void)_this;
   new (&_impl_) Impl_{
       decltype(_impl_.suffixesdictionary_){from._impl_.suffixesdictionary_}
@@ -15486,7 +14039,7 @@ OsmAndPoiNameIndex_OsmAndPoiNameIndexData::OsmAndPoiNameIndex_OsmAndPoiNameIndex
     , decltype(_impl_.suffixescommondictionary_){from._impl_.suffixescommondictionary_}
     , /*decltype(_impl_._cached_size_)*/{}};
 
-  _internal_metadata_.MergeFrom<::PROTOBUF_NAMESPACE_ID::UnknownFieldSet>(from._internal_metadata_);
+  _internal_metadata_.MergeFrom<std::string>(from._internal_metadata_);
   // @@protoc_insertion_point(copy_constructor:OsmAnd.OBF.OsmAndPoiNameIndex.OsmAndPoiNameIndexData)
 }
 
@@ -15504,7 +14057,7 @@ inline void OsmAndPoiNameIndex_OsmAndPoiNameIndexData::SharedCtor(
 
 OsmAndPoiNameIndex_OsmAndPoiNameIndexData::~OsmAndPoiNameIndex_OsmAndPoiNameIndexData() {
   // @@protoc_insertion_point(destructor:OsmAnd.OBF.OsmAndPoiNameIndex.OsmAndPoiNameIndexData)
-  if (auto *arena = _internal_metadata_.DeleteReturnArena<::PROTOBUF_NAMESPACE_ID::UnknownFieldSet>()) {
+  if (auto *arena = _internal_metadata_.DeleteReturnArena<std::string>()) {
   (void)arena;
     return;
   }
@@ -15531,7 +14084,7 @@ void OsmAndPoiNameIndex_OsmAndPoiNameIndexData::Clear() {
   _impl_.suffixesdictionary_.Clear();
   _impl_.atoms_.Clear();
   _impl_.suffixescommondictionary_.Clear();
-  _internal_metadata_.Clear<::PROTOBUF_NAMESPACE_ID::UnknownFieldSet>();
+  _internal_metadata_.Clear<std::string>();
 }
 
 const char* OsmAndPoiNameIndex_OsmAndPoiNameIndexData::_InternalParse(const char* ptr, ::_pbi::ParseContext* ctx) {
@@ -15549,9 +14102,6 @@ const char* OsmAndPoiNameIndex_OsmAndPoiNameIndexData::_InternalParse(const char
             auto str = _internal_add_suffixesdictionary();
             ptr = ::_pbi::InlineGreedyStringParser(str, ptr, ctx);
             CHK_(ptr);
-            #ifndef NDEBUG
-            ::_pbi::VerifyUTF8(str, "OsmAnd.OBF.OsmAndPoiNameIndex.OsmAndPoiNameIndexData.suffixesDictionary");
-            #endif  // !NDEBUG
             if (!ctx->DataAvailable(ptr)) break;
           } while (::PROTOBUF_NAMESPACE_ID::internal::ExpectTag<18>(ptr));
         } else
@@ -15579,9 +14129,6 @@ const char* OsmAndPoiNameIndex_OsmAndPoiNameIndexData::_InternalParse(const char
             auto str = _internal_add_suffixescommondictionary();
             ptr = ::_pbi::InlineGreedyStringParser(str, ptr, ctx);
             CHK_(ptr);
-            #ifndef NDEBUG
-            ::_pbi::VerifyUTF8(str, "OsmAnd.OBF.OsmAndPoiNameIndex.OsmAndPoiNameIndexData.suffixesCommonDictionary");
-            #endif  // !NDEBUG
             if (!ctx->DataAvailable(ptr)) break;
           } while (::PROTOBUF_NAMESPACE_ID::internal::ExpectTag<34>(ptr));
         } else
@@ -15598,7 +14145,7 @@ const char* OsmAndPoiNameIndex_OsmAndPoiNameIndexData::_InternalParse(const char
     }
     ptr = UnknownFieldParse(
         tag,
-        _internal_metadata_.mutable_unknown_fields<::PROTOBUF_NAMESPACE_ID::UnknownFieldSet>(),
+        _internal_metadata_.mutable_unknown_fields<std::string>(),
         ptr, ctx);
     CHK_(ptr != nullptr);
   }  // while
@@ -15619,10 +14166,6 @@ uint8_t* OsmAndPoiNameIndex_OsmAndPoiNameIndexData::_InternalSerialize(
   // repeated string suffixesDictionary = 2;
   for (int i = 0, n = this->_internal_suffixesdictionary_size(); i < n; i++) {
     const auto& s = this->_internal_suffixesdictionary(i);
-    ::PROTOBUF_NAMESPACE_ID::internal::WireFormat::VerifyUTF8StringNamedField(
-      s.data(), static_cast<int>(s.length()),
-      ::PROTOBUF_NAMESPACE_ID::internal::WireFormat::SERIALIZE,
-      "OsmAnd.OBF.OsmAndPoiNameIndex.OsmAndPoiNameIndexData.suffixesDictionary");
     target = stream->WriteString(2, s, target);
   }
 
@@ -15637,16 +14180,12 @@ uint8_t* OsmAndPoiNameIndex_OsmAndPoiNameIndexData::_InternalSerialize(
   // repeated string suffixesCommonDictionary = 4;
   for (int i = 0, n = this->_internal_suffixescommondictionary_size(); i < n; i++) {
     const auto& s = this->_internal_suffixescommondictionary(i);
-    ::PROTOBUF_NAMESPACE_ID::internal::WireFormat::VerifyUTF8StringNamedField(
-      s.data(), static_cast<int>(s.length()),
-      ::PROTOBUF_NAMESPACE_ID::internal::WireFormat::SERIALIZE,
-      "OsmAnd.OBF.OsmAndPoiNameIndex.OsmAndPoiNameIndexData.suffixesCommonDictionary");
     target = stream->WriteString(4, s, target);
   }
 
   if (PROTOBUF_PREDICT_FALSE(_internal_metadata_.have_unknown_fields())) {
-    target = ::_pbi::WireFormat::InternalSerializeUnknownFieldsToArray(
-        _internal_metadata_.unknown_fields<::PROTOBUF_NAMESPACE_ID::UnknownFieldSet>(::PROTOBUF_NAMESPACE_ID::UnknownFieldSet::default_instance), target, stream);
+    target = stream->WriteRaw(_internal_metadata_.unknown_fields<std::string>(::PROTOBUF_NAMESPACE_ID::internal::GetEmptyString).data(),
+        static_cast<int>(_internal_metadata_.unknown_fields<std::string>(::PROTOBUF_NAMESPACE_ID::internal::GetEmptyString).size()), target);
   }
   // @@protoc_insertion_point(serialize_to_array_end:OsmAnd.OBF.OsmAndPoiNameIndex.OsmAndPoiNameIndexData)
   return target;
@@ -15683,19 +14222,22 @@ size_t OsmAndPoiNameIndex_OsmAndPoiNameIndexData::ByteSizeLong() const {
       _impl_.suffixescommondictionary_.Get(i));
   }
 
-  return MaybeComputeUnknownFieldsSize(total_size, &_impl_._cached_size_);
+  if (PROTOBUF_PREDICT_FALSE(_internal_metadata_.have_unknown_fields())) {
+    total_size += _internal_metadata_.unknown_fields<std::string>(::PROTOBUF_NAMESPACE_ID::internal::GetEmptyString).size();
+  }
+  int cached_size = ::_pbi::ToCachedSize(total_size);
+  SetCachedSize(cached_size);
+  return total_size;
 }
 
-const ::PROTOBUF_NAMESPACE_ID::Message::ClassData OsmAndPoiNameIndex_OsmAndPoiNameIndexData::_class_data_ = {
-    ::PROTOBUF_NAMESPACE_ID::Message::CopyWithSourceCheck,
-    OsmAndPoiNameIndex_OsmAndPoiNameIndexData::MergeImpl
-};
-const ::PROTOBUF_NAMESPACE_ID::Message::ClassData*OsmAndPoiNameIndex_OsmAndPoiNameIndexData::GetClassData() const { return &_class_data_; }
+void OsmAndPoiNameIndex_OsmAndPoiNameIndexData::CheckTypeAndMergeFrom(
+    const ::PROTOBUF_NAMESPACE_ID::MessageLite& from) {
+  MergeFrom(*::_pbi::DownCast<const OsmAndPoiNameIndex_OsmAndPoiNameIndexData*>(
+      &from));
+}
 
-
-void OsmAndPoiNameIndex_OsmAndPoiNameIndexData::MergeImpl(::PROTOBUF_NAMESPACE_ID::Message& to_msg, const ::PROTOBUF_NAMESPACE_ID::Message& from_msg) {
-  auto* const _this = static_cast<OsmAndPoiNameIndex_OsmAndPoiNameIndexData*>(&to_msg);
-  auto& from = static_cast<const OsmAndPoiNameIndex_OsmAndPoiNameIndexData&>(from_msg);
+void OsmAndPoiNameIndex_OsmAndPoiNameIndexData::MergeFrom(const OsmAndPoiNameIndex_OsmAndPoiNameIndexData& from) {
+  OsmAndPoiNameIndex_OsmAndPoiNameIndexData* const _this = this;
   // @@protoc_insertion_point(class_specific_merge_from_start:OsmAnd.OBF.OsmAndPoiNameIndex.OsmAndPoiNameIndexData)
   GOOGLE_DCHECK_NE(&from, _this);
   uint32_t cached_has_bits = 0;
@@ -15704,7 +14246,7 @@ void OsmAndPoiNameIndex_OsmAndPoiNameIndexData::MergeImpl(::PROTOBUF_NAMESPACE_I
   _this->_impl_.suffixesdictionary_.MergeFrom(from._impl_.suffixesdictionary_);
   _this->_impl_.atoms_.MergeFrom(from._impl_.atoms_);
   _this->_impl_.suffixescommondictionary_.MergeFrom(from._impl_.suffixescommondictionary_);
-  _this->_internal_metadata_.MergeFrom<::PROTOBUF_NAMESPACE_ID::UnknownFieldSet>(from._internal_metadata_);
+  _this->_internal_metadata_.MergeFrom<std::string>(from._internal_metadata_);
 }
 
 void OsmAndPoiNameIndex_OsmAndPoiNameIndexData::CopyFrom(const OsmAndPoiNameIndex_OsmAndPoiNameIndexData& from) {
@@ -15726,11 +14268,10 @@ void OsmAndPoiNameIndex_OsmAndPoiNameIndexData::InternalSwap(OsmAndPoiNameIndex_
   _impl_.suffixescommondictionary_.InternalSwap(&other->_impl_.suffixescommondictionary_);
 }
 
-::PROTOBUF_NAMESPACE_ID::Metadata OsmAndPoiNameIndex_OsmAndPoiNameIndexData::GetMetadata() const {
-  return ::_pbi::AssignDescriptors(
-      &descriptor_table_OBF_2eproto_getter, &descriptor_table_OBF_2eproto_once,
-      file_level_metadata_OBF_2eproto[32]);
+std::string OsmAndPoiNameIndex_OsmAndPoiNameIndexData::GetTypeName() const {
+  return "OsmAnd.OBF.OsmAndPoiNameIndex.OsmAndPoiNameIndexData";
 }
+
 
 // ===================================================================
 
@@ -15752,12 +14293,12 @@ OsmAndPoiNameIndex::_Internal::table(const OsmAndPoiNameIndex* msg) {
 }
 OsmAndPoiNameIndex::OsmAndPoiNameIndex(::PROTOBUF_NAMESPACE_ID::Arena* arena,
                          bool is_message_owned)
-  : ::PROTOBUF_NAMESPACE_ID::Message(arena, is_message_owned) {
+  : ::PROTOBUF_NAMESPACE_ID::MessageLite(arena, is_message_owned) {
   SharedCtor(arena, is_message_owned);
   // @@protoc_insertion_point(arena_constructor:OsmAnd.OBF.OsmAndPoiNameIndex)
 }
 OsmAndPoiNameIndex::OsmAndPoiNameIndex(const OsmAndPoiNameIndex& from)
-  : ::PROTOBUF_NAMESPACE_ID::Message() {
+  : ::PROTOBUF_NAMESPACE_ID::MessageLite() {
   OsmAndPoiNameIndex* const _this = this; (void)_this;
   new (&_impl_) Impl_{
       decltype(_impl_._has_bits_){from._impl_._has_bits_}
@@ -15765,7 +14306,7 @@ OsmAndPoiNameIndex::OsmAndPoiNameIndex(const OsmAndPoiNameIndex& from)
     , decltype(_impl_.data_){from._impl_.data_}
     , decltype(_impl_.table_){nullptr}};
 
-  _internal_metadata_.MergeFrom<::PROTOBUF_NAMESPACE_ID::UnknownFieldSet>(from._internal_metadata_);
+  _internal_metadata_.MergeFrom<std::string>(from._internal_metadata_);
   if (from._internal_has_table()) {
     _this->_impl_.table_ = new ::OsmAnd::OBF::IndexedStringTable(*from._impl_.table_);
   }
@@ -15786,7 +14327,7 @@ inline void OsmAndPoiNameIndex::SharedCtor(
 
 OsmAndPoiNameIndex::~OsmAndPoiNameIndex() {
   // @@protoc_insertion_point(destructor:OsmAnd.OBF.OsmAndPoiNameIndex)
-  if (auto *arena = _internal_metadata_.DeleteReturnArena<::PROTOBUF_NAMESPACE_ID::UnknownFieldSet>()) {
+  if (auto *arena = _internal_metadata_.DeleteReturnArena<std::string>()) {
   (void)arena;
     return;
   }
@@ -15816,7 +14357,7 @@ void OsmAndPoiNameIndex::Clear() {
     _impl_.table_->Clear();
   }
   _impl_._has_bits_.Clear();
-  _internal_metadata_.Clear<::PROTOBUF_NAMESPACE_ID::UnknownFieldSet>();
+  _internal_metadata_.Clear<std::string>();
 }
 
 const char* OsmAndPoiNameIndex::_InternalParse(const char* ptr, ::_pbi::ParseContext* ctx) {
@@ -15858,7 +14399,7 @@ const char* OsmAndPoiNameIndex::_InternalParse(const char* ptr, ::_pbi::ParseCon
     }
     ptr = UnknownFieldParse(
         tag,
-        _internal_metadata_.mutable_unknown_fields<::PROTOBUF_NAMESPACE_ID::UnknownFieldSet>(),
+        _internal_metadata_.mutable_unknown_fields<std::string>(),
         ptr, ctx);
     CHK_(ptr != nullptr);
   }  // while
@@ -15894,8 +14435,8 @@ uint8_t* OsmAndPoiNameIndex::_InternalSerialize(
   }
 
   if (PROTOBUF_PREDICT_FALSE(_internal_metadata_.have_unknown_fields())) {
-    target = ::_pbi::WireFormat::InternalSerializeUnknownFieldsToArray(
-        _internal_metadata_.unknown_fields<::PROTOBUF_NAMESPACE_ID::UnknownFieldSet>(::PROTOBUF_NAMESPACE_ID::UnknownFieldSet::default_instance), target, stream);
+    target = stream->WriteRaw(_internal_metadata_.unknown_fields<std::string>(::PROTOBUF_NAMESPACE_ID::internal::GetEmptyString).data(),
+        static_cast<int>(_internal_metadata_.unknown_fields<std::string>(::PROTOBUF_NAMESPACE_ID::internal::GetEmptyString).size()), target);
   }
   // @@protoc_insertion_point(serialize_to_array_end:OsmAnd.OBF.OsmAndPoiNameIndex)
   return target;
@@ -15922,19 +14463,22 @@ size_t OsmAndPoiNameIndex::ByteSizeLong() const {
       ::PROTOBUF_NAMESPACE_ID::internal::WireFormatLite::MessageSize(msg);
   }
 
-  return MaybeComputeUnknownFieldsSize(total_size, &_impl_._cached_size_);
+  if (PROTOBUF_PREDICT_FALSE(_internal_metadata_.have_unknown_fields())) {
+    total_size += _internal_metadata_.unknown_fields<std::string>(::PROTOBUF_NAMESPACE_ID::internal::GetEmptyString).size();
+  }
+  int cached_size = ::_pbi::ToCachedSize(total_size);
+  SetCachedSize(cached_size);
+  return total_size;
 }
 
-const ::PROTOBUF_NAMESPACE_ID::Message::ClassData OsmAndPoiNameIndex::_class_data_ = {
-    ::PROTOBUF_NAMESPACE_ID::Message::CopyWithSourceCheck,
-    OsmAndPoiNameIndex::MergeImpl
-};
-const ::PROTOBUF_NAMESPACE_ID::Message::ClassData*OsmAndPoiNameIndex::GetClassData() const { return &_class_data_; }
+void OsmAndPoiNameIndex::CheckTypeAndMergeFrom(
+    const ::PROTOBUF_NAMESPACE_ID::MessageLite& from) {
+  MergeFrom(*::_pbi::DownCast<const OsmAndPoiNameIndex*>(
+      &from));
+}
 
-
-void OsmAndPoiNameIndex::MergeImpl(::PROTOBUF_NAMESPACE_ID::Message& to_msg, const ::PROTOBUF_NAMESPACE_ID::Message& from_msg) {
-  auto* const _this = static_cast<OsmAndPoiNameIndex*>(&to_msg);
-  auto& from = static_cast<const OsmAndPoiNameIndex&>(from_msg);
+void OsmAndPoiNameIndex::MergeFrom(const OsmAndPoiNameIndex& from) {
+  OsmAndPoiNameIndex* const _this = this;
   // @@protoc_insertion_point(class_specific_merge_from_start:OsmAnd.OBF.OsmAndPoiNameIndex)
   GOOGLE_DCHECK_NE(&from, _this);
   uint32_t cached_has_bits = 0;
@@ -15945,7 +14489,7 @@ void OsmAndPoiNameIndex::MergeImpl(::PROTOBUF_NAMESPACE_ID::Message& to_msg, con
     _this->_internal_mutable_table()->::OsmAnd::OBF::IndexedStringTable::MergeFrom(
         from._internal_table());
   }
-  _this->_internal_metadata_.MergeFrom<::PROTOBUF_NAMESPACE_ID::UnknownFieldSet>(from._internal_metadata_);
+  _this->_internal_metadata_.MergeFrom<std::string>(from._internal_metadata_);
 }
 
 void OsmAndPoiNameIndex::CopyFrom(const OsmAndPoiNameIndex& from) {
@@ -15968,11 +14512,10 @@ void OsmAndPoiNameIndex::InternalSwap(OsmAndPoiNameIndex* other) {
   swap(_impl_.table_, other->_impl_.table_);
 }
 
-::PROTOBUF_NAMESPACE_ID::Metadata OsmAndPoiNameIndex::GetMetadata() const {
-  return ::_pbi::AssignDescriptors(
-      &descriptor_table_OBF_2eproto_getter, &descriptor_table_OBF_2eproto_once,
-      file_level_metadata_OBF_2eproto[33]);
+std::string OsmAndPoiNameIndex::GetTypeName() const {
+  return "OsmAnd.OBF.OsmAndPoiNameIndex";
 }
+
 
 // ===================================================================
 
@@ -15998,12 +14541,12 @@ class OsmAndPoiNameIndexDataAtom::_Internal {
 
 OsmAndPoiNameIndexDataAtom::OsmAndPoiNameIndexDataAtom(::PROTOBUF_NAMESPACE_ID::Arena* arena,
                          bool is_message_owned)
-  : ::PROTOBUF_NAMESPACE_ID::Message(arena, is_message_owned) {
+  : ::PROTOBUF_NAMESPACE_ID::MessageLite(arena, is_message_owned) {
   SharedCtor(arena, is_message_owned);
   // @@protoc_insertion_point(arena_constructor:OsmAnd.OBF.OsmAndPoiNameIndexDataAtom)
 }
 OsmAndPoiNameIndexDataAtom::OsmAndPoiNameIndexDataAtom(const OsmAndPoiNameIndexDataAtom& from)
-  : ::PROTOBUF_NAMESPACE_ID::Message() {
+  : ::PROTOBUF_NAMESPACE_ID::MessageLite() {
   OsmAndPoiNameIndexDataAtom* const _this = this; (void)_this;
   new (&_impl_) Impl_{
       decltype(_impl_._has_bits_){from._impl_._has_bits_}
@@ -16017,7 +14560,7 @@ OsmAndPoiNameIndexDataAtom::OsmAndPoiNameIndexDataAtom(const OsmAndPoiNameIndexD
     , decltype(_impl_.y_){}
     , decltype(_impl_.shiftto_){}};
 
-  _internal_metadata_.MergeFrom<::PROTOBUF_NAMESPACE_ID::UnknownFieldSet>(from._internal_metadata_);
+  _internal_metadata_.MergeFrom<std::string>(from._internal_metadata_);
   _impl_.extrasuffix_.InitDefault();
   #ifdef PROTOBUF_FORCE_COPY_DEFAULT_STRING
     _impl_.extrasuffix_.Set("", GetArenaForAllocation());
@@ -16056,7 +14599,7 @@ inline void OsmAndPoiNameIndexDataAtom::SharedCtor(
 
 OsmAndPoiNameIndexDataAtom::~OsmAndPoiNameIndexDataAtom() {
   // @@protoc_insertion_point(destructor:OsmAnd.OBF.OsmAndPoiNameIndexDataAtom)
-  if (auto *arena = _internal_metadata_.DeleteReturnArena<::PROTOBUF_NAMESPACE_ID::UnknownFieldSet>()) {
+  if (auto *arena = _internal_metadata_.DeleteReturnArena<std::string>()) {
   (void)arena;
     return;
   }
@@ -16094,7 +14637,7 @@ void OsmAndPoiNameIndexDataAtom::Clear() {
         reinterpret_cast<char*>(&_impl_.zoom_)) + sizeof(_impl_.shiftto_));
   }
   _impl_._has_bits_.Clear();
-  _internal_metadata_.Clear<::PROTOBUF_NAMESPACE_ID::UnknownFieldSet>();
+  _internal_metadata_.Clear<std::string>();
 }
 
 const char* OsmAndPoiNameIndexDataAtom::_InternalParse(const char* ptr, ::_pbi::ParseContext* ctx) {
@@ -16169,9 +14712,6 @@ const char* OsmAndPoiNameIndexDataAtom::_InternalParse(const char* ptr, ::_pbi::
           auto str = _internal_mutable_extrasuffix();
           ptr = ::_pbi::InlineGreedyStringParser(str, ptr, ctx);
           CHK_(ptr);
-          #ifndef NDEBUG
-          ::_pbi::VerifyUTF8(str, "OsmAnd.OBF.OsmAndPoiNameIndexDataAtom.extraSuffix");
-          #endif  // !NDEBUG
         } else
           goto handle_unusual;
         continue;
@@ -16211,7 +14751,7 @@ const char* OsmAndPoiNameIndexDataAtom::_InternalParse(const char* ptr, ::_pbi::
     }
     ptr = UnknownFieldParse(
         tag,
-        _internal_metadata_.mutable_unknown_fields<::PROTOBUF_NAMESPACE_ID::UnknownFieldSet>(),
+        _internal_metadata_.mutable_unknown_fields<std::string>(),
         ptr, ctx);
     CHK_(ptr != nullptr);
   }  // while
@@ -16263,10 +14803,6 @@ uint8_t* OsmAndPoiNameIndexDataAtom::_InternalSerialize(
 
   // optional string extraSuffix = 7;
   if (cached_has_bits & 0x00000001u) {
-    ::PROTOBUF_NAMESPACE_ID::internal::WireFormat::VerifyUTF8StringNamedField(
-      this->_internal_extrasuffix().data(), static_cast<int>(this->_internal_extrasuffix().length()),
-      ::PROTOBUF_NAMESPACE_ID::internal::WireFormat::SERIALIZE,
-      "OsmAnd.OBF.OsmAndPoiNameIndexDataAtom.extraSuffix");
     target = stream->WriteStringMaybeAliased(
         7, this->_internal_extrasuffix(), target);
   }
@@ -16284,8 +14820,8 @@ uint8_t* OsmAndPoiNameIndexDataAtom::_InternalSerialize(
   }
 
   if (PROTOBUF_PREDICT_FALSE(_internal_metadata_.have_unknown_fields())) {
-    target = ::_pbi::WireFormat::InternalSerializeUnknownFieldsToArray(
-        _internal_metadata_.unknown_fields<::PROTOBUF_NAMESPACE_ID::UnknownFieldSet>(::PROTOBUF_NAMESPACE_ID::UnknownFieldSet::default_instance), target, stream);
+    target = stream->WriteRaw(_internal_metadata_.unknown_fields<std::string>(::PROTOBUF_NAMESPACE_ID::internal::GetEmptyString).data(),
+        static_cast<int>(_internal_metadata_.unknown_fields<std::string>(::PROTOBUF_NAMESPACE_ID::internal::GetEmptyString).size()), target);
   }
   // @@protoc_insertion_point(serialize_to_array_end:OsmAnd.OBF.OsmAndPoiNameIndexDataAtom)
   return target;
@@ -16356,19 +14892,22 @@ size_t OsmAndPoiNameIndexDataAtom::ByteSizeLong() const {
     }
 
   }
-  return MaybeComputeUnknownFieldsSize(total_size, &_impl_._cached_size_);
+  if (PROTOBUF_PREDICT_FALSE(_internal_metadata_.have_unknown_fields())) {
+    total_size += _internal_metadata_.unknown_fields<std::string>(::PROTOBUF_NAMESPACE_ID::internal::GetEmptyString).size();
+  }
+  int cached_size = ::_pbi::ToCachedSize(total_size);
+  SetCachedSize(cached_size);
+  return total_size;
 }
 
-const ::PROTOBUF_NAMESPACE_ID::Message::ClassData OsmAndPoiNameIndexDataAtom::_class_data_ = {
-    ::PROTOBUF_NAMESPACE_ID::Message::CopyWithSourceCheck,
-    OsmAndPoiNameIndexDataAtom::MergeImpl
-};
-const ::PROTOBUF_NAMESPACE_ID::Message::ClassData*OsmAndPoiNameIndexDataAtom::GetClassData() const { return &_class_data_; }
+void OsmAndPoiNameIndexDataAtom::CheckTypeAndMergeFrom(
+    const ::PROTOBUF_NAMESPACE_ID::MessageLite& from) {
+  MergeFrom(*::_pbi::DownCast<const OsmAndPoiNameIndexDataAtom*>(
+      &from));
+}
 
-
-void OsmAndPoiNameIndexDataAtom::MergeImpl(::PROTOBUF_NAMESPACE_ID::Message& to_msg, const ::PROTOBUF_NAMESPACE_ID::Message& from_msg) {
-  auto* const _this = static_cast<OsmAndPoiNameIndexDataAtom*>(&to_msg);
-  auto& from = static_cast<const OsmAndPoiNameIndexDataAtom&>(from_msg);
+void OsmAndPoiNameIndexDataAtom::MergeFrom(const OsmAndPoiNameIndexDataAtom& from) {
+  OsmAndPoiNameIndexDataAtom* const _this = this;
   // @@protoc_insertion_point(class_specific_merge_from_start:OsmAnd.OBF.OsmAndPoiNameIndexDataAtom)
   GOOGLE_DCHECK_NE(&from, _this);
   uint32_t cached_has_bits = 0;
@@ -16396,7 +14935,7 @@ void OsmAndPoiNameIndexDataAtom::MergeImpl(::PROTOBUF_NAMESPACE_ID::Message& to_
     }
     _this->_impl_._has_bits_[0] |= cached_has_bits;
   }
-  _this->_internal_metadata_.MergeFrom<::PROTOBUF_NAMESPACE_ID::UnknownFieldSet>(from._internal_metadata_);
+  _this->_internal_metadata_.MergeFrom<std::string>(from._internal_metadata_);
 }
 
 void OsmAndPoiNameIndexDataAtom::CopyFrom(const OsmAndPoiNameIndexDataAtom& from) {
@@ -16431,11 +14970,10 @@ void OsmAndPoiNameIndexDataAtom::InternalSwap(OsmAndPoiNameIndexDataAtom* other)
           reinterpret_cast<char*>(&other->_impl_.zoom_));
 }
 
-::PROTOBUF_NAMESPACE_ID::Metadata OsmAndPoiNameIndexDataAtom::GetMetadata() const {
-  return ::_pbi::AssignDescriptors(
-      &descriptor_table_OBF_2eproto_getter, &descriptor_table_OBF_2eproto_once,
-      file_level_metadata_OBF_2eproto[34]);
+std::string OsmAndPoiNameIndexDataAtom::GetTypeName() const {
+  return "OsmAnd.OBF.OsmAndPoiNameIndexDataAtom";
 }
+
 
 // ===================================================================
 
@@ -16455,12 +14993,12 @@ class OsmAndCategoryTable::_Internal {
 
 OsmAndCategoryTable::OsmAndCategoryTable(::PROTOBUF_NAMESPACE_ID::Arena* arena,
                          bool is_message_owned)
-  : ::PROTOBUF_NAMESPACE_ID::Message(arena, is_message_owned) {
+  : ::PROTOBUF_NAMESPACE_ID::MessageLite(arena, is_message_owned) {
   SharedCtor(arena, is_message_owned);
   // @@protoc_insertion_point(arena_constructor:OsmAnd.OBF.OsmAndCategoryTable)
 }
 OsmAndCategoryTable::OsmAndCategoryTable(const OsmAndCategoryTable& from)
-  : ::PROTOBUF_NAMESPACE_ID::Message() {
+  : ::PROTOBUF_NAMESPACE_ID::MessageLite() {
   OsmAndCategoryTable* const _this = this; (void)_this;
   new (&_impl_) Impl_{
       decltype(_impl_._has_bits_){from._impl_._has_bits_}
@@ -16470,7 +15008,7 @@ OsmAndCategoryTable::OsmAndCategoryTable(const OsmAndCategoryTable& from)
     , decltype(_impl_.category_){}
     , decltype(_impl_.frequency_){}};
 
-  _internal_metadata_.MergeFrom<::PROTOBUF_NAMESPACE_ID::UnknownFieldSet>(from._internal_metadata_);
+  _internal_metadata_.MergeFrom<std::string>(from._internal_metadata_);
   _impl_.category_.InitDefault();
   #ifdef PROTOBUF_FORCE_COPY_DEFAULT_STRING
     _impl_.category_.Set("", GetArenaForAllocation());
@@ -16503,7 +15041,7 @@ inline void OsmAndCategoryTable::SharedCtor(
 
 OsmAndCategoryTable::~OsmAndCategoryTable() {
   // @@protoc_insertion_point(destructor:OsmAnd.OBF.OsmAndCategoryTable)
-  if (auto *arena = _internal_metadata_.DeleteReturnArena<::PROTOBUF_NAMESPACE_ID::UnknownFieldSet>()) {
+  if (auto *arena = _internal_metadata_.DeleteReturnArena<std::string>()) {
   (void)arena;
     return;
   }
@@ -16535,7 +15073,7 @@ void OsmAndCategoryTable::Clear() {
   }
   _impl_.frequency_ = 0u;
   _impl_._has_bits_.Clear();
-  _internal_metadata_.Clear<::PROTOBUF_NAMESPACE_ID::UnknownFieldSet>();
+  _internal_metadata_.Clear<std::string>();
 }
 
 const char* OsmAndCategoryTable::_InternalParse(const char* ptr, ::_pbi::ParseContext* ctx) {
@@ -16551,9 +15089,6 @@ const char* OsmAndCategoryTable::_InternalParse(const char* ptr, ::_pbi::ParseCo
           auto str = _internal_mutable_category();
           ptr = ::_pbi::InlineGreedyStringParser(str, ptr, ctx);
           CHK_(ptr);
-          #ifndef NDEBUG
-          ::_pbi::VerifyUTF8(str, "OsmAnd.OBF.OsmAndCategoryTable.category");
-          #endif  // !NDEBUG
         } else
           goto handle_unusual;
         continue;
@@ -16575,9 +15110,6 @@ const char* OsmAndCategoryTable::_InternalParse(const char* ptr, ::_pbi::ParseCo
             auto str = _internal_add_subcategories();
             ptr = ::_pbi::InlineGreedyStringParser(str, ptr, ctx);
             CHK_(ptr);
-            #ifndef NDEBUG
-            ::_pbi::VerifyUTF8(str, "OsmAnd.OBF.OsmAndCategoryTable.subcategories");
-            #endif  // !NDEBUG
             if (!ctx->DataAvailable(ptr)) break;
           } while (::PROTOBUF_NAMESPACE_ID::internal::ExpectTag<26>(ptr));
         } else
@@ -16610,7 +15142,7 @@ const char* OsmAndCategoryTable::_InternalParse(const char* ptr, ::_pbi::ParseCo
     }
     ptr = UnknownFieldParse(
         tag,
-        _internal_metadata_.mutable_unknown_fields<::PROTOBUF_NAMESPACE_ID::UnknownFieldSet>(),
+        _internal_metadata_.mutable_unknown_fields<std::string>(),
         ptr, ctx);
     CHK_(ptr != nullptr);
   }  // while
@@ -16632,10 +15164,6 @@ uint8_t* OsmAndCategoryTable::_InternalSerialize(
   cached_has_bits = _impl_._has_bits_[0];
   // required string category = 1;
   if (cached_has_bits & 0x00000001u) {
-    ::PROTOBUF_NAMESPACE_ID::internal::WireFormat::VerifyUTF8StringNamedField(
-      this->_internal_category().data(), static_cast<int>(this->_internal_category().length()),
-      ::PROTOBUF_NAMESPACE_ID::internal::WireFormat::SERIALIZE,
-      "OsmAnd.OBF.OsmAndCategoryTable.category");
     target = stream->WriteStringMaybeAliased(
         1, this->_internal_category(), target);
   }
@@ -16649,10 +15177,6 @@ uint8_t* OsmAndCategoryTable::_InternalSerialize(
   // repeated string subcategories = 3;
   for (int i = 0, n = this->_internal_subcategories_size(); i < n; i++) {
     const auto& s = this->_internal_subcategories(i);
-    ::PROTOBUF_NAMESPACE_ID::internal::WireFormat::VerifyUTF8StringNamedField(
-      s.data(), static_cast<int>(s.length()),
-      ::PROTOBUF_NAMESPACE_ID::internal::WireFormat::SERIALIZE,
-      "OsmAnd.OBF.OsmAndCategoryTable.subcategories");
     target = stream->WriteString(3, s, target);
   }
 
@@ -16663,8 +15187,8 @@ uint8_t* OsmAndCategoryTable::_InternalSerialize(
   }
 
   if (PROTOBUF_PREDICT_FALSE(_internal_metadata_.have_unknown_fields())) {
-    target = ::_pbi::WireFormat::InternalSerializeUnknownFieldsToArray(
-        _internal_metadata_.unknown_fields<::PROTOBUF_NAMESPACE_ID::UnknownFieldSet>(::PROTOBUF_NAMESPACE_ID::UnknownFieldSet::default_instance), target, stream);
+    target = stream->WriteRaw(_internal_metadata_.unknown_fields<std::string>(::PROTOBUF_NAMESPACE_ID::internal::GetEmptyString).data(),
+        static_cast<int>(_internal_metadata_.unknown_fields<std::string>(::PROTOBUF_NAMESPACE_ID::internal::GetEmptyString).size()), target);
   }
   // @@protoc_insertion_point(serialize_to_array_end:OsmAnd.OBF.OsmAndCategoryTable)
   return target;
@@ -16707,19 +15231,22 @@ size_t OsmAndCategoryTable::ByteSizeLong() const {
     total_size += ::_pbi::WireFormatLite::UInt32SizePlusOne(this->_internal_frequency());
   }
 
-  return MaybeComputeUnknownFieldsSize(total_size, &_impl_._cached_size_);
+  if (PROTOBUF_PREDICT_FALSE(_internal_metadata_.have_unknown_fields())) {
+    total_size += _internal_metadata_.unknown_fields<std::string>(::PROTOBUF_NAMESPACE_ID::internal::GetEmptyString).size();
+  }
+  int cached_size = ::_pbi::ToCachedSize(total_size);
+  SetCachedSize(cached_size);
+  return total_size;
 }
 
-const ::PROTOBUF_NAMESPACE_ID::Message::ClassData OsmAndCategoryTable::_class_data_ = {
-    ::PROTOBUF_NAMESPACE_ID::Message::CopyWithSourceCheck,
-    OsmAndCategoryTable::MergeImpl
-};
-const ::PROTOBUF_NAMESPACE_ID::Message::ClassData*OsmAndCategoryTable::GetClassData() const { return &_class_data_; }
+void OsmAndCategoryTable::CheckTypeAndMergeFrom(
+    const ::PROTOBUF_NAMESPACE_ID::MessageLite& from) {
+  MergeFrom(*::_pbi::DownCast<const OsmAndCategoryTable*>(
+      &from));
+}
 
-
-void OsmAndCategoryTable::MergeImpl(::PROTOBUF_NAMESPACE_ID::Message& to_msg, const ::PROTOBUF_NAMESPACE_ID::Message& from_msg) {
-  auto* const _this = static_cast<OsmAndCategoryTable*>(&to_msg);
-  auto& from = static_cast<const OsmAndCategoryTable&>(from_msg);
+void OsmAndCategoryTable::MergeFrom(const OsmAndCategoryTable& from) {
+  OsmAndCategoryTable* const _this = this;
   // @@protoc_insertion_point(class_specific_merge_from_start:OsmAnd.OBF.OsmAndCategoryTable)
   GOOGLE_DCHECK_NE(&from, _this);
   uint32_t cached_has_bits = 0;
@@ -16737,7 +15264,7 @@ void OsmAndCategoryTable::MergeImpl(::PROTOBUF_NAMESPACE_ID::Message& to_msg, co
     }
     _this->_impl_._has_bits_[0] |= cached_has_bits;
   }
-  _this->_internal_metadata_.MergeFrom<::PROTOBUF_NAMESPACE_ID::UnknownFieldSet>(from._internal_metadata_);
+  _this->_internal_metadata_.MergeFrom<std::string>(from._internal_metadata_);
 }
 
 void OsmAndCategoryTable::CopyFrom(const OsmAndCategoryTable& from) {
@@ -16767,11 +15294,10 @@ void OsmAndCategoryTable::InternalSwap(OsmAndCategoryTable* other) {
   swap(_impl_.frequency_, other->_impl_.frequency_);
 }
 
-::PROTOBUF_NAMESPACE_ID::Metadata OsmAndCategoryTable::GetMetadata() const {
-  return ::_pbi::AssignDescriptors(
-      &descriptor_table_OBF_2eproto_getter, &descriptor_table_OBF_2eproto_once,
-      file_level_metadata_OBF_2eproto[35]);
+std::string OsmAndCategoryTable::GetTypeName() const {
+  return "OsmAnd.OBF.OsmAndCategoryTable";
 }
+
 
 // ===================================================================
 
@@ -16781,18 +15307,18 @@ class OsmAndSubtypesTable::_Internal {
 
 OsmAndSubtypesTable::OsmAndSubtypesTable(::PROTOBUF_NAMESPACE_ID::Arena* arena,
                          bool is_message_owned)
-  : ::PROTOBUF_NAMESPACE_ID::Message(arena, is_message_owned) {
+  : ::PROTOBUF_NAMESPACE_ID::MessageLite(arena, is_message_owned) {
   SharedCtor(arena, is_message_owned);
   // @@protoc_insertion_point(arena_constructor:OsmAnd.OBF.OsmAndSubtypesTable)
 }
 OsmAndSubtypesTable::OsmAndSubtypesTable(const OsmAndSubtypesTable& from)
-  : ::PROTOBUF_NAMESPACE_ID::Message() {
+  : ::PROTOBUF_NAMESPACE_ID::MessageLite() {
   OsmAndSubtypesTable* const _this = this; (void)_this;
   new (&_impl_) Impl_{
       decltype(_impl_.subtypes_){from._impl_.subtypes_}
     , /*decltype(_impl_._cached_size_)*/{}};
 
-  _internal_metadata_.MergeFrom<::PROTOBUF_NAMESPACE_ID::UnknownFieldSet>(from._internal_metadata_);
+  _internal_metadata_.MergeFrom<std::string>(from._internal_metadata_);
   // @@protoc_insertion_point(copy_constructor:OsmAnd.OBF.OsmAndSubtypesTable)
 }
 
@@ -16808,7 +15334,7 @@ inline void OsmAndSubtypesTable::SharedCtor(
 
 OsmAndSubtypesTable::~OsmAndSubtypesTable() {
   // @@protoc_insertion_point(destructor:OsmAnd.OBF.OsmAndSubtypesTable)
-  if (auto *arena = _internal_metadata_.DeleteReturnArena<::PROTOBUF_NAMESPACE_ID::UnknownFieldSet>()) {
+  if (auto *arena = _internal_metadata_.DeleteReturnArena<std::string>()) {
   (void)arena;
     return;
   }
@@ -16831,7 +15357,7 @@ void OsmAndSubtypesTable::Clear() {
   (void) cached_has_bits;
 
   _impl_.subtypes_.Clear();
-  _internal_metadata_.Clear<::PROTOBUF_NAMESPACE_ID::UnknownFieldSet>();
+  _internal_metadata_.Clear<std::string>();
 }
 
 const char* OsmAndSubtypesTable::_InternalParse(const char* ptr, ::_pbi::ParseContext* ctx) {
@@ -16864,7 +15390,7 @@ const char* OsmAndSubtypesTable::_InternalParse(const char* ptr, ::_pbi::ParseCo
     }
     ptr = UnknownFieldParse(
         tag,
-        _internal_metadata_.mutable_unknown_fields<::PROTOBUF_NAMESPACE_ID::UnknownFieldSet>(),
+        _internal_metadata_.mutable_unknown_fields<std::string>(),
         ptr, ctx);
     CHK_(ptr != nullptr);
   }  // while
@@ -16891,8 +15417,8 @@ uint8_t* OsmAndSubtypesTable::_InternalSerialize(
   }
 
   if (PROTOBUF_PREDICT_FALSE(_internal_metadata_.have_unknown_fields())) {
-    target = ::_pbi::WireFormat::InternalSerializeUnknownFieldsToArray(
-        _internal_metadata_.unknown_fields<::PROTOBUF_NAMESPACE_ID::UnknownFieldSet>(::PROTOBUF_NAMESPACE_ID::UnknownFieldSet::default_instance), target, stream);
+    target = stream->WriteRaw(_internal_metadata_.unknown_fields<std::string>(::PROTOBUF_NAMESPACE_ID::internal::GetEmptyString).data(),
+        static_cast<int>(_internal_metadata_.unknown_fields<std::string>(::PROTOBUF_NAMESPACE_ID::internal::GetEmptyString).size()), target);
   }
   // @@protoc_insertion_point(serialize_to_array_end:OsmAnd.OBF.OsmAndSubtypesTable)
   return target;
@@ -16913,26 +15439,29 @@ size_t OsmAndSubtypesTable::ByteSizeLong() const {
       ::PROTOBUF_NAMESPACE_ID::internal::WireFormatLite::MessageSize(msg);
   }
 
-  return MaybeComputeUnknownFieldsSize(total_size, &_impl_._cached_size_);
+  if (PROTOBUF_PREDICT_FALSE(_internal_metadata_.have_unknown_fields())) {
+    total_size += _internal_metadata_.unknown_fields<std::string>(::PROTOBUF_NAMESPACE_ID::internal::GetEmptyString).size();
+  }
+  int cached_size = ::_pbi::ToCachedSize(total_size);
+  SetCachedSize(cached_size);
+  return total_size;
 }
 
-const ::PROTOBUF_NAMESPACE_ID::Message::ClassData OsmAndSubtypesTable::_class_data_ = {
-    ::PROTOBUF_NAMESPACE_ID::Message::CopyWithSourceCheck,
-    OsmAndSubtypesTable::MergeImpl
-};
-const ::PROTOBUF_NAMESPACE_ID::Message::ClassData*OsmAndSubtypesTable::GetClassData() const { return &_class_data_; }
+void OsmAndSubtypesTable::CheckTypeAndMergeFrom(
+    const ::PROTOBUF_NAMESPACE_ID::MessageLite& from) {
+  MergeFrom(*::_pbi::DownCast<const OsmAndSubtypesTable*>(
+      &from));
+}
 
-
-void OsmAndSubtypesTable::MergeImpl(::PROTOBUF_NAMESPACE_ID::Message& to_msg, const ::PROTOBUF_NAMESPACE_ID::Message& from_msg) {
-  auto* const _this = static_cast<OsmAndSubtypesTable*>(&to_msg);
-  auto& from = static_cast<const OsmAndSubtypesTable&>(from_msg);
+void OsmAndSubtypesTable::MergeFrom(const OsmAndSubtypesTable& from) {
+  OsmAndSubtypesTable* const _this = this;
   // @@protoc_insertion_point(class_specific_merge_from_start:OsmAnd.OBF.OsmAndSubtypesTable)
   GOOGLE_DCHECK_NE(&from, _this);
   uint32_t cached_has_bits = 0;
   (void) cached_has_bits;
 
   _this->_impl_.subtypes_.MergeFrom(from._impl_.subtypes_);
-  _this->_internal_metadata_.MergeFrom<::PROTOBUF_NAMESPACE_ID::UnknownFieldSet>(from._internal_metadata_);
+  _this->_internal_metadata_.MergeFrom<std::string>(from._internal_metadata_);
 }
 
 void OsmAndSubtypesTable::CopyFrom(const OsmAndSubtypesTable& from) {
@@ -16954,11 +15483,10 @@ void OsmAndSubtypesTable::InternalSwap(OsmAndSubtypesTable* other) {
   _impl_.subtypes_.InternalSwap(&other->_impl_.subtypes_);
 }
 
-::PROTOBUF_NAMESPACE_ID::Metadata OsmAndSubtypesTable::GetMetadata() const {
-  return ::_pbi::AssignDescriptors(
-      &descriptor_table_OBF_2eproto_getter, &descriptor_table_OBF_2eproto_once,
-      file_level_metadata_OBF_2eproto[36]);
+std::string OsmAndSubtypesTable::GetTypeName() const {
+  return "OsmAnd.OBF.OsmAndSubtypesTable";
 }
+
 
 // ===================================================================
 
@@ -16987,12 +15515,12 @@ class OsmAndPoiSubtype::_Internal {
 
 OsmAndPoiSubtype::OsmAndPoiSubtype(::PROTOBUF_NAMESPACE_ID::Arena* arena,
                          bool is_message_owned)
-  : ::PROTOBUF_NAMESPACE_ID::Message(arena, is_message_owned) {
+  : ::PROTOBUF_NAMESPACE_ID::MessageLite(arena, is_message_owned) {
   SharedCtor(arena, is_message_owned);
   // @@protoc_insertion_point(arena_constructor:OsmAnd.OBF.OsmAndPoiSubtype)
 }
 OsmAndPoiSubtype::OsmAndPoiSubtype(const OsmAndPoiSubtype& from)
-  : ::PROTOBUF_NAMESPACE_ID::Message() {
+  : ::PROTOBUF_NAMESPACE_ID::MessageLite() {
   OsmAndPoiSubtype* const _this = this; (void)_this;
   new (&_impl_) Impl_{
       decltype(_impl_._has_bits_){from._impl_._has_bits_}
@@ -17005,7 +15533,7 @@ OsmAndPoiSubtype::OsmAndPoiSubtype(const OsmAndPoiSubtype& from)
     , decltype(_impl_.frequency_){}
     , decltype(_impl_.subtypevaluessize_){}};
 
-  _internal_metadata_.MergeFrom<::PROTOBUF_NAMESPACE_ID::UnknownFieldSet>(from._internal_metadata_);
+  _internal_metadata_.MergeFrom<std::string>(from._internal_metadata_);
   _impl_.name_.InitDefault();
   #ifdef PROTOBUF_FORCE_COPY_DEFAULT_STRING
     _impl_.name_.Set("", GetArenaForAllocation());
@@ -17055,7 +15583,7 @@ inline void OsmAndPoiSubtype::SharedCtor(
 
 OsmAndPoiSubtype::~OsmAndPoiSubtype() {
   // @@protoc_insertion_point(destructor:OsmAnd.OBF.OsmAndPoiSubtype)
-  if (auto *arena = _internal_metadata_.DeleteReturnArena<::PROTOBUF_NAMESPACE_ID::UnknownFieldSet>()) {
+  if (auto *arena = _internal_metadata_.DeleteReturnArena<std::string>()) {
   (void)arena;
     return;
   }
@@ -17097,7 +15625,7 @@ void OsmAndPoiSubtype::Clear() {
         reinterpret_cast<char*>(&_impl_.istext_)) + sizeof(_impl_.subtypevaluessize_));
   }
   _impl_._has_bits_.Clear();
-  _internal_metadata_.Clear<::PROTOBUF_NAMESPACE_ID::UnknownFieldSet>();
+  _internal_metadata_.Clear<std::string>();
 }
 
 const char* OsmAndPoiSubtype::_InternalParse(const char* ptr, ::_pbi::ParseContext* ctx) {
@@ -17113,9 +15641,6 @@ const char* OsmAndPoiSubtype::_InternalParse(const char* ptr, ::_pbi::ParseConte
           auto str = _internal_mutable_name();
           ptr = ::_pbi::InlineGreedyStringParser(str, ptr, ctx);
           CHK_(ptr);
-          #ifndef NDEBUG
-          ::_pbi::VerifyUTF8(str, "OsmAnd.OBF.OsmAndPoiSubtype.name");
-          #endif  // !NDEBUG
         } else
           goto handle_unusual;
         continue;
@@ -17125,9 +15650,6 @@ const char* OsmAndPoiSubtype::_InternalParse(const char* ptr, ::_pbi::ParseConte
           auto str = _internal_mutable_tagname();
           ptr = ::_pbi::InlineGreedyStringParser(str, ptr, ctx);
           CHK_(ptr);
-          #ifndef NDEBUG
-          ::_pbi::VerifyUTF8(str, "OsmAnd.OBF.OsmAndPoiSubtype.tagname");
-          #endif  // !NDEBUG
         } else
           goto handle_unusual;
         continue;
@@ -17183,9 +15705,6 @@ const char* OsmAndPoiSubtype::_InternalParse(const char* ptr, ::_pbi::ParseConte
             auto str = _internal_add_subtypevalue();
             ptr = ::_pbi::InlineGreedyStringParser(str, ptr, ctx);
             CHK_(ptr);
-            #ifndef NDEBUG
-            ::_pbi::VerifyUTF8(str, "OsmAnd.OBF.OsmAndPoiSubtype.subtypeValue");
-            #endif  // !NDEBUG
             if (!ctx->DataAvailable(ptr)) break;
           } while (::PROTOBUF_NAMESPACE_ID::internal::ExpectTag<66>(ptr));
         } else
@@ -17202,7 +15721,7 @@ const char* OsmAndPoiSubtype::_InternalParse(const char* ptr, ::_pbi::ParseConte
     }
     ptr = UnknownFieldParse(
         tag,
-        _internal_metadata_.mutable_unknown_fields<::PROTOBUF_NAMESPACE_ID::UnknownFieldSet>(),
+        _internal_metadata_.mutable_unknown_fields<std::string>(),
         ptr, ctx);
     CHK_(ptr != nullptr);
   }  // while
@@ -17224,20 +15743,12 @@ uint8_t* OsmAndPoiSubtype::_InternalSerialize(
   cached_has_bits = _impl_._has_bits_[0];
   // required string name = 1;
   if (cached_has_bits & 0x00000001u) {
-    ::PROTOBUF_NAMESPACE_ID::internal::WireFormat::VerifyUTF8StringNamedField(
-      this->_internal_name().data(), static_cast<int>(this->_internal_name().length()),
-      ::PROTOBUF_NAMESPACE_ID::internal::WireFormat::SERIALIZE,
-      "OsmAnd.OBF.OsmAndPoiSubtype.name");
     target = stream->WriteStringMaybeAliased(
         1, this->_internal_name(), target);
   }
 
   // optional string tagname = 2;
   if (cached_has_bits & 0x00000002u) {
-    ::PROTOBUF_NAMESPACE_ID::internal::WireFormat::VerifyUTF8StringNamedField(
-      this->_internal_tagname().data(), static_cast<int>(this->_internal_tagname().length()),
-      ::PROTOBUF_NAMESPACE_ID::internal::WireFormat::SERIALIZE,
-      "OsmAnd.OBF.OsmAndPoiSubtype.tagname");
     target = stream->WriteStringMaybeAliased(
         2, this->_internal_tagname(), target);
   }
@@ -17269,16 +15780,12 @@ uint8_t* OsmAndPoiSubtype::_InternalSerialize(
   // repeated string subtypeValue = 8;
   for (int i = 0, n = this->_internal_subtypevalue_size(); i < n; i++) {
     const auto& s = this->_internal_subtypevalue(i);
-    ::PROTOBUF_NAMESPACE_ID::internal::WireFormat::VerifyUTF8StringNamedField(
-      s.data(), static_cast<int>(s.length()),
-      ::PROTOBUF_NAMESPACE_ID::internal::WireFormat::SERIALIZE,
-      "OsmAnd.OBF.OsmAndPoiSubtype.subtypeValue");
     target = stream->WriteString(8, s, target);
   }
 
   if (PROTOBUF_PREDICT_FALSE(_internal_metadata_.have_unknown_fields())) {
-    target = ::_pbi::WireFormat::InternalSerializeUnknownFieldsToArray(
-        _internal_metadata_.unknown_fields<::PROTOBUF_NAMESPACE_ID::UnknownFieldSet>(::PROTOBUF_NAMESPACE_ID::UnknownFieldSet::default_instance), target, stream);
+    target = stream->WriteRaw(_internal_metadata_.unknown_fields<std::string>(::PROTOBUF_NAMESPACE_ID::internal::GetEmptyString).data(),
+        static_cast<int>(_internal_metadata_.unknown_fields<std::string>(::PROTOBUF_NAMESPACE_ID::internal::GetEmptyString).size()), target);
   }
   // @@protoc_insertion_point(serialize_to_array_end:OsmAnd.OBF.OsmAndPoiSubtype)
   return target;
@@ -17359,19 +15866,22 @@ size_t OsmAndPoiSubtype::ByteSizeLong() const {
     }
 
   }
-  return MaybeComputeUnknownFieldsSize(total_size, &_impl_._cached_size_);
+  if (PROTOBUF_PREDICT_FALSE(_internal_metadata_.have_unknown_fields())) {
+    total_size += _internal_metadata_.unknown_fields<std::string>(::PROTOBUF_NAMESPACE_ID::internal::GetEmptyString).size();
+  }
+  int cached_size = ::_pbi::ToCachedSize(total_size);
+  SetCachedSize(cached_size);
+  return total_size;
 }
 
-const ::PROTOBUF_NAMESPACE_ID::Message::ClassData OsmAndPoiSubtype::_class_data_ = {
-    ::PROTOBUF_NAMESPACE_ID::Message::CopyWithSourceCheck,
-    OsmAndPoiSubtype::MergeImpl
-};
-const ::PROTOBUF_NAMESPACE_ID::Message::ClassData*OsmAndPoiSubtype::GetClassData() const { return &_class_data_; }
+void OsmAndPoiSubtype::CheckTypeAndMergeFrom(
+    const ::PROTOBUF_NAMESPACE_ID::MessageLite& from) {
+  MergeFrom(*::_pbi::DownCast<const OsmAndPoiSubtype*>(
+      &from));
+}
 
-
-void OsmAndPoiSubtype::MergeImpl(::PROTOBUF_NAMESPACE_ID::Message& to_msg, const ::PROTOBUF_NAMESPACE_ID::Message& from_msg) {
-  auto* const _this = static_cast<OsmAndPoiSubtype*>(&to_msg);
-  auto& from = static_cast<const OsmAndPoiSubtype&>(from_msg);
+void OsmAndPoiSubtype::MergeFrom(const OsmAndPoiSubtype& from) {
+  OsmAndPoiSubtype* const _this = this;
   // @@protoc_insertion_point(class_specific_merge_from_start:OsmAnd.OBF.OsmAndPoiSubtype)
   GOOGLE_DCHECK_NE(&from, _this);
   uint32_t cached_has_bits = 0;
@@ -17398,7 +15908,7 @@ void OsmAndPoiSubtype::MergeImpl(::PROTOBUF_NAMESPACE_ID::Message& to_msg, const
     }
     _this->_impl_._has_bits_[0] |= cached_has_bits;
   }
-  _this->_internal_metadata_.MergeFrom<::PROTOBUF_NAMESPACE_ID::UnknownFieldSet>(from._internal_metadata_);
+  _this->_internal_metadata_.MergeFrom<std::string>(from._internal_metadata_);
 }
 
 void OsmAndPoiSubtype::CopyFrom(const OsmAndPoiSubtype& from) {
@@ -17437,11 +15947,10 @@ void OsmAndPoiSubtype::InternalSwap(OsmAndPoiSubtype* other) {
           reinterpret_cast<char*>(&other->_impl_.istext_));
 }
 
-::PROTOBUF_NAMESPACE_ID::Metadata OsmAndPoiSubtype::GetMetadata() const {
-  return ::_pbi::AssignDescriptors(
-      &descriptor_table_OBF_2eproto_getter, &descriptor_table_OBF_2eproto_once,
-      file_level_metadata_OBF_2eproto[37]);
+std::string OsmAndPoiSubtype::GetTypeName() const {
+  return "OsmAnd.OBF.OsmAndPoiSubtype";
 }
+
 
 // ===================================================================
 
@@ -17458,12 +15967,12 @@ class OsmAndPoiTagGroup::_Internal {
 
 OsmAndPoiTagGroup::OsmAndPoiTagGroup(::PROTOBUF_NAMESPACE_ID::Arena* arena,
                          bool is_message_owned)
-  : ::PROTOBUF_NAMESPACE_ID::Message(arena, is_message_owned) {
+  : ::PROTOBUF_NAMESPACE_ID::MessageLite(arena, is_message_owned) {
   SharedCtor(arena, is_message_owned);
   // @@protoc_insertion_point(arena_constructor:OsmAnd.OBF.OsmAndPoiTagGroup)
 }
 OsmAndPoiTagGroup::OsmAndPoiTagGroup(const OsmAndPoiTagGroup& from)
-  : ::PROTOBUF_NAMESPACE_ID::Message() {
+  : ::PROTOBUF_NAMESPACE_ID::MessageLite() {
   OsmAndPoiTagGroup* const _this = this; (void)_this;
   new (&_impl_) Impl_{
       decltype(_impl_._has_bits_){from._impl_._has_bits_}
@@ -17471,7 +15980,7 @@ OsmAndPoiTagGroup::OsmAndPoiTagGroup(const OsmAndPoiTagGroup& from)
     , decltype(_impl_.tagvalues_){from._impl_.tagvalues_}
     , decltype(_impl_.id_){}};
 
-  _internal_metadata_.MergeFrom<::PROTOBUF_NAMESPACE_ID::UnknownFieldSet>(from._internal_metadata_);
+  _internal_metadata_.MergeFrom<std::string>(from._internal_metadata_);
   _this->_impl_.id_ = from._impl_.id_;
   // @@protoc_insertion_point(copy_constructor:OsmAnd.OBF.OsmAndPoiTagGroup)
 }
@@ -17490,7 +15999,7 @@ inline void OsmAndPoiTagGroup::SharedCtor(
 
 OsmAndPoiTagGroup::~OsmAndPoiTagGroup() {
   // @@protoc_insertion_point(destructor:OsmAnd.OBF.OsmAndPoiTagGroup)
-  if (auto *arena = _internal_metadata_.DeleteReturnArena<::PROTOBUF_NAMESPACE_ID::UnknownFieldSet>()) {
+  if (auto *arena = _internal_metadata_.DeleteReturnArena<std::string>()) {
   (void)arena;
     return;
   }
@@ -17515,7 +16024,7 @@ void OsmAndPoiTagGroup::Clear() {
   _impl_.tagvalues_.Clear();
   _impl_.id_ = 0u;
   _impl_._has_bits_.Clear();
-  _internal_metadata_.Clear<::PROTOBUF_NAMESPACE_ID::UnknownFieldSet>();
+  _internal_metadata_.Clear<std::string>();
 }
 
 const char* OsmAndPoiTagGroup::_InternalParse(const char* ptr, ::_pbi::ParseContext* ctx) {
@@ -17543,9 +16052,6 @@ const char* OsmAndPoiTagGroup::_InternalParse(const char* ptr, ::_pbi::ParseCont
             auto str = _internal_add_tagvalues();
             ptr = ::_pbi::InlineGreedyStringParser(str, ptr, ctx);
             CHK_(ptr);
-            #ifndef NDEBUG
-            ::_pbi::VerifyUTF8(str, "OsmAnd.OBF.OsmAndPoiTagGroup.tagValues");
-            #endif  // !NDEBUG
             if (!ctx->DataAvailable(ptr)) break;
           } while (::PROTOBUF_NAMESPACE_ID::internal::ExpectTag<42>(ptr));
         } else
@@ -17562,7 +16068,7 @@ const char* OsmAndPoiTagGroup::_InternalParse(const char* ptr, ::_pbi::ParseCont
     }
     ptr = UnknownFieldParse(
         tag,
-        _internal_metadata_.mutable_unknown_fields<::PROTOBUF_NAMESPACE_ID::UnknownFieldSet>(),
+        _internal_metadata_.mutable_unknown_fields<std::string>(),
         ptr, ctx);
     CHK_(ptr != nullptr);
   }  // while
@@ -17591,16 +16097,12 @@ uint8_t* OsmAndPoiTagGroup::_InternalSerialize(
   // repeated string tagValues = 5;
   for (int i = 0, n = this->_internal_tagvalues_size(); i < n; i++) {
     const auto& s = this->_internal_tagvalues(i);
-    ::PROTOBUF_NAMESPACE_ID::internal::WireFormat::VerifyUTF8StringNamedField(
-      s.data(), static_cast<int>(s.length()),
-      ::PROTOBUF_NAMESPACE_ID::internal::WireFormat::SERIALIZE,
-      "OsmAnd.OBF.OsmAndPoiTagGroup.tagValues");
     target = stream->WriteString(5, s, target);
   }
 
   if (PROTOBUF_PREDICT_FALSE(_internal_metadata_.have_unknown_fields())) {
-    target = ::_pbi::WireFormat::InternalSerializeUnknownFieldsToArray(
-        _internal_metadata_.unknown_fields<::PROTOBUF_NAMESPACE_ID::UnknownFieldSet>(::PROTOBUF_NAMESPACE_ID::UnknownFieldSet::default_instance), target, stream);
+    target = stream->WriteRaw(_internal_metadata_.unknown_fields<std::string>(::PROTOBUF_NAMESPACE_ID::internal::GetEmptyString).data(),
+        static_cast<int>(_internal_metadata_.unknown_fields<std::string>(::PROTOBUF_NAMESPACE_ID::internal::GetEmptyString).size()), target);
   }
   // @@protoc_insertion_point(serialize_to_array_end:OsmAnd.OBF.OsmAndPoiTagGroup)
   return target;
@@ -17626,19 +16128,22 @@ size_t OsmAndPoiTagGroup::ByteSizeLong() const {
       _impl_.tagvalues_.Get(i));
   }
 
-  return MaybeComputeUnknownFieldsSize(total_size, &_impl_._cached_size_);
+  if (PROTOBUF_PREDICT_FALSE(_internal_metadata_.have_unknown_fields())) {
+    total_size += _internal_metadata_.unknown_fields<std::string>(::PROTOBUF_NAMESPACE_ID::internal::GetEmptyString).size();
+  }
+  int cached_size = ::_pbi::ToCachedSize(total_size);
+  SetCachedSize(cached_size);
+  return total_size;
 }
 
-const ::PROTOBUF_NAMESPACE_ID::Message::ClassData OsmAndPoiTagGroup::_class_data_ = {
-    ::PROTOBUF_NAMESPACE_ID::Message::CopyWithSourceCheck,
-    OsmAndPoiTagGroup::MergeImpl
-};
-const ::PROTOBUF_NAMESPACE_ID::Message::ClassData*OsmAndPoiTagGroup::GetClassData() const { return &_class_data_; }
+void OsmAndPoiTagGroup::CheckTypeAndMergeFrom(
+    const ::PROTOBUF_NAMESPACE_ID::MessageLite& from) {
+  MergeFrom(*::_pbi::DownCast<const OsmAndPoiTagGroup*>(
+      &from));
+}
 
-
-void OsmAndPoiTagGroup::MergeImpl(::PROTOBUF_NAMESPACE_ID::Message& to_msg, const ::PROTOBUF_NAMESPACE_ID::Message& from_msg) {
-  auto* const _this = static_cast<OsmAndPoiTagGroup*>(&to_msg);
-  auto& from = static_cast<const OsmAndPoiTagGroup&>(from_msg);
+void OsmAndPoiTagGroup::MergeFrom(const OsmAndPoiTagGroup& from) {
+  OsmAndPoiTagGroup* const _this = this;
   // @@protoc_insertion_point(class_specific_merge_from_start:OsmAnd.OBF.OsmAndPoiTagGroup)
   GOOGLE_DCHECK_NE(&from, _this);
   uint32_t cached_has_bits = 0;
@@ -17648,7 +16153,7 @@ void OsmAndPoiTagGroup::MergeImpl(::PROTOBUF_NAMESPACE_ID::Message& to_msg, cons
   if (from._internal_has_id()) {
     _this->_internal_set_id(from._internal_id());
   }
-  _this->_internal_metadata_.MergeFrom<::PROTOBUF_NAMESPACE_ID::UnknownFieldSet>(from._internal_metadata_);
+  _this->_internal_metadata_.MergeFrom<std::string>(from._internal_metadata_);
 }
 
 void OsmAndPoiTagGroup::CopyFrom(const OsmAndPoiTagGroup& from) {
@@ -17671,11 +16176,10 @@ void OsmAndPoiTagGroup::InternalSwap(OsmAndPoiTagGroup* other) {
   swap(_impl_.id_, other->_impl_.id_);
 }
 
-::PROTOBUF_NAMESPACE_ID::Metadata OsmAndPoiTagGroup::GetMetadata() const {
-  return ::_pbi::AssignDescriptors(
-      &descriptor_table_OBF_2eproto_getter, &descriptor_table_OBF_2eproto_once,
-      file_level_metadata_OBF_2eproto[38]);
+std::string OsmAndPoiTagGroup::GetTypeName() const {
+  return "OsmAnd.OBF.OsmAndPoiTagGroup";
 }
+
 
 // ===================================================================
 
@@ -17685,12 +16189,12 @@ class OsmAndPoiTagGroups::_Internal {
 
 OsmAndPoiTagGroups::OsmAndPoiTagGroups(::PROTOBUF_NAMESPACE_ID::Arena* arena,
                          bool is_message_owned)
-  : ::PROTOBUF_NAMESPACE_ID::Message(arena, is_message_owned) {
+  : ::PROTOBUF_NAMESPACE_ID::MessageLite(arena, is_message_owned) {
   SharedCtor(arena, is_message_owned);
   // @@protoc_insertion_point(arena_constructor:OsmAnd.OBF.OsmAndPoiTagGroups)
 }
 OsmAndPoiTagGroups::OsmAndPoiTagGroups(const OsmAndPoiTagGroups& from)
-  : ::PROTOBUF_NAMESPACE_ID::Message() {
+  : ::PROTOBUF_NAMESPACE_ID::MessageLite() {
   OsmAndPoiTagGroups* const _this = this; (void)_this;
   new (&_impl_) Impl_{
       decltype(_impl_.ids_){from._impl_.ids_}
@@ -17698,7 +16202,7 @@ OsmAndPoiTagGroups::OsmAndPoiTagGroups(const OsmAndPoiTagGroups& from)
     , decltype(_impl_.groups_){from._impl_.groups_}
     , /*decltype(_impl_._cached_size_)*/{}};
 
-  _internal_metadata_.MergeFrom<::PROTOBUF_NAMESPACE_ID::UnknownFieldSet>(from._internal_metadata_);
+  _internal_metadata_.MergeFrom<std::string>(from._internal_metadata_);
   // @@protoc_insertion_point(copy_constructor:OsmAnd.OBF.OsmAndPoiTagGroups)
 }
 
@@ -17716,7 +16220,7 @@ inline void OsmAndPoiTagGroups::SharedCtor(
 
 OsmAndPoiTagGroups::~OsmAndPoiTagGroups() {
   // @@protoc_insertion_point(destructor:OsmAnd.OBF.OsmAndPoiTagGroups)
-  if (auto *arena = _internal_metadata_.DeleteReturnArena<::PROTOBUF_NAMESPACE_ID::UnknownFieldSet>()) {
+  if (auto *arena = _internal_metadata_.DeleteReturnArena<std::string>()) {
   (void)arena;
     return;
   }
@@ -17741,7 +16245,7 @@ void OsmAndPoiTagGroups::Clear() {
 
   _impl_.ids_.Clear();
   _impl_.groups_.Clear();
-  _internal_metadata_.Clear<::PROTOBUF_NAMESPACE_ID::UnknownFieldSet>();
+  _internal_metadata_.Clear<std::string>();
 }
 
 const char* OsmAndPoiTagGroups::_InternalParse(const char* ptr, ::_pbi::ParseContext* ctx) {
@@ -17785,7 +16289,7 @@ const char* OsmAndPoiTagGroups::_InternalParse(const char* ptr, ::_pbi::ParseCon
     }
     ptr = UnknownFieldParse(
         tag,
-        _internal_metadata_.mutable_unknown_fields<::PROTOBUF_NAMESPACE_ID::UnknownFieldSet>(),
+        _internal_metadata_.mutable_unknown_fields<std::string>(),
         ptr, ctx);
     CHK_(ptr != nullptr);
   }  // while
@@ -17821,8 +16325,8 @@ uint8_t* OsmAndPoiTagGroups::_InternalSerialize(
   }
 
   if (PROTOBUF_PREDICT_FALSE(_internal_metadata_.have_unknown_fields())) {
-    target = ::_pbi::WireFormat::InternalSerializeUnknownFieldsToArray(
-        _internal_metadata_.unknown_fields<::PROTOBUF_NAMESPACE_ID::UnknownFieldSet>(::PROTOBUF_NAMESPACE_ID::UnknownFieldSet::default_instance), target, stream);
+    target = stream->WriteRaw(_internal_metadata_.unknown_fields<std::string>(::PROTOBUF_NAMESPACE_ID::internal::GetEmptyString).data(),
+        static_cast<int>(_internal_metadata_.unknown_fields<std::string>(::PROTOBUF_NAMESPACE_ID::internal::GetEmptyString).size()), target);
   }
   // @@protoc_insertion_point(serialize_to_array_end:OsmAnd.OBF.OsmAndPoiTagGroups)
   return target;
@@ -17857,19 +16361,22 @@ size_t OsmAndPoiTagGroups::ByteSizeLong() const {
       ::PROTOBUF_NAMESPACE_ID::internal::WireFormatLite::MessageSize(msg);
   }
 
-  return MaybeComputeUnknownFieldsSize(total_size, &_impl_._cached_size_);
+  if (PROTOBUF_PREDICT_FALSE(_internal_metadata_.have_unknown_fields())) {
+    total_size += _internal_metadata_.unknown_fields<std::string>(::PROTOBUF_NAMESPACE_ID::internal::GetEmptyString).size();
+  }
+  int cached_size = ::_pbi::ToCachedSize(total_size);
+  SetCachedSize(cached_size);
+  return total_size;
 }
 
-const ::PROTOBUF_NAMESPACE_ID::Message::ClassData OsmAndPoiTagGroups::_class_data_ = {
-    ::PROTOBUF_NAMESPACE_ID::Message::CopyWithSourceCheck,
-    OsmAndPoiTagGroups::MergeImpl
-};
-const ::PROTOBUF_NAMESPACE_ID::Message::ClassData*OsmAndPoiTagGroups::GetClassData() const { return &_class_data_; }
+void OsmAndPoiTagGroups::CheckTypeAndMergeFrom(
+    const ::PROTOBUF_NAMESPACE_ID::MessageLite& from) {
+  MergeFrom(*::_pbi::DownCast<const OsmAndPoiTagGroups*>(
+      &from));
+}
 
-
-void OsmAndPoiTagGroups::MergeImpl(::PROTOBUF_NAMESPACE_ID::Message& to_msg, const ::PROTOBUF_NAMESPACE_ID::Message& from_msg) {
-  auto* const _this = static_cast<OsmAndPoiTagGroups*>(&to_msg);
-  auto& from = static_cast<const OsmAndPoiTagGroups&>(from_msg);
+void OsmAndPoiTagGroups::MergeFrom(const OsmAndPoiTagGroups& from) {
+  OsmAndPoiTagGroups* const _this = this;
   // @@protoc_insertion_point(class_specific_merge_from_start:OsmAnd.OBF.OsmAndPoiTagGroups)
   GOOGLE_DCHECK_NE(&from, _this);
   uint32_t cached_has_bits = 0;
@@ -17877,7 +16384,7 @@ void OsmAndPoiTagGroups::MergeImpl(::PROTOBUF_NAMESPACE_ID::Message& to_msg, con
 
   _this->_impl_.ids_.MergeFrom(from._impl_.ids_);
   _this->_impl_.groups_.MergeFrom(from._impl_.groups_);
-  _this->_internal_metadata_.MergeFrom<::PROTOBUF_NAMESPACE_ID::UnknownFieldSet>(from._internal_metadata_);
+  _this->_internal_metadata_.MergeFrom<std::string>(from._internal_metadata_);
 }
 
 void OsmAndPoiTagGroups::CopyFrom(const OsmAndPoiTagGroups& from) {
@@ -17900,11 +16407,10 @@ void OsmAndPoiTagGroups::InternalSwap(OsmAndPoiTagGroups* other) {
   _impl_.groups_.InternalSwap(&other->_impl_.groups_);
 }
 
-::PROTOBUF_NAMESPACE_ID::Metadata OsmAndPoiTagGroups::GetMetadata() const {
-  return ::_pbi::AssignDescriptors(
-      &descriptor_table_OBF_2eproto_getter, &descriptor_table_OBF_2eproto_once,
-      file_level_metadata_OBF_2eproto[39]);
+std::string OsmAndPoiTagGroups::GetTypeName() const {
+  return "OsmAnd.OBF.OsmAndPoiTagGroups";
 }
+
 
 // ===================================================================
 
@@ -17946,12 +16452,12 @@ OsmAndPoiBox::_Internal::taggroups(const OsmAndPoiBox* msg) {
 }
 OsmAndPoiBox::OsmAndPoiBox(::PROTOBUF_NAMESPACE_ID::Arena* arena,
                          bool is_message_owned)
-  : ::PROTOBUF_NAMESPACE_ID::Message(arena, is_message_owned) {
+  : ::PROTOBUF_NAMESPACE_ID::MessageLite(arena, is_message_owned) {
   SharedCtor(arena, is_message_owned);
   // @@protoc_insertion_point(arena_constructor:OsmAnd.OBF.OsmAndPoiBox)
 }
 OsmAndPoiBox::OsmAndPoiBox(const OsmAndPoiBox& from)
-  : ::PROTOBUF_NAMESPACE_ID::Message() {
+  : ::PROTOBUF_NAMESPACE_ID::MessageLite() {
   OsmAndPoiBox* const _this = this; (void)_this;
   new (&_impl_) Impl_{
       decltype(_impl_._has_bits_){from._impl_._has_bits_}
@@ -17964,7 +16470,7 @@ OsmAndPoiBox::OsmAndPoiBox(const OsmAndPoiBox& from)
     , decltype(_impl_.top_){}
     , decltype(_impl_.shifttodata_){}};
 
-  _internal_metadata_.MergeFrom<::PROTOBUF_NAMESPACE_ID::UnknownFieldSet>(from._internal_metadata_);
+  _internal_metadata_.MergeFrom<std::string>(from._internal_metadata_);
   if (from._internal_has_categories()) {
     _this->_impl_.categories_ = new ::OsmAnd::OBF::OsmAndPoiCategories(*from._impl_.categories_);
   }
@@ -17996,7 +16502,7 @@ inline void OsmAndPoiBox::SharedCtor(
 
 OsmAndPoiBox::~OsmAndPoiBox() {
   // @@protoc_insertion_point(destructor:OsmAnd.OBF.OsmAndPoiBox)
-  if (auto *arena = _internal_metadata_.DeleteReturnArena<::PROTOBUF_NAMESPACE_ID::UnknownFieldSet>()) {
+  if (auto *arena = _internal_metadata_.DeleteReturnArena<std::string>()) {
   (void)arena;
     return;
   }
@@ -18038,7 +16544,7 @@ void OsmAndPoiBox::Clear() {
         reinterpret_cast<char*>(&_impl_.zoom_)) + sizeof(_impl_.shifttodata_));
   }
   _impl_._has_bits_.Clear();
-  _internal_metadata_.Clear<::PROTOBUF_NAMESPACE_ID::UnknownFieldSet>();
+  _internal_metadata_.Clear<std::string>();
 }
 
 const char* OsmAndPoiBox::_InternalParse(const char* ptr, ::_pbi::ParseContext* ctx) {
@@ -18124,7 +16630,7 @@ const char* OsmAndPoiBox::_InternalParse(const char* ptr, ::_pbi::ParseContext* 
     }
     ptr = UnknownFieldParse(
         tag,
-        _internal_metadata_.mutable_unknown_fields<::PROTOBUF_NAMESPACE_ID::UnknownFieldSet>(),
+        _internal_metadata_.mutable_unknown_fields<std::string>(),
         ptr, ctx);
     CHK_(ptr != nullptr);
   }  // while
@@ -18191,8 +16697,8 @@ uint8_t* OsmAndPoiBox::_InternalSerialize(
   }
 
   if (PROTOBUF_PREDICT_FALSE(_internal_metadata_.have_unknown_fields())) {
-    target = ::_pbi::WireFormat::InternalSerializeUnknownFieldsToArray(
-        _internal_metadata_.unknown_fields<::PROTOBUF_NAMESPACE_ID::UnknownFieldSet>(::PROTOBUF_NAMESPACE_ID::UnknownFieldSet::default_instance), target, stream);
+    target = stream->WriteRaw(_internal_metadata_.unknown_fields<std::string>(::PROTOBUF_NAMESPACE_ID::internal::GetEmptyString).data(),
+        static_cast<int>(_internal_metadata_.unknown_fields<std::string>(::PROTOBUF_NAMESPACE_ID::internal::GetEmptyString).size()), target);
   }
   // @@protoc_insertion_point(serialize_to_array_end:OsmAnd.OBF.OsmAndPoiBox)
   return target;
@@ -18269,19 +16775,22 @@ size_t OsmAndPoiBox::ByteSizeLong() const {
     total_size += 1 + 4;
   }
 
-  return MaybeComputeUnknownFieldsSize(total_size, &_impl_._cached_size_);
+  if (PROTOBUF_PREDICT_FALSE(_internal_metadata_.have_unknown_fields())) {
+    total_size += _internal_metadata_.unknown_fields<std::string>(::PROTOBUF_NAMESPACE_ID::internal::GetEmptyString).size();
+  }
+  int cached_size = ::_pbi::ToCachedSize(total_size);
+  SetCachedSize(cached_size);
+  return total_size;
 }
 
-const ::PROTOBUF_NAMESPACE_ID::Message::ClassData OsmAndPoiBox::_class_data_ = {
-    ::PROTOBUF_NAMESPACE_ID::Message::CopyWithSourceCheck,
-    OsmAndPoiBox::MergeImpl
-};
-const ::PROTOBUF_NAMESPACE_ID::Message::ClassData*OsmAndPoiBox::GetClassData() const { return &_class_data_; }
+void OsmAndPoiBox::CheckTypeAndMergeFrom(
+    const ::PROTOBUF_NAMESPACE_ID::MessageLite& from) {
+  MergeFrom(*::_pbi::DownCast<const OsmAndPoiBox*>(
+      &from));
+}
 
-
-void OsmAndPoiBox::MergeImpl(::PROTOBUF_NAMESPACE_ID::Message& to_msg, const ::PROTOBUF_NAMESPACE_ID::Message& from_msg) {
-  auto* const _this = static_cast<OsmAndPoiBox*>(&to_msg);
-  auto& from = static_cast<const OsmAndPoiBox&>(from_msg);
+void OsmAndPoiBox::MergeFrom(const OsmAndPoiBox& from) {
+  OsmAndPoiBox* const _this = this;
   // @@protoc_insertion_point(class_specific_merge_from_start:OsmAnd.OBF.OsmAndPoiBox)
   GOOGLE_DCHECK_NE(&from, _this);
   uint32_t cached_has_bits = 0;
@@ -18312,7 +16821,7 @@ void OsmAndPoiBox::MergeImpl(::PROTOBUF_NAMESPACE_ID::Message& to_msg, const ::P
     }
     _this->_impl_._has_bits_[0] |= cached_has_bits;
   }
-  _this->_internal_metadata_.MergeFrom<::PROTOBUF_NAMESPACE_ID::UnknownFieldSet>(from._internal_metadata_);
+  _this->_internal_metadata_.MergeFrom<std::string>(from._internal_metadata_);
 }
 
 void OsmAndPoiBox::CopyFrom(const OsmAndPoiBox& from) {
@@ -18345,11 +16854,10 @@ void OsmAndPoiBox::InternalSwap(OsmAndPoiBox* other) {
           reinterpret_cast<char*>(&other->_impl_.categories_));
 }
 
-::PROTOBUF_NAMESPACE_ID::Metadata OsmAndPoiBox::GetMetadata() const {
-  return ::_pbi::AssignDescriptors(
-      &descriptor_table_OBF_2eproto_getter, &descriptor_table_OBF_2eproto_once,
-      file_level_metadata_OBF_2eproto[40]);
+std::string OsmAndPoiBox::GetTypeName() const {
+  return "OsmAnd.OBF.OsmAndPoiBox";
 }
+
 
 // ===================================================================
 
@@ -18359,19 +16867,19 @@ class OsmAndPoiCategories::_Internal {
 
 OsmAndPoiCategories::OsmAndPoiCategories(::PROTOBUF_NAMESPACE_ID::Arena* arena,
                          bool is_message_owned)
-  : ::PROTOBUF_NAMESPACE_ID::Message(arena, is_message_owned) {
+  : ::PROTOBUF_NAMESPACE_ID::MessageLite(arena, is_message_owned) {
   SharedCtor(arena, is_message_owned);
   // @@protoc_insertion_point(arena_constructor:OsmAnd.OBF.OsmAndPoiCategories)
 }
 OsmAndPoiCategories::OsmAndPoiCategories(const OsmAndPoiCategories& from)
-  : ::PROTOBUF_NAMESPACE_ID::Message() {
+  : ::PROTOBUF_NAMESPACE_ID::MessageLite() {
   OsmAndPoiCategories* const _this = this; (void)_this;
   new (&_impl_) Impl_{
       decltype(_impl_.categories_){from._impl_.categories_}
     , decltype(_impl_.subcategories_){from._impl_.subcategories_}
     , /*decltype(_impl_._cached_size_)*/{}};
 
-  _internal_metadata_.MergeFrom<::PROTOBUF_NAMESPACE_ID::UnknownFieldSet>(from._internal_metadata_);
+  _internal_metadata_.MergeFrom<std::string>(from._internal_metadata_);
   // @@protoc_insertion_point(copy_constructor:OsmAnd.OBF.OsmAndPoiCategories)
 }
 
@@ -18388,7 +16896,7 @@ inline void OsmAndPoiCategories::SharedCtor(
 
 OsmAndPoiCategories::~OsmAndPoiCategories() {
   // @@protoc_insertion_point(destructor:OsmAnd.OBF.OsmAndPoiCategories)
-  if (auto *arena = _internal_metadata_.DeleteReturnArena<::PROTOBUF_NAMESPACE_ID::UnknownFieldSet>()) {
+  if (auto *arena = _internal_metadata_.DeleteReturnArena<std::string>()) {
   (void)arena;
     return;
   }
@@ -18413,7 +16921,7 @@ void OsmAndPoiCategories::Clear() {
 
   _impl_.categories_.Clear();
   _impl_.subcategories_.Clear();
-  _internal_metadata_.Clear<::PROTOBUF_NAMESPACE_ID::UnknownFieldSet>();
+  _internal_metadata_.Clear<std::string>();
 }
 
 const char* OsmAndPoiCategories::_InternalParse(const char* ptr, ::_pbi::ParseContext* ctx) {
@@ -18465,7 +16973,7 @@ const char* OsmAndPoiCategories::_InternalParse(const char* ptr, ::_pbi::ParseCo
     }
     ptr = UnknownFieldParse(
         tag,
-        _internal_metadata_.mutable_unknown_fields<::PROTOBUF_NAMESPACE_ID::UnknownFieldSet>(),
+        _internal_metadata_.mutable_unknown_fields<std::string>(),
         ptr, ctx);
     CHK_(ptr != nullptr);
   }  // while
@@ -18496,8 +17004,8 @@ uint8_t* OsmAndPoiCategories::_InternalSerialize(
   }
 
   if (PROTOBUF_PREDICT_FALSE(_internal_metadata_.have_unknown_fields())) {
-    target = ::_pbi::WireFormat::InternalSerializeUnknownFieldsToArray(
-        _internal_metadata_.unknown_fields<::PROTOBUF_NAMESPACE_ID::UnknownFieldSet>(::PROTOBUF_NAMESPACE_ID::UnknownFieldSet::default_instance), target, stream);
+    target = stream->WriteRaw(_internal_metadata_.unknown_fields<std::string>(::PROTOBUF_NAMESPACE_ID::internal::GetEmptyString).data(),
+        static_cast<int>(_internal_metadata_.unknown_fields<std::string>(::PROTOBUF_NAMESPACE_ID::internal::GetEmptyString).size()), target);
   }
   // @@protoc_insertion_point(serialize_to_array_end:OsmAnd.OBF.OsmAndPoiCategories)
   return target;
@@ -18529,19 +17037,22 @@ size_t OsmAndPoiCategories::ByteSizeLong() const {
     total_size += data_size;
   }
 
-  return MaybeComputeUnknownFieldsSize(total_size, &_impl_._cached_size_);
+  if (PROTOBUF_PREDICT_FALSE(_internal_metadata_.have_unknown_fields())) {
+    total_size += _internal_metadata_.unknown_fields<std::string>(::PROTOBUF_NAMESPACE_ID::internal::GetEmptyString).size();
+  }
+  int cached_size = ::_pbi::ToCachedSize(total_size);
+  SetCachedSize(cached_size);
+  return total_size;
 }
 
-const ::PROTOBUF_NAMESPACE_ID::Message::ClassData OsmAndPoiCategories::_class_data_ = {
-    ::PROTOBUF_NAMESPACE_ID::Message::CopyWithSourceCheck,
-    OsmAndPoiCategories::MergeImpl
-};
-const ::PROTOBUF_NAMESPACE_ID::Message::ClassData*OsmAndPoiCategories::GetClassData() const { return &_class_data_; }
+void OsmAndPoiCategories::CheckTypeAndMergeFrom(
+    const ::PROTOBUF_NAMESPACE_ID::MessageLite& from) {
+  MergeFrom(*::_pbi::DownCast<const OsmAndPoiCategories*>(
+      &from));
+}
 
-
-void OsmAndPoiCategories::MergeImpl(::PROTOBUF_NAMESPACE_ID::Message& to_msg, const ::PROTOBUF_NAMESPACE_ID::Message& from_msg) {
-  auto* const _this = static_cast<OsmAndPoiCategories*>(&to_msg);
-  auto& from = static_cast<const OsmAndPoiCategories&>(from_msg);
+void OsmAndPoiCategories::MergeFrom(const OsmAndPoiCategories& from) {
+  OsmAndPoiCategories* const _this = this;
   // @@protoc_insertion_point(class_specific_merge_from_start:OsmAnd.OBF.OsmAndPoiCategories)
   GOOGLE_DCHECK_NE(&from, _this);
   uint32_t cached_has_bits = 0;
@@ -18549,7 +17060,7 @@ void OsmAndPoiCategories::MergeImpl(::PROTOBUF_NAMESPACE_ID::Message& to_msg, co
 
   _this->_impl_.categories_.MergeFrom(from._impl_.categories_);
   _this->_impl_.subcategories_.MergeFrom(from._impl_.subcategories_);
-  _this->_internal_metadata_.MergeFrom<::PROTOBUF_NAMESPACE_ID::UnknownFieldSet>(from._internal_metadata_);
+  _this->_internal_metadata_.MergeFrom<std::string>(from._internal_metadata_);
 }
 
 void OsmAndPoiCategories::CopyFrom(const OsmAndPoiCategories& from) {
@@ -18570,11 +17081,10 @@ void OsmAndPoiCategories::InternalSwap(OsmAndPoiCategories* other) {
   _impl_.subcategories_.InternalSwap(&other->_impl_.subcategories_);
 }
 
-::PROTOBUF_NAMESPACE_ID::Metadata OsmAndPoiCategories::GetMetadata() const {
-  return ::_pbi::AssignDescriptors(
-      &descriptor_table_OBF_2eproto_getter, &descriptor_table_OBF_2eproto_once,
-      file_level_metadata_OBF_2eproto[41]);
+std::string OsmAndPoiCategories::GetTypeName() const {
+  return "OsmAnd.OBF.OsmAndPoiCategories";
 }
+
 
 // ===================================================================
 
@@ -18594,12 +17104,12 @@ class OsmAndPoiBoxData::_Internal {
 
 OsmAndPoiBoxData::OsmAndPoiBoxData(::PROTOBUF_NAMESPACE_ID::Arena* arena,
                          bool is_message_owned)
-  : ::PROTOBUF_NAMESPACE_ID::Message(arena, is_message_owned) {
+  : ::PROTOBUF_NAMESPACE_ID::MessageLite(arena, is_message_owned) {
   SharedCtor(arena, is_message_owned);
   // @@protoc_insertion_point(arena_constructor:OsmAnd.OBF.OsmAndPoiBoxData)
 }
 OsmAndPoiBoxData::OsmAndPoiBoxData(const OsmAndPoiBoxData& from)
-  : ::PROTOBUF_NAMESPACE_ID::Message() {
+  : ::PROTOBUF_NAMESPACE_ID::MessageLite() {
   OsmAndPoiBoxData* const _this = this; (void)_this;
   new (&_impl_) Impl_{
       decltype(_impl_._has_bits_){from._impl_._has_bits_}
@@ -18609,7 +17119,7 @@ OsmAndPoiBoxData::OsmAndPoiBoxData(const OsmAndPoiBoxData& from)
     , decltype(_impl_.x_){}
     , decltype(_impl_.y_){}};
 
-  _internal_metadata_.MergeFrom<::PROTOBUF_NAMESPACE_ID::UnknownFieldSet>(from._internal_metadata_);
+  _internal_metadata_.MergeFrom<std::string>(from._internal_metadata_);
   ::memcpy(&_impl_.zoom_, &from._impl_.zoom_,
     static_cast<size_t>(reinterpret_cast<char*>(&_impl_.y_) -
     reinterpret_cast<char*>(&_impl_.zoom_)) + sizeof(_impl_.y_));
@@ -18632,7 +17142,7 @@ inline void OsmAndPoiBoxData::SharedCtor(
 
 OsmAndPoiBoxData::~OsmAndPoiBoxData() {
   // @@protoc_insertion_point(destructor:OsmAnd.OBF.OsmAndPoiBoxData)
-  if (auto *arena = _internal_metadata_.DeleteReturnArena<::PROTOBUF_NAMESPACE_ID::UnknownFieldSet>()) {
+  if (auto *arena = _internal_metadata_.DeleteReturnArena<std::string>()) {
   (void)arena;
     return;
   }
@@ -18662,7 +17172,7 @@ void OsmAndPoiBoxData::Clear() {
         reinterpret_cast<char*>(&_impl_.zoom_)) + sizeof(_impl_.y_));
   }
   _impl_._has_bits_.Clear();
-  _internal_metadata_.Clear<::PROTOBUF_NAMESPACE_ID::UnknownFieldSet>();
+  _internal_metadata_.Clear<std::string>();
 }
 
 const char* OsmAndPoiBoxData::_InternalParse(const char* ptr, ::_pbi::ParseContext* ctx) {
@@ -18723,7 +17233,7 @@ const char* OsmAndPoiBoxData::_InternalParse(const char* ptr, ::_pbi::ParseConte
     }
     ptr = UnknownFieldParse(
         tag,
-        _internal_metadata_.mutable_unknown_fields<::PROTOBUF_NAMESPACE_ID::UnknownFieldSet>(),
+        _internal_metadata_.mutable_unknown_fields<std::string>(),
         ptr, ctx);
     CHK_(ptr != nullptr);
   }  // while
@@ -18770,8 +17280,8 @@ uint8_t* OsmAndPoiBoxData::_InternalSerialize(
   }
 
   if (PROTOBUF_PREDICT_FALSE(_internal_metadata_.have_unknown_fields())) {
-    target = ::_pbi::WireFormat::InternalSerializeUnknownFieldsToArray(
-        _internal_metadata_.unknown_fields<::PROTOBUF_NAMESPACE_ID::UnknownFieldSet>(::PROTOBUF_NAMESPACE_ID::UnknownFieldSet::default_instance), target, stream);
+    target = stream->WriteRaw(_internal_metadata_.unknown_fields<std::string>(::PROTOBUF_NAMESPACE_ID::internal::GetEmptyString).data(),
+        static_cast<int>(_internal_metadata_.unknown_fields<std::string>(::PROTOBUF_NAMESPACE_ID::internal::GetEmptyString).size()), target);
   }
   // @@protoc_insertion_point(serialize_to_array_end:OsmAnd.OBF.OsmAndPoiBoxData)
   return target;
@@ -18810,19 +17320,22 @@ size_t OsmAndPoiBoxData::ByteSizeLong() const {
     }
 
   }
-  return MaybeComputeUnknownFieldsSize(total_size, &_impl_._cached_size_);
+  if (PROTOBUF_PREDICT_FALSE(_internal_metadata_.have_unknown_fields())) {
+    total_size += _internal_metadata_.unknown_fields<std::string>(::PROTOBUF_NAMESPACE_ID::internal::GetEmptyString).size();
+  }
+  int cached_size = ::_pbi::ToCachedSize(total_size);
+  SetCachedSize(cached_size);
+  return total_size;
 }
 
-const ::PROTOBUF_NAMESPACE_ID::Message::ClassData OsmAndPoiBoxData::_class_data_ = {
-    ::PROTOBUF_NAMESPACE_ID::Message::CopyWithSourceCheck,
-    OsmAndPoiBoxData::MergeImpl
-};
-const ::PROTOBUF_NAMESPACE_ID::Message::ClassData*OsmAndPoiBoxData::GetClassData() const { return &_class_data_; }
+void OsmAndPoiBoxData::CheckTypeAndMergeFrom(
+    const ::PROTOBUF_NAMESPACE_ID::MessageLite& from) {
+  MergeFrom(*::_pbi::DownCast<const OsmAndPoiBoxData*>(
+      &from));
+}
 
-
-void OsmAndPoiBoxData::MergeImpl(::PROTOBUF_NAMESPACE_ID::Message& to_msg, const ::PROTOBUF_NAMESPACE_ID::Message& from_msg) {
-  auto* const _this = static_cast<OsmAndPoiBoxData*>(&to_msg);
-  auto& from = static_cast<const OsmAndPoiBoxData&>(from_msg);
+void OsmAndPoiBoxData::MergeFrom(const OsmAndPoiBoxData& from) {
+  OsmAndPoiBoxData* const _this = this;
   // @@protoc_insertion_point(class_specific_merge_from_start:OsmAnd.OBF.OsmAndPoiBoxData)
   GOOGLE_DCHECK_NE(&from, _this);
   uint32_t cached_has_bits = 0;
@@ -18842,7 +17355,7 @@ void OsmAndPoiBoxData::MergeImpl(::PROTOBUF_NAMESPACE_ID::Message& to_msg, const
     }
     _this->_impl_._has_bits_[0] |= cached_has_bits;
   }
-  _this->_internal_metadata_.MergeFrom<::PROTOBUF_NAMESPACE_ID::UnknownFieldSet>(from._internal_metadata_);
+  _this->_internal_metadata_.MergeFrom<std::string>(from._internal_metadata_);
 }
 
 void OsmAndPoiBoxData::CopyFrom(const OsmAndPoiBoxData& from) {
@@ -18871,11 +17384,10 @@ void OsmAndPoiBoxData::InternalSwap(OsmAndPoiBoxData* other) {
           reinterpret_cast<char*>(&other->_impl_.zoom_));
 }
 
-::PROTOBUF_NAMESPACE_ID::Metadata OsmAndPoiBoxData::GetMetadata() const {
-  return ::_pbi::AssignDescriptors(
-      &descriptor_table_OBF_2eproto_getter, &descriptor_table_OBF_2eproto_once,
-      file_level_metadata_OBF_2eproto[42]);
+std::string OsmAndPoiBoxData::GetTypeName() const {
+  return "OsmAnd.OBF.OsmAndPoiBoxData";
 }
+
 
 // ===================================================================
 
@@ -18919,12 +17431,12 @@ class OsmAndPoiBoxDataAtom::_Internal {
 
 OsmAndPoiBoxDataAtom::OsmAndPoiBoxDataAtom(::PROTOBUF_NAMESPACE_ID::Arena* arena,
                          bool is_message_owned)
-  : ::PROTOBUF_NAMESPACE_ID::Message(arena, is_message_owned) {
+  : ::PROTOBUF_NAMESPACE_ID::MessageLite(arena, is_message_owned) {
   SharedCtor(arena, is_message_owned);
   // @@protoc_insertion_point(arena_constructor:OsmAnd.OBF.OsmAndPoiBoxDataAtom)
 }
 OsmAndPoiBoxDataAtom::OsmAndPoiBoxDataAtom(const OsmAndPoiBoxDataAtom& from)
-  : ::PROTOBUF_NAMESPACE_ID::Message() {
+  : ::PROTOBUF_NAMESPACE_ID::MessageLite() {
   OsmAndPoiBoxDataAtom* const _this = this; (void)_this;
   new (&_impl_) Impl_{
       decltype(_impl_._has_bits_){from._impl_._has_bits_}
@@ -18946,7 +17458,7 @@ OsmAndPoiBoxDataAtom::OsmAndPoiBoxDataAtom(const OsmAndPoiBoxDataAtom& from)
     , decltype(_impl_.id_){}
     , decltype(_impl_.precisionxy_){}};
 
-  _internal_metadata_.MergeFrom<::PROTOBUF_NAMESPACE_ID::UnknownFieldSet>(from._internal_metadata_);
+  _internal_metadata_.MergeFrom<std::string>(from._internal_metadata_);
   _impl_.name_.InitDefault();
   #ifdef PROTOBUF_FORCE_COPY_DEFAULT_STRING
     _impl_.name_.Set("", GetArenaForAllocation());
@@ -19053,7 +17565,7 @@ inline void OsmAndPoiBoxDataAtom::SharedCtor(
 
 OsmAndPoiBoxDataAtom::~OsmAndPoiBoxDataAtom() {
   // @@protoc_insertion_point(destructor:OsmAnd.OBF.OsmAndPoiBoxDataAtom)
-  if (auto *arena = _internal_metadata_.DeleteReturnArena<::PROTOBUF_NAMESPACE_ID::UnknownFieldSet>()) {
+  if (auto *arena = _internal_metadata_.DeleteReturnArena<std::string>()) {
   (void)arena;
     return;
   }
@@ -19122,7 +17634,7 @@ void OsmAndPoiBoxDataAtom::Clear() {
         reinterpret_cast<char*>(&_impl_.id_)) + sizeof(_impl_.precisionxy_));
   }
   _impl_._has_bits_.Clear();
-  _internal_metadata_.Clear<::PROTOBUF_NAMESPACE_ID::UnknownFieldSet>();
+  _internal_metadata_.Clear<std::string>();
 }
 
 const char* OsmAndPoiBoxDataAtom::_InternalParse(const char* ptr, ::_pbi::ParseContext* ctx) {
@@ -19188,9 +17700,6 @@ const char* OsmAndPoiBoxDataAtom::_InternalParse(const char* ptr, ::_pbi::ParseC
           auto str = _internal_mutable_name();
           ptr = ::_pbi::InlineGreedyStringParser(str, ptr, ctx);
           CHK_(ptr);
-          #ifndef NDEBUG
-          ::_pbi::VerifyUTF8(str, "OsmAnd.OBF.OsmAndPoiBoxDataAtom.name");
-          #endif  // !NDEBUG
         } else
           goto handle_unusual;
         continue;
@@ -19200,9 +17709,6 @@ const char* OsmAndPoiBoxDataAtom::_InternalParse(const char* ptr, ::_pbi::ParseC
           auto str = _internal_mutable_nameen();
           ptr = ::_pbi::InlineGreedyStringParser(str, ptr, ctx);
           CHK_(ptr);
-          #ifndef NDEBUG
-          ::_pbi::VerifyUTF8(str, "OsmAnd.OBF.OsmAndPoiBoxDataAtom.nameEn");
-          #endif  // !NDEBUG
         } else
           goto handle_unusual;
         continue;
@@ -19221,9 +17727,6 @@ const char* OsmAndPoiBoxDataAtom::_InternalParse(const char* ptr, ::_pbi::ParseC
           auto str = _internal_mutable_openinghours();
           ptr = ::_pbi::InlineGreedyStringParser(str, ptr, ctx);
           CHK_(ptr);
-          #ifndef NDEBUG
-          ::_pbi::VerifyUTF8(str, "OsmAnd.OBF.OsmAndPoiBoxDataAtom.openingHours");
-          #endif  // !NDEBUG
         } else
           goto handle_unusual;
         continue;
@@ -19233,9 +17736,6 @@ const char* OsmAndPoiBoxDataAtom::_InternalParse(const char* ptr, ::_pbi::ParseC
           auto str = _internal_mutable_site();
           ptr = ::_pbi::InlineGreedyStringParser(str, ptr, ctx);
           CHK_(ptr);
-          #ifndef NDEBUG
-          ::_pbi::VerifyUTF8(str, "OsmAnd.OBF.OsmAndPoiBoxDataAtom.site");
-          #endif  // !NDEBUG
         } else
           goto handle_unusual;
         continue;
@@ -19245,9 +17745,6 @@ const char* OsmAndPoiBoxDataAtom::_InternalParse(const char* ptr, ::_pbi::ParseC
           auto str = _internal_mutable_phone();
           ptr = ::_pbi::InlineGreedyStringParser(str, ptr, ctx);
           CHK_(ptr);
-          #ifndef NDEBUG
-          ::_pbi::VerifyUTF8(str, "OsmAnd.OBF.OsmAndPoiBoxDataAtom.phone");
-          #endif  // !NDEBUG
         } else
           goto handle_unusual;
         continue;
@@ -19257,9 +17754,6 @@ const char* OsmAndPoiBoxDataAtom::_InternalParse(const char* ptr, ::_pbi::ParseC
           auto str = _internal_mutable_note();
           ptr = ::_pbi::InlineGreedyStringParser(str, ptr, ctx);
           CHK_(ptr);
-          #ifndef NDEBUG
-          ::_pbi::VerifyUTF8(str, "OsmAnd.OBF.OsmAndPoiBoxDataAtom.note");
-          #endif  // !NDEBUG
         } else
           goto handle_unusual;
         continue;
@@ -19288,9 +17782,6 @@ const char* OsmAndPoiBoxDataAtom::_InternalParse(const char* ptr, ::_pbi::ParseC
             auto str = _internal_add_textvalues();
             ptr = ::_pbi::InlineGreedyStringParser(str, ptr, ctx);
             CHK_(ptr);
-            #ifndef NDEBUG
-            ::_pbi::VerifyUTF8(str, "OsmAnd.OBF.OsmAndPoiBoxDataAtom.textValues");
-            #endif  // !NDEBUG
             if (!ctx->DataAvailable(ptr)) break;
           } while (::PROTOBUF_NAMESPACE_ID::internal::ExpectTag<122>(ptr));
         } else
@@ -19327,7 +17818,7 @@ const char* OsmAndPoiBoxDataAtom::_InternalParse(const char* ptr, ::_pbi::ParseC
     }
     ptr = UnknownFieldParse(
         tag,
-        _internal_metadata_.mutable_unknown_fields<::PROTOBUF_NAMESPACE_ID::UnknownFieldSet>(),
+        _internal_metadata_.mutable_unknown_fields<std::string>(),
         ptr, ctx);
     CHK_(ptr != nullptr);
   }  // while
@@ -19373,20 +17864,12 @@ uint8_t* OsmAndPoiBoxDataAtom::_InternalSerialize(
 
   // optional string name = 6;
   if (cached_has_bits & 0x00000001u) {
-    ::PROTOBUF_NAMESPACE_ID::internal::WireFormat::VerifyUTF8StringNamedField(
-      this->_internal_name().data(), static_cast<int>(this->_internal_name().length()),
-      ::PROTOBUF_NAMESPACE_ID::internal::WireFormat::SERIALIZE,
-      "OsmAnd.OBF.OsmAndPoiBoxDataAtom.name");
     target = stream->WriteStringMaybeAliased(
         6, this->_internal_name(), target);
   }
 
   // optional string nameEn = 7;
   if (cached_has_bits & 0x00000002u) {
-    ::PROTOBUF_NAMESPACE_ID::internal::WireFormat::VerifyUTF8StringNamedField(
-      this->_internal_nameen().data(), static_cast<int>(this->_internal_nameen().length()),
-      ::PROTOBUF_NAMESPACE_ID::internal::WireFormat::SERIALIZE,
-      "OsmAnd.OBF.OsmAndPoiBoxDataAtom.nameEn");
     target = stream->WriteStringMaybeAliased(
         7, this->_internal_nameen(), target);
   }
@@ -19399,40 +17882,24 @@ uint8_t* OsmAndPoiBoxDataAtom::_InternalSerialize(
 
   // optional string openingHours = 10;
   if (cached_has_bits & 0x00000004u) {
-    ::PROTOBUF_NAMESPACE_ID::internal::WireFormat::VerifyUTF8StringNamedField(
-      this->_internal_openinghours().data(), static_cast<int>(this->_internal_openinghours().length()),
-      ::PROTOBUF_NAMESPACE_ID::internal::WireFormat::SERIALIZE,
-      "OsmAnd.OBF.OsmAndPoiBoxDataAtom.openingHours");
     target = stream->WriteStringMaybeAliased(
         10, this->_internal_openinghours(), target);
   }
 
   // optional string site = 11;
   if (cached_has_bits & 0x00000008u) {
-    ::PROTOBUF_NAMESPACE_ID::internal::WireFormat::VerifyUTF8StringNamedField(
-      this->_internal_site().data(), static_cast<int>(this->_internal_site().length()),
-      ::PROTOBUF_NAMESPACE_ID::internal::WireFormat::SERIALIZE,
-      "OsmAnd.OBF.OsmAndPoiBoxDataAtom.site");
     target = stream->WriteStringMaybeAliased(
         11, this->_internal_site(), target);
   }
 
   // optional string phone = 12;
   if (cached_has_bits & 0x00000010u) {
-    ::PROTOBUF_NAMESPACE_ID::internal::WireFormat::VerifyUTF8StringNamedField(
-      this->_internal_phone().data(), static_cast<int>(this->_internal_phone().length()),
-      ::PROTOBUF_NAMESPACE_ID::internal::WireFormat::SERIALIZE,
-      "OsmAnd.OBF.OsmAndPoiBoxDataAtom.phone");
     target = stream->WriteStringMaybeAliased(
         12, this->_internal_phone(), target);
   }
 
   // optional string note = 13;
   if (cached_has_bits & 0x00000020u) {
-    ::PROTOBUF_NAMESPACE_ID::internal::WireFormat::VerifyUTF8StringNamedField(
-      this->_internal_note().data(), static_cast<int>(this->_internal_note().length()),
-      ::PROTOBUF_NAMESPACE_ID::internal::WireFormat::SERIALIZE,
-      "OsmAnd.OBF.OsmAndPoiBoxDataAtom.note");
     target = stream->WriteStringMaybeAliased(
         13, this->_internal_note(), target);
   }
@@ -19446,10 +17913,6 @@ uint8_t* OsmAndPoiBoxDataAtom::_InternalSerialize(
   // repeated string textValues = 15;
   for (int i = 0, n = this->_internal_textvalues_size(); i < n; i++) {
     const auto& s = this->_internal_textvalues(i);
-    ::PROTOBUF_NAMESPACE_ID::internal::WireFormat::VerifyUTF8StringNamedField(
-      s.data(), static_cast<int>(s.length()),
-      ::PROTOBUF_NAMESPACE_ID::internal::WireFormat::SERIALIZE,
-      "OsmAnd.OBF.OsmAndPoiBoxDataAtom.textValues");
     target = stream->WriteString(15, s, target);
   }
 
@@ -19469,8 +17932,8 @@ uint8_t* OsmAndPoiBoxDataAtom::_InternalSerialize(
   }
 
   if (PROTOBUF_PREDICT_FALSE(_internal_metadata_.have_unknown_fields())) {
-    target = ::_pbi::WireFormat::InternalSerializeUnknownFieldsToArray(
-        _internal_metadata_.unknown_fields<::PROTOBUF_NAMESPACE_ID::UnknownFieldSet>(::PROTOBUF_NAMESPACE_ID::UnknownFieldSet::default_instance), target, stream);
+    target = stream->WriteRaw(_internal_metadata_.unknown_fields<std::string>(::PROTOBUF_NAMESPACE_ID::internal::GetEmptyString).data(),
+        static_cast<int>(_internal_metadata_.unknown_fields<std::string>(::PROTOBUF_NAMESPACE_ID::internal::GetEmptyString).size()), target);
   }
   // @@protoc_insertion_point(serialize_to_array_end:OsmAnd.OBF.OsmAndPoiBoxDataAtom)
   return target;
@@ -19618,19 +18081,22 @@ size_t OsmAndPoiBoxDataAtom::ByteSizeLong() const {
     }
 
   }
-  return MaybeComputeUnknownFieldsSize(total_size, &_impl_._cached_size_);
+  if (PROTOBUF_PREDICT_FALSE(_internal_metadata_.have_unknown_fields())) {
+    total_size += _internal_metadata_.unknown_fields<std::string>(::PROTOBUF_NAMESPACE_ID::internal::GetEmptyString).size();
+  }
+  int cached_size = ::_pbi::ToCachedSize(total_size);
+  SetCachedSize(cached_size);
+  return total_size;
 }
 
-const ::PROTOBUF_NAMESPACE_ID::Message::ClassData OsmAndPoiBoxDataAtom::_class_data_ = {
-    ::PROTOBUF_NAMESPACE_ID::Message::CopyWithSourceCheck,
-    OsmAndPoiBoxDataAtom::MergeImpl
-};
-const ::PROTOBUF_NAMESPACE_ID::Message::ClassData*OsmAndPoiBoxDataAtom::GetClassData() const { return &_class_data_; }
+void OsmAndPoiBoxDataAtom::CheckTypeAndMergeFrom(
+    const ::PROTOBUF_NAMESPACE_ID::MessageLite& from) {
+  MergeFrom(*::_pbi::DownCast<const OsmAndPoiBoxDataAtom*>(
+      &from));
+}
 
-
-void OsmAndPoiBoxDataAtom::MergeImpl(::PROTOBUF_NAMESPACE_ID::Message& to_msg, const ::PROTOBUF_NAMESPACE_ID::Message& from_msg) {
-  auto* const _this = static_cast<OsmAndPoiBoxDataAtom*>(&to_msg);
-  auto& from = static_cast<const OsmAndPoiBoxDataAtom&>(from_msg);
+void OsmAndPoiBoxDataAtom::MergeFrom(const OsmAndPoiBoxDataAtom& from) {
+  OsmAndPoiBoxDataAtom* const _this = this;
   // @@protoc_insertion_point(class_specific_merge_from_start:OsmAnd.OBF.OsmAndPoiBoxDataAtom)
   GOOGLE_DCHECK_NE(&from, _this);
   uint32_t cached_has_bits = 0;
@@ -19678,7 +18144,7 @@ void OsmAndPoiBoxDataAtom::MergeImpl(::PROTOBUF_NAMESPACE_ID::Message& to_msg, c
     }
     _this->_impl_._has_bits_[0] |= cached_has_bits;
   }
-  _this->_internal_metadata_.MergeFrom<::PROTOBUF_NAMESPACE_ID::UnknownFieldSet>(from._internal_metadata_);
+  _this->_internal_metadata_.MergeFrom<std::string>(from._internal_metadata_);
 }
 
 void OsmAndPoiBoxDataAtom::CopyFrom(const OsmAndPoiBoxDataAtom& from) {
@@ -19736,11 +18202,10 @@ void OsmAndPoiBoxDataAtom::InternalSwap(OsmAndPoiBoxDataAtom* other) {
           reinterpret_cast<char*>(&other->_impl_.dx_));
 }
 
-::PROTOBUF_NAMESPACE_ID::Metadata OsmAndPoiBoxDataAtom::GetMetadata() const {
-  return ::_pbi::AssignDescriptors(
-      &descriptor_table_OBF_2eproto_getter, &descriptor_table_OBF_2eproto_once,
-      file_level_metadata_OBF_2eproto[43]);
+std::string OsmAndPoiBoxDataAtom::GetTypeName() const {
+  return "OsmAnd.OBF.OsmAndPoiBoxDataAtom";
 }
+
 
 // ===================================================================
 
@@ -19750,18 +18215,18 @@ class IdTable::_Internal {
 
 IdTable::IdTable(::PROTOBUF_NAMESPACE_ID::Arena* arena,
                          bool is_message_owned)
-  : ::PROTOBUF_NAMESPACE_ID::Message(arena, is_message_owned) {
+  : ::PROTOBUF_NAMESPACE_ID::MessageLite(arena, is_message_owned) {
   SharedCtor(arena, is_message_owned);
   // @@protoc_insertion_point(arena_constructor:OsmAnd.OBF.IdTable)
 }
 IdTable::IdTable(const IdTable& from)
-  : ::PROTOBUF_NAMESPACE_ID::Message() {
+  : ::PROTOBUF_NAMESPACE_ID::MessageLite() {
   IdTable* const _this = this; (void)_this;
   new (&_impl_) Impl_{
       decltype(_impl_.routeid_){from._impl_.routeid_}
     , /*decltype(_impl_._cached_size_)*/{}};
 
-  _internal_metadata_.MergeFrom<::PROTOBUF_NAMESPACE_ID::UnknownFieldSet>(from._internal_metadata_);
+  _internal_metadata_.MergeFrom<std::string>(from._internal_metadata_);
   // @@protoc_insertion_point(copy_constructor:OsmAnd.OBF.IdTable)
 }
 
@@ -19777,7 +18242,7 @@ inline void IdTable::SharedCtor(
 
 IdTable::~IdTable() {
   // @@protoc_insertion_point(destructor:OsmAnd.OBF.IdTable)
-  if (auto *arena = _internal_metadata_.DeleteReturnArena<::PROTOBUF_NAMESPACE_ID::UnknownFieldSet>()) {
+  if (auto *arena = _internal_metadata_.DeleteReturnArena<std::string>()) {
   (void)arena;
     return;
   }
@@ -19800,7 +18265,7 @@ void IdTable::Clear() {
   (void) cached_has_bits;
 
   _impl_.routeid_.Clear();
-  _internal_metadata_.Clear<::PROTOBUF_NAMESPACE_ID::UnknownFieldSet>();
+  _internal_metadata_.Clear<std::string>();
 }
 
 const char* IdTable::_InternalParse(const char* ptr, ::_pbi::ParseContext* ctx) {
@@ -19836,7 +18301,7 @@ const char* IdTable::_InternalParse(const char* ptr, ::_pbi::ParseContext* ctx) 
     }
     ptr = UnknownFieldParse(
         tag,
-        _internal_metadata_.mutable_unknown_fields<::PROTOBUF_NAMESPACE_ID::UnknownFieldSet>(),
+        _internal_metadata_.mutable_unknown_fields<std::string>(),
         ptr, ctx);
     CHK_(ptr != nullptr);
   }  // while
@@ -19861,8 +18326,8 @@ uint8_t* IdTable::_InternalSerialize(
   }
 
   if (PROTOBUF_PREDICT_FALSE(_internal_metadata_.have_unknown_fields())) {
-    target = ::_pbi::WireFormat::InternalSerializeUnknownFieldsToArray(
-        _internal_metadata_.unknown_fields<::PROTOBUF_NAMESPACE_ID::UnknownFieldSet>(::PROTOBUF_NAMESPACE_ID::UnknownFieldSet::default_instance), target, stream);
+    target = stream->WriteRaw(_internal_metadata_.unknown_fields<std::string>(::PROTOBUF_NAMESPACE_ID::internal::GetEmptyString).data(),
+        static_cast<int>(_internal_metadata_.unknown_fields<std::string>(::PROTOBUF_NAMESPACE_ID::internal::GetEmptyString).size()), target);
   }
   // @@protoc_insertion_point(serialize_to_array_end:OsmAnd.OBF.IdTable)
   return target;
@@ -19885,26 +18350,29 @@ size_t IdTable::ByteSizeLong() const {
     total_size += data_size;
   }
 
-  return MaybeComputeUnknownFieldsSize(total_size, &_impl_._cached_size_);
+  if (PROTOBUF_PREDICT_FALSE(_internal_metadata_.have_unknown_fields())) {
+    total_size += _internal_metadata_.unknown_fields<std::string>(::PROTOBUF_NAMESPACE_ID::internal::GetEmptyString).size();
+  }
+  int cached_size = ::_pbi::ToCachedSize(total_size);
+  SetCachedSize(cached_size);
+  return total_size;
 }
 
-const ::PROTOBUF_NAMESPACE_ID::Message::ClassData IdTable::_class_data_ = {
-    ::PROTOBUF_NAMESPACE_ID::Message::CopyWithSourceCheck,
-    IdTable::MergeImpl
-};
-const ::PROTOBUF_NAMESPACE_ID::Message::ClassData*IdTable::GetClassData() const { return &_class_data_; }
+void IdTable::CheckTypeAndMergeFrom(
+    const ::PROTOBUF_NAMESPACE_ID::MessageLite& from) {
+  MergeFrom(*::_pbi::DownCast<const IdTable*>(
+      &from));
+}
 
-
-void IdTable::MergeImpl(::PROTOBUF_NAMESPACE_ID::Message& to_msg, const ::PROTOBUF_NAMESPACE_ID::Message& from_msg) {
-  auto* const _this = static_cast<IdTable*>(&to_msg);
-  auto& from = static_cast<const IdTable&>(from_msg);
+void IdTable::MergeFrom(const IdTable& from) {
+  IdTable* const _this = this;
   // @@protoc_insertion_point(class_specific_merge_from_start:OsmAnd.OBF.IdTable)
   GOOGLE_DCHECK_NE(&from, _this);
   uint32_t cached_has_bits = 0;
   (void) cached_has_bits;
 
   _this->_impl_.routeid_.MergeFrom(from._impl_.routeid_);
-  _this->_internal_metadata_.MergeFrom<::PROTOBUF_NAMESPACE_ID::UnknownFieldSet>(from._internal_metadata_);
+  _this->_internal_metadata_.MergeFrom<std::string>(from._internal_metadata_);
 }
 
 void IdTable::CopyFrom(const IdTable& from) {
@@ -19924,11 +18392,10 @@ void IdTable::InternalSwap(IdTable* other) {
   _impl_.routeid_.InternalSwap(&other->_impl_.routeid_);
 }
 
-::PROTOBUF_NAMESPACE_ID::Metadata IdTable::GetMetadata() const {
-  return ::_pbi::AssignDescriptors(
-      &descriptor_table_OBF_2eproto_getter, &descriptor_table_OBF_2eproto_once,
-      file_level_metadata_OBF_2eproto[44]);
+std::string IdTable::GetTypeName() const {
+  return "OsmAnd.OBF.IdTable";
 }
+
 
 // ===================================================================
 
@@ -19954,12 +18421,12 @@ class RestrictionData::_Internal {
 
 RestrictionData::RestrictionData(::PROTOBUF_NAMESPACE_ID::Arena* arena,
                          bool is_message_owned)
-  : ::PROTOBUF_NAMESPACE_ID::Message(arena, is_message_owned) {
+  : ::PROTOBUF_NAMESPACE_ID::MessageLite(arena, is_message_owned) {
   SharedCtor(arena, is_message_owned);
   // @@protoc_insertion_point(arena_constructor:OsmAnd.OBF.RestrictionData)
 }
 RestrictionData::RestrictionData(const RestrictionData& from)
-  : ::PROTOBUF_NAMESPACE_ID::Message() {
+  : ::PROTOBUF_NAMESPACE_ID::MessageLite() {
   RestrictionData* const _this = this; (void)_this;
   new (&_impl_) Impl_{
       decltype(_impl_._has_bits_){from._impl_._has_bits_}
@@ -19969,7 +18436,7 @@ RestrictionData::RestrictionData(const RestrictionData& from)
     , decltype(_impl_.to_){}
     , decltype(_impl_.via_){}};
 
-  _internal_metadata_.MergeFrom<::PROTOBUF_NAMESPACE_ID::UnknownFieldSet>(from._internal_metadata_);
+  _internal_metadata_.MergeFrom<std::string>(from._internal_metadata_);
   ::memcpy(&_impl_.type_, &from._impl_.type_,
     static_cast<size_t>(reinterpret_cast<char*>(&_impl_.via_) -
     reinterpret_cast<char*>(&_impl_.type_)) + sizeof(_impl_.via_));
@@ -19992,7 +18459,7 @@ inline void RestrictionData::SharedCtor(
 
 RestrictionData::~RestrictionData() {
   // @@protoc_insertion_point(destructor:OsmAnd.OBF.RestrictionData)
-  if (auto *arena = _internal_metadata_.DeleteReturnArena<::PROTOBUF_NAMESPACE_ID::UnknownFieldSet>()) {
+  if (auto *arena = _internal_metadata_.DeleteReturnArena<std::string>()) {
   (void)arena;
     return;
   }
@@ -20020,7 +18487,7 @@ void RestrictionData::Clear() {
         reinterpret_cast<char*>(&_impl_.type_)) + sizeof(_impl_.via_));
   }
   _impl_._has_bits_.Clear();
-  _internal_metadata_.Clear<::PROTOBUF_NAMESPACE_ID::UnknownFieldSet>();
+  _internal_metadata_.Clear<std::string>();
 }
 
 const char* RestrictionData::_InternalParse(const char* ptr, ::_pbi::ParseContext* ctx) {
@@ -20077,7 +18544,7 @@ const char* RestrictionData::_InternalParse(const char* ptr, ::_pbi::ParseContex
     }
     ptr = UnknownFieldParse(
         tag,
-        _internal_metadata_.mutable_unknown_fields<::PROTOBUF_NAMESPACE_ID::UnknownFieldSet>(),
+        _internal_metadata_.mutable_unknown_fields<std::string>(),
         ptr, ctx);
     CHK_(ptr != nullptr);
   }  // while
@@ -20122,8 +18589,8 @@ uint8_t* RestrictionData::_InternalSerialize(
   }
 
   if (PROTOBUF_PREDICT_FALSE(_internal_metadata_.have_unknown_fields())) {
-    target = ::_pbi::WireFormat::InternalSerializeUnknownFieldsToArray(
-        _internal_metadata_.unknown_fields<::PROTOBUF_NAMESPACE_ID::UnknownFieldSet>(::PROTOBUF_NAMESPACE_ID::UnknownFieldSet::default_instance), target, stream);
+    target = stream->WriteRaw(_internal_metadata_.unknown_fields<std::string>(::PROTOBUF_NAMESPACE_ID::internal::GetEmptyString).data(),
+        static_cast<int>(_internal_metadata_.unknown_fields<std::string>(::PROTOBUF_NAMESPACE_ID::internal::GetEmptyString).size()), target);
   }
   // @@protoc_insertion_point(serialize_to_array_end:OsmAnd.OBF.RestrictionData)
   return target;
@@ -20177,19 +18644,22 @@ size_t RestrictionData::ByteSizeLong() const {
     total_size += ::_pbi::WireFormatLite::Int32SizePlusOne(this->_internal_via());
   }
 
-  return MaybeComputeUnknownFieldsSize(total_size, &_impl_._cached_size_);
+  if (PROTOBUF_PREDICT_FALSE(_internal_metadata_.have_unknown_fields())) {
+    total_size += _internal_metadata_.unknown_fields<std::string>(::PROTOBUF_NAMESPACE_ID::internal::GetEmptyString).size();
+  }
+  int cached_size = ::_pbi::ToCachedSize(total_size);
+  SetCachedSize(cached_size);
+  return total_size;
 }
 
-const ::PROTOBUF_NAMESPACE_ID::Message::ClassData RestrictionData::_class_data_ = {
-    ::PROTOBUF_NAMESPACE_ID::Message::CopyWithSourceCheck,
-    RestrictionData::MergeImpl
-};
-const ::PROTOBUF_NAMESPACE_ID::Message::ClassData*RestrictionData::GetClassData() const { return &_class_data_; }
+void RestrictionData::CheckTypeAndMergeFrom(
+    const ::PROTOBUF_NAMESPACE_ID::MessageLite& from) {
+  MergeFrom(*::_pbi::DownCast<const RestrictionData*>(
+      &from));
+}
 
-
-void RestrictionData::MergeImpl(::PROTOBUF_NAMESPACE_ID::Message& to_msg, const ::PROTOBUF_NAMESPACE_ID::Message& from_msg) {
-  auto* const _this = static_cast<RestrictionData*>(&to_msg);
-  auto& from = static_cast<const RestrictionData&>(from_msg);
+void RestrictionData::MergeFrom(const RestrictionData& from) {
+  RestrictionData* const _this = this;
   // @@protoc_insertion_point(class_specific_merge_from_start:OsmAnd.OBF.RestrictionData)
   GOOGLE_DCHECK_NE(&from, _this);
   uint32_t cached_has_bits = 0;
@@ -20211,7 +18681,7 @@ void RestrictionData::MergeImpl(::PROTOBUF_NAMESPACE_ID::Message& to_msg, const 
     }
     _this->_impl_._has_bits_[0] |= cached_has_bits;
   }
-  _this->_internal_metadata_.MergeFrom<::PROTOBUF_NAMESPACE_ID::UnknownFieldSet>(from._internal_metadata_);
+  _this->_internal_metadata_.MergeFrom<std::string>(from._internal_metadata_);
 }
 
 void RestrictionData::CopyFrom(const RestrictionData& from) {
@@ -20238,11 +18708,10 @@ void RestrictionData::InternalSwap(RestrictionData* other) {
           reinterpret_cast<char*>(&other->_impl_.type_));
 }
 
-::PROTOBUF_NAMESPACE_ID::Metadata RestrictionData::GetMetadata() const {
-  return ::_pbi::AssignDescriptors(
-      &descriptor_table_OBF_2eproto_getter, &descriptor_table_OBF_2eproto_once,
-      file_level_metadata_OBF_2eproto[45]);
+std::string RestrictionData::GetTypeName() const {
+  return "OsmAnd.OBF.RestrictionData";
 }
+
 
 // ===================================================================
 
@@ -20274,12 +18743,12 @@ class RouteData::_Internal {
 
 RouteData::RouteData(::PROTOBUF_NAMESPACE_ID::Arena* arena,
                          bool is_message_owned)
-  : ::PROTOBUF_NAMESPACE_ID::Message(arena, is_message_owned) {
+  : ::PROTOBUF_NAMESPACE_ID::MessageLite(arena, is_message_owned) {
   SharedCtor(arena, is_message_owned);
   // @@protoc_insertion_point(arena_constructor:OsmAnd.OBF.RouteData)
 }
 RouteData::RouteData(const RouteData& from)
-  : ::PROTOBUF_NAMESPACE_ID::Message() {
+  : ::PROTOBUF_NAMESPACE_ID::MessageLite() {
   RouteData* const _this = this; (void)_this;
   new (&_impl_) Impl_{
       decltype(_impl_._has_bits_){from._impl_._has_bits_}
@@ -20291,7 +18760,7 @@ RouteData::RouteData(const RouteData& from)
     , decltype(_impl_.stringnames_){}
     , decltype(_impl_.routeid_){}};
 
-  _internal_metadata_.MergeFrom<::PROTOBUF_NAMESPACE_ID::UnknownFieldSet>(from._internal_metadata_);
+  _internal_metadata_.MergeFrom<std::string>(from._internal_metadata_);
   _impl_.points_.InitDefault();
   #ifdef PROTOBUF_FORCE_COPY_DEFAULT_STRING
     _impl_.points_.Set("", GetArenaForAllocation());
@@ -20374,7 +18843,7 @@ inline void RouteData::SharedCtor(
 
 RouteData::~RouteData() {
   // @@protoc_insertion_point(destructor:OsmAnd.OBF.RouteData)
-  if (auto *arena = _internal_metadata_.DeleteReturnArena<::PROTOBUF_NAMESPACE_ID::UnknownFieldSet>()) {
+  if (auto *arena = _internal_metadata_.DeleteReturnArena<std::string>()) {
   (void)arena;
     return;
   }
@@ -20420,7 +18889,7 @@ void RouteData::Clear() {
   }
   _impl_.routeid_ = 0;
   _impl_._has_bits_.Clear();
-  _internal_metadata_.Clear<::PROTOBUF_NAMESPACE_ID::UnknownFieldSet>();
+  _internal_metadata_.Clear<std::string>();
 }
 
 const char* RouteData::_InternalParse(const char* ptr, ::_pbi::ParseContext* ctx) {
@@ -20495,7 +18964,7 @@ const char* RouteData::_InternalParse(const char* ptr, ::_pbi::ParseContext* ctx
     }
     ptr = UnknownFieldParse(
         tag,
-        _internal_metadata_.mutable_unknown_fields<::PROTOBUF_NAMESPACE_ID::UnknownFieldSet>(),
+        _internal_metadata_.mutable_unknown_fields<std::string>(),
         ptr, ctx);
     CHK_(ptr != nullptr);
   }  // while
@@ -20552,8 +19021,8 @@ uint8_t* RouteData::_InternalSerialize(
   }
 
   if (PROTOBUF_PREDICT_FALSE(_internal_metadata_.have_unknown_fields())) {
-    target = ::_pbi::WireFormat::InternalSerializeUnknownFieldsToArray(
-        _internal_metadata_.unknown_fields<::PROTOBUF_NAMESPACE_ID::UnknownFieldSet>(::PROTOBUF_NAMESPACE_ID::UnknownFieldSet::default_instance), target, stream);
+    target = stream->WriteRaw(_internal_metadata_.unknown_fields<std::string>(::PROTOBUF_NAMESPACE_ID::internal::GetEmptyString).data(),
+        static_cast<int>(_internal_metadata_.unknown_fields<std::string>(::PROTOBUF_NAMESPACE_ID::internal::GetEmptyString).size()), target);
   }
   // @@protoc_insertion_point(serialize_to_array_end:OsmAnd.OBF.RouteData)
   return target;
@@ -20633,19 +19102,22 @@ size_t RouteData::ByteSizeLong() const {
         this->_internal_stringnames());
   }
 
-  return MaybeComputeUnknownFieldsSize(total_size, &_impl_._cached_size_);
+  if (PROTOBUF_PREDICT_FALSE(_internal_metadata_.have_unknown_fields())) {
+    total_size += _internal_metadata_.unknown_fields<std::string>(::PROTOBUF_NAMESPACE_ID::internal::GetEmptyString).size();
+  }
+  int cached_size = ::_pbi::ToCachedSize(total_size);
+  SetCachedSize(cached_size);
+  return total_size;
 }
 
-const ::PROTOBUF_NAMESPACE_ID::Message::ClassData RouteData::_class_data_ = {
-    ::PROTOBUF_NAMESPACE_ID::Message::CopyWithSourceCheck,
-    RouteData::MergeImpl
-};
-const ::PROTOBUF_NAMESPACE_ID::Message::ClassData*RouteData::GetClassData() const { return &_class_data_; }
+void RouteData::CheckTypeAndMergeFrom(
+    const ::PROTOBUF_NAMESPACE_ID::MessageLite& from) {
+  MergeFrom(*::_pbi::DownCast<const RouteData*>(
+      &from));
+}
 
-
-void RouteData::MergeImpl(::PROTOBUF_NAMESPACE_ID::Message& to_msg, const ::PROTOBUF_NAMESPACE_ID::Message& from_msg) {
-  auto* const _this = static_cast<RouteData*>(&to_msg);
-  auto& from = static_cast<const RouteData&>(from_msg);
+void RouteData::MergeFrom(const RouteData& from) {
+  RouteData* const _this = this;
   // @@protoc_insertion_point(class_specific_merge_from_start:OsmAnd.OBF.RouteData)
   GOOGLE_DCHECK_NE(&from, _this);
   uint32_t cached_has_bits = 0;
@@ -20673,7 +19145,7 @@ void RouteData::MergeImpl(::PROTOBUF_NAMESPACE_ID::Message& to_msg, const ::PROT
     }
     _this->_impl_._has_bits_[0] |= cached_has_bits;
   }
-  _this->_internal_metadata_.MergeFrom<::PROTOBUF_NAMESPACE_ID::UnknownFieldSet>(from._internal_metadata_);
+  _this->_internal_metadata_.MergeFrom<std::string>(from._internal_metadata_);
 }
 
 void RouteData::CopyFrom(const RouteData& from) {
@@ -20717,11 +19189,10 @@ void RouteData::InternalSwap(RouteData* other) {
   swap(_impl_.routeid_, other->_impl_.routeid_);
 }
 
-::PROTOBUF_NAMESPACE_ID::Metadata RouteData::GetMetadata() const {
-  return ::_pbi::AssignDescriptors(
-      &descriptor_table_OBF_2eproto_getter, &descriptor_table_OBF_2eproto_once,
-      file_level_metadata_OBF_2eproto[46]);
+std::string RouteData::GetTypeName() const {
+  return "OsmAnd.OBF.RouteData";
 }
+
 
 // ===================================================================
 
@@ -20744,12 +19215,12 @@ class OsmAndRoutingIndex_RouteEncodingRule::_Internal {
 
 OsmAndRoutingIndex_RouteEncodingRule::OsmAndRoutingIndex_RouteEncodingRule(::PROTOBUF_NAMESPACE_ID::Arena* arena,
                          bool is_message_owned)
-  : ::PROTOBUF_NAMESPACE_ID::Message(arena, is_message_owned) {
+  : ::PROTOBUF_NAMESPACE_ID::MessageLite(arena, is_message_owned) {
   SharedCtor(arena, is_message_owned);
   // @@protoc_insertion_point(arena_constructor:OsmAnd.OBF.OsmAndRoutingIndex.RouteEncodingRule)
 }
 OsmAndRoutingIndex_RouteEncodingRule::OsmAndRoutingIndex_RouteEncodingRule(const OsmAndRoutingIndex_RouteEncodingRule& from)
-  : ::PROTOBUF_NAMESPACE_ID::Message() {
+  : ::PROTOBUF_NAMESPACE_ID::MessageLite() {
   OsmAndRoutingIndex_RouteEncodingRule* const _this = this; (void)_this;
   new (&_impl_) Impl_{
       decltype(_impl_._has_bits_){from._impl_._has_bits_}
@@ -20758,7 +19229,7 @@ OsmAndRoutingIndex_RouteEncodingRule::OsmAndRoutingIndex_RouteEncodingRule(const
     , decltype(_impl_.value_){}
     , decltype(_impl_.id_){}};
 
-  _internal_metadata_.MergeFrom<::PROTOBUF_NAMESPACE_ID::UnknownFieldSet>(from._internal_metadata_);
+  _internal_metadata_.MergeFrom<std::string>(from._internal_metadata_);
   _impl_.tag_.InitDefault();
   #ifdef PROTOBUF_FORCE_COPY_DEFAULT_STRING
     _impl_.tag_.Set("", GetArenaForAllocation());
@@ -20802,7 +19273,7 @@ inline void OsmAndRoutingIndex_RouteEncodingRule::SharedCtor(
 
 OsmAndRoutingIndex_RouteEncodingRule::~OsmAndRoutingIndex_RouteEncodingRule() {
   // @@protoc_insertion_point(destructor:OsmAnd.OBF.OsmAndRoutingIndex.RouteEncodingRule)
-  if (auto *arena = _internal_metadata_.DeleteReturnArena<::PROTOBUF_NAMESPACE_ID::UnknownFieldSet>()) {
+  if (auto *arena = _internal_metadata_.DeleteReturnArena<std::string>()) {
   (void)arena;
     return;
   }
@@ -20836,7 +19307,7 @@ void OsmAndRoutingIndex_RouteEncodingRule::Clear() {
   }
   _impl_.id_ = 0u;
   _impl_._has_bits_.Clear();
-  _internal_metadata_.Clear<::PROTOBUF_NAMESPACE_ID::UnknownFieldSet>();
+  _internal_metadata_.Clear<std::string>();
 }
 
 const char* OsmAndRoutingIndex_RouteEncodingRule::_InternalParse(const char* ptr, ::_pbi::ParseContext* ctx) {
@@ -20852,9 +19323,6 @@ const char* OsmAndRoutingIndex_RouteEncodingRule::_InternalParse(const char* ptr
           auto str = _internal_mutable_tag();
           ptr = ::_pbi::InlineGreedyStringParser(str, ptr, ctx);
           CHK_(ptr);
-          #ifndef NDEBUG
-          ::_pbi::VerifyUTF8(str, "OsmAnd.OBF.OsmAndRoutingIndex.RouteEncodingRule.tag");
-          #endif  // !NDEBUG
         } else
           goto handle_unusual;
         continue;
@@ -20864,9 +19332,6 @@ const char* OsmAndRoutingIndex_RouteEncodingRule::_InternalParse(const char* ptr
           auto str = _internal_mutable_value();
           ptr = ::_pbi::InlineGreedyStringParser(str, ptr, ctx);
           CHK_(ptr);
-          #ifndef NDEBUG
-          ::_pbi::VerifyUTF8(str, "OsmAnd.OBF.OsmAndRoutingIndex.RouteEncodingRule.value");
-          #endif  // !NDEBUG
         } else
           goto handle_unusual;
         continue;
@@ -20890,7 +19355,7 @@ const char* OsmAndRoutingIndex_RouteEncodingRule::_InternalParse(const char* ptr
     }
     ptr = UnknownFieldParse(
         tag,
-        _internal_metadata_.mutable_unknown_fields<::PROTOBUF_NAMESPACE_ID::UnknownFieldSet>(),
+        _internal_metadata_.mutable_unknown_fields<std::string>(),
         ptr, ctx);
     CHK_(ptr != nullptr);
   }  // while
@@ -20912,20 +19377,12 @@ uint8_t* OsmAndRoutingIndex_RouteEncodingRule::_InternalSerialize(
   cached_has_bits = _impl_._has_bits_[0];
   // required string tag = 3;
   if (cached_has_bits & 0x00000001u) {
-    ::PROTOBUF_NAMESPACE_ID::internal::WireFormat::VerifyUTF8StringNamedField(
-      this->_internal_tag().data(), static_cast<int>(this->_internal_tag().length()),
-      ::PROTOBUF_NAMESPACE_ID::internal::WireFormat::SERIALIZE,
-      "OsmAnd.OBF.OsmAndRoutingIndex.RouteEncodingRule.tag");
     target = stream->WriteStringMaybeAliased(
         3, this->_internal_tag(), target);
   }
 
   // required string value = 5;
   if (cached_has_bits & 0x00000002u) {
-    ::PROTOBUF_NAMESPACE_ID::internal::WireFormat::VerifyUTF8StringNamedField(
-      this->_internal_value().data(), static_cast<int>(this->_internal_value().length()),
-      ::PROTOBUF_NAMESPACE_ID::internal::WireFormat::SERIALIZE,
-      "OsmAnd.OBF.OsmAndRoutingIndex.RouteEncodingRule.value");
     target = stream->WriteStringMaybeAliased(
         5, this->_internal_value(), target);
   }
@@ -20937,8 +19394,8 @@ uint8_t* OsmAndRoutingIndex_RouteEncodingRule::_InternalSerialize(
   }
 
   if (PROTOBUF_PREDICT_FALSE(_internal_metadata_.have_unknown_fields())) {
-    target = ::_pbi::WireFormat::InternalSerializeUnknownFieldsToArray(
-        _internal_metadata_.unknown_fields<::PROTOBUF_NAMESPACE_ID::UnknownFieldSet>(::PROTOBUF_NAMESPACE_ID::UnknownFieldSet::default_instance), target, stream);
+    target = stream->WriteRaw(_internal_metadata_.unknown_fields<std::string>(::PROTOBUF_NAMESPACE_ID::internal::GetEmptyString).data(),
+        static_cast<int>(_internal_metadata_.unknown_fields<std::string>(::PROTOBUF_NAMESPACE_ID::internal::GetEmptyString).size()), target);
   }
   // @@protoc_insertion_point(serialize_to_array_end:OsmAnd.OBF.OsmAndRoutingIndex.RouteEncodingRule)
   return target;
@@ -20992,19 +19449,22 @@ size_t OsmAndRoutingIndex_RouteEncodingRule::ByteSizeLong() const {
     total_size += ::_pbi::WireFormatLite::UInt32SizePlusOne(this->_internal_id());
   }
 
-  return MaybeComputeUnknownFieldsSize(total_size, &_impl_._cached_size_);
+  if (PROTOBUF_PREDICT_FALSE(_internal_metadata_.have_unknown_fields())) {
+    total_size += _internal_metadata_.unknown_fields<std::string>(::PROTOBUF_NAMESPACE_ID::internal::GetEmptyString).size();
+  }
+  int cached_size = ::_pbi::ToCachedSize(total_size);
+  SetCachedSize(cached_size);
+  return total_size;
 }
 
-const ::PROTOBUF_NAMESPACE_ID::Message::ClassData OsmAndRoutingIndex_RouteEncodingRule::_class_data_ = {
-    ::PROTOBUF_NAMESPACE_ID::Message::CopyWithSourceCheck,
-    OsmAndRoutingIndex_RouteEncodingRule::MergeImpl
-};
-const ::PROTOBUF_NAMESPACE_ID::Message::ClassData*OsmAndRoutingIndex_RouteEncodingRule::GetClassData() const { return &_class_data_; }
+void OsmAndRoutingIndex_RouteEncodingRule::CheckTypeAndMergeFrom(
+    const ::PROTOBUF_NAMESPACE_ID::MessageLite& from) {
+  MergeFrom(*::_pbi::DownCast<const OsmAndRoutingIndex_RouteEncodingRule*>(
+      &from));
+}
 
-
-void OsmAndRoutingIndex_RouteEncodingRule::MergeImpl(::PROTOBUF_NAMESPACE_ID::Message& to_msg, const ::PROTOBUF_NAMESPACE_ID::Message& from_msg) {
-  auto* const _this = static_cast<OsmAndRoutingIndex_RouteEncodingRule*>(&to_msg);
-  auto& from = static_cast<const OsmAndRoutingIndex_RouteEncodingRule&>(from_msg);
+void OsmAndRoutingIndex_RouteEncodingRule::MergeFrom(const OsmAndRoutingIndex_RouteEncodingRule& from) {
+  OsmAndRoutingIndex_RouteEncodingRule* const _this = this;
   // @@protoc_insertion_point(class_specific_merge_from_start:OsmAnd.OBF.OsmAndRoutingIndex.RouteEncodingRule)
   GOOGLE_DCHECK_NE(&from, _this);
   uint32_t cached_has_bits = 0;
@@ -21023,7 +19483,7 @@ void OsmAndRoutingIndex_RouteEncodingRule::MergeImpl(::PROTOBUF_NAMESPACE_ID::Me
     }
     _this->_impl_._has_bits_[0] |= cached_has_bits;
   }
-  _this->_internal_metadata_.MergeFrom<::PROTOBUF_NAMESPACE_ID::UnknownFieldSet>(from._internal_metadata_);
+  _this->_internal_metadata_.MergeFrom<std::string>(from._internal_metadata_);
 }
 
 void OsmAndRoutingIndex_RouteEncodingRule::CopyFrom(const OsmAndRoutingIndex_RouteEncodingRule& from) {
@@ -21055,11 +19515,10 @@ void OsmAndRoutingIndex_RouteEncodingRule::InternalSwap(OsmAndRoutingIndex_Route
   swap(_impl_.id_, other->_impl_.id_);
 }
 
-::PROTOBUF_NAMESPACE_ID::Metadata OsmAndRoutingIndex_RouteEncodingRule::GetMetadata() const {
-  return ::_pbi::AssignDescriptors(
-      &descriptor_table_OBF_2eproto_getter, &descriptor_table_OBF_2eproto_once,
-      file_level_metadata_OBF_2eproto[47]);
+std::string OsmAndRoutingIndex_RouteEncodingRule::GetTypeName() const {
+  return "OsmAnd.OBF.OsmAndRoutingIndex.RouteEncodingRule";
 }
+
 
 // ===================================================================
 
@@ -21088,12 +19547,12 @@ class OsmAndRoutingIndex_RouteDataBox::_Internal {
 
 OsmAndRoutingIndex_RouteDataBox::OsmAndRoutingIndex_RouteDataBox(::PROTOBUF_NAMESPACE_ID::Arena* arena,
                          bool is_message_owned)
-  : ::PROTOBUF_NAMESPACE_ID::Message(arena, is_message_owned) {
+  : ::PROTOBUF_NAMESPACE_ID::MessageLite(arena, is_message_owned) {
   SharedCtor(arena, is_message_owned);
   // @@protoc_insertion_point(arena_constructor:OsmAnd.OBF.OsmAndRoutingIndex.RouteDataBox)
 }
 OsmAndRoutingIndex_RouteDataBox::OsmAndRoutingIndex_RouteDataBox(const OsmAndRoutingIndex_RouteDataBox& from)
-  : ::PROTOBUF_NAMESPACE_ID::Message() {
+  : ::PROTOBUF_NAMESPACE_ID::MessageLite() {
   OsmAndRoutingIndex_RouteDataBox* const _this = this; (void)_this;
   new (&_impl_) Impl_{
       decltype(_impl_._has_bits_){from._impl_._has_bits_}
@@ -21105,7 +19564,7 @@ OsmAndRoutingIndex_RouteDataBox::OsmAndRoutingIndex_RouteDataBox(const OsmAndRou
     , decltype(_impl_.bottom_){}
     , decltype(_impl_.shifttodata_){}};
 
-  _internal_metadata_.MergeFrom<::PROTOBUF_NAMESPACE_ID::UnknownFieldSet>(from._internal_metadata_);
+  _internal_metadata_.MergeFrom<std::string>(from._internal_metadata_);
   ::memcpy(&_impl_.left_, &from._impl_.left_,
     static_cast<size_t>(reinterpret_cast<char*>(&_impl_.shifttodata_) -
     reinterpret_cast<char*>(&_impl_.left_)) + sizeof(_impl_.shifttodata_));
@@ -21130,7 +19589,7 @@ inline void OsmAndRoutingIndex_RouteDataBox::SharedCtor(
 
 OsmAndRoutingIndex_RouteDataBox::~OsmAndRoutingIndex_RouteDataBox() {
   // @@protoc_insertion_point(destructor:OsmAnd.OBF.OsmAndRoutingIndex.RouteDataBox)
-  if (auto *arena = _internal_metadata_.DeleteReturnArena<::PROTOBUF_NAMESPACE_ID::UnknownFieldSet>()) {
+  if (auto *arena = _internal_metadata_.DeleteReturnArena<std::string>()) {
   (void)arena;
     return;
   }
@@ -21160,7 +19619,7 @@ void OsmAndRoutingIndex_RouteDataBox::Clear() {
         reinterpret_cast<char*>(&_impl_.left_)) + sizeof(_impl_.shifttodata_));
   }
   _impl_._has_bits_.Clear();
-  _internal_metadata_.Clear<::PROTOBUF_NAMESPACE_ID::UnknownFieldSet>();
+  _internal_metadata_.Clear<std::string>();
 }
 
 const char* OsmAndRoutingIndex_RouteDataBox::_InternalParse(const char* ptr, ::_pbi::ParseContext* ctx) {
@@ -21239,7 +19698,7 @@ const char* OsmAndRoutingIndex_RouteDataBox::_InternalParse(const char* ptr, ::_
     }
     ptr = UnknownFieldParse(
         tag,
-        _internal_metadata_.mutable_unknown_fields<::PROTOBUF_NAMESPACE_ID::UnknownFieldSet>(),
+        _internal_metadata_.mutable_unknown_fields<std::string>(),
         ptr, ctx);
     CHK_(ptr != nullptr);
   }  // while
@@ -21298,8 +19757,8 @@ uint8_t* OsmAndRoutingIndex_RouteDataBox::_InternalSerialize(
   }
 
   if (PROTOBUF_PREDICT_FALSE(_internal_metadata_.have_unknown_fields())) {
-    target = ::_pbi::WireFormat::InternalSerializeUnknownFieldsToArray(
-        _internal_metadata_.unknown_fields<::PROTOBUF_NAMESPACE_ID::UnknownFieldSet>(::PROTOBUF_NAMESPACE_ID::UnknownFieldSet::default_instance), target, stream);
+    target = stream->WriteRaw(_internal_metadata_.unknown_fields<std::string>(::PROTOBUF_NAMESPACE_ID::internal::GetEmptyString).data(),
+        static_cast<int>(_internal_metadata_.unknown_fields<std::string>(::PROTOBUF_NAMESPACE_ID::internal::GetEmptyString).size()), target);
   }
   // @@protoc_insertion_point(serialize_to_array_end:OsmAnd.OBF.OsmAndRoutingIndex.RouteDataBox)
   return target;
@@ -21368,19 +19827,22 @@ size_t OsmAndRoutingIndex_RouteDataBox::ByteSizeLong() const {
     total_size += 1 + 4;
   }
 
-  return MaybeComputeUnknownFieldsSize(total_size, &_impl_._cached_size_);
+  if (PROTOBUF_PREDICT_FALSE(_internal_metadata_.have_unknown_fields())) {
+    total_size += _internal_metadata_.unknown_fields<std::string>(::PROTOBUF_NAMESPACE_ID::internal::GetEmptyString).size();
+  }
+  int cached_size = ::_pbi::ToCachedSize(total_size);
+  SetCachedSize(cached_size);
+  return total_size;
 }
 
-const ::PROTOBUF_NAMESPACE_ID::Message::ClassData OsmAndRoutingIndex_RouteDataBox::_class_data_ = {
-    ::PROTOBUF_NAMESPACE_ID::Message::CopyWithSourceCheck,
-    OsmAndRoutingIndex_RouteDataBox::MergeImpl
-};
-const ::PROTOBUF_NAMESPACE_ID::Message::ClassData*OsmAndRoutingIndex_RouteDataBox::GetClassData() const { return &_class_data_; }
+void OsmAndRoutingIndex_RouteDataBox::CheckTypeAndMergeFrom(
+    const ::PROTOBUF_NAMESPACE_ID::MessageLite& from) {
+  MergeFrom(*::_pbi::DownCast<const OsmAndRoutingIndex_RouteDataBox*>(
+      &from));
+}
 
-
-void OsmAndRoutingIndex_RouteDataBox::MergeImpl(::PROTOBUF_NAMESPACE_ID::Message& to_msg, const ::PROTOBUF_NAMESPACE_ID::Message& from_msg) {
-  auto* const _this = static_cast<OsmAndRoutingIndex_RouteDataBox*>(&to_msg);
-  auto& from = static_cast<const OsmAndRoutingIndex_RouteDataBox&>(from_msg);
+void OsmAndRoutingIndex_RouteDataBox::MergeFrom(const OsmAndRoutingIndex_RouteDataBox& from) {
+  OsmAndRoutingIndex_RouteDataBox* const _this = this;
   // @@protoc_insertion_point(class_specific_merge_from_start:OsmAnd.OBF.OsmAndRoutingIndex.RouteDataBox)
   GOOGLE_DCHECK_NE(&from, _this);
   uint32_t cached_has_bits = 0;
@@ -21406,7 +19868,7 @@ void OsmAndRoutingIndex_RouteDataBox::MergeImpl(::PROTOBUF_NAMESPACE_ID::Message
     }
     _this->_impl_._has_bits_[0] |= cached_has_bits;
   }
-  _this->_internal_metadata_.MergeFrom<::PROTOBUF_NAMESPACE_ID::UnknownFieldSet>(from._internal_metadata_);
+  _this->_internal_metadata_.MergeFrom<std::string>(from._internal_metadata_);
 }
 
 void OsmAndRoutingIndex_RouteDataBox::CopyFrom(const OsmAndRoutingIndex_RouteDataBox& from) {
@@ -21436,11 +19898,10 @@ void OsmAndRoutingIndex_RouteDataBox::InternalSwap(OsmAndRoutingIndex_RouteDataB
           reinterpret_cast<char*>(&other->_impl_.left_));
 }
 
-::PROTOBUF_NAMESPACE_ID::Metadata OsmAndRoutingIndex_RouteDataBox::GetMetadata() const {
-  return ::_pbi::AssignDescriptors(
-      &descriptor_table_OBF_2eproto_getter, &descriptor_table_OBF_2eproto_once,
-      file_level_metadata_OBF_2eproto[48]);
+std::string OsmAndRoutingIndex_RouteDataBox::GetTypeName() const {
+  return "OsmAnd.OBF.OsmAndRoutingIndex.RouteDataBox";
 }
+
 
 // ===================================================================
 
@@ -21467,12 +19928,12 @@ OsmAndRoutingIndex_RouteDataBlock::_Internal::stringtable(const OsmAndRoutingInd
 }
 OsmAndRoutingIndex_RouteDataBlock::OsmAndRoutingIndex_RouteDataBlock(::PROTOBUF_NAMESPACE_ID::Arena* arena,
                          bool is_message_owned)
-  : ::PROTOBUF_NAMESPACE_ID::Message(arena, is_message_owned) {
+  : ::PROTOBUF_NAMESPACE_ID::MessageLite(arena, is_message_owned) {
   SharedCtor(arena, is_message_owned);
   // @@protoc_insertion_point(arena_constructor:OsmAnd.OBF.OsmAndRoutingIndex.RouteDataBlock)
 }
 OsmAndRoutingIndex_RouteDataBlock::OsmAndRoutingIndex_RouteDataBlock(const OsmAndRoutingIndex_RouteDataBlock& from)
-  : ::PROTOBUF_NAMESPACE_ID::Message() {
+  : ::PROTOBUF_NAMESPACE_ID::MessageLite() {
   OsmAndRoutingIndex_RouteDataBlock* const _this = this; (void)_this;
   new (&_impl_) Impl_{
       decltype(_impl_._has_bits_){from._impl_._has_bits_}
@@ -21482,7 +19943,7 @@ OsmAndRoutingIndex_RouteDataBlock::OsmAndRoutingIndex_RouteDataBlock(const OsmAn
     , decltype(_impl_.idtable_){nullptr}
     , decltype(_impl_.stringtable_){nullptr}};
 
-  _internal_metadata_.MergeFrom<::PROTOBUF_NAMESPACE_ID::UnknownFieldSet>(from._internal_metadata_);
+  _internal_metadata_.MergeFrom<std::string>(from._internal_metadata_);
   if (from._internal_has_idtable()) {
     _this->_impl_.idtable_ = new ::OsmAnd::OBF::IdTable(*from._impl_.idtable_);
   }
@@ -21508,7 +19969,7 @@ inline void OsmAndRoutingIndex_RouteDataBlock::SharedCtor(
 
 OsmAndRoutingIndex_RouteDataBlock::~OsmAndRoutingIndex_RouteDataBlock() {
   // @@protoc_insertion_point(destructor:OsmAnd.OBF.OsmAndRoutingIndex.RouteDataBlock)
-  if (auto *arena = _internal_metadata_.DeleteReturnArena<::PROTOBUF_NAMESPACE_ID::UnknownFieldSet>()) {
+  if (auto *arena = _internal_metadata_.DeleteReturnArena<std::string>()) {
   (void)arena;
     return;
   }
@@ -21547,7 +20008,7 @@ void OsmAndRoutingIndex_RouteDataBlock::Clear() {
     }
   }
   _impl_._has_bits_.Clear();
-  _internal_metadata_.Clear<::PROTOBUF_NAMESPACE_ID::UnknownFieldSet>();
+  _internal_metadata_.Clear<std::string>();
 }
 
 const char* OsmAndRoutingIndex_RouteDataBlock::_InternalParse(const char* ptr, ::_pbi::ParseContext* ctx) {
@@ -21610,7 +20071,7 @@ const char* OsmAndRoutingIndex_RouteDataBlock::_InternalParse(const char* ptr, :
     }
     ptr = UnknownFieldParse(
         tag,
-        _internal_metadata_.mutable_unknown_fields<::PROTOBUF_NAMESPACE_ID::UnknownFieldSet>(),
+        _internal_metadata_.mutable_unknown_fields<std::string>(),
         ptr, ctx);
     CHK_(ptr != nullptr);
   }  // while
@@ -21661,8 +20122,8 @@ uint8_t* OsmAndRoutingIndex_RouteDataBlock::_InternalSerialize(
   }
 
   if (PROTOBUF_PREDICT_FALSE(_internal_metadata_.have_unknown_fields())) {
-    target = ::_pbi::WireFormat::InternalSerializeUnknownFieldsToArray(
-        _internal_metadata_.unknown_fields<::PROTOBUF_NAMESPACE_ID::UnknownFieldSet>(::PROTOBUF_NAMESPACE_ID::UnknownFieldSet::default_instance), target, stream);
+    target = stream->WriteRaw(_internal_metadata_.unknown_fields<std::string>(::PROTOBUF_NAMESPACE_ID::internal::GetEmptyString).data(),
+        static_cast<int>(_internal_metadata_.unknown_fields<std::string>(::PROTOBUF_NAMESPACE_ID::internal::GetEmptyString).size()), target);
   }
   // @@protoc_insertion_point(serialize_to_array_end:OsmAnd.OBF.OsmAndRoutingIndex.RouteDataBlock)
   return target;
@@ -21707,19 +20168,22 @@ size_t OsmAndRoutingIndex_RouteDataBlock::ByteSizeLong() const {
     }
 
   }
-  return MaybeComputeUnknownFieldsSize(total_size, &_impl_._cached_size_);
+  if (PROTOBUF_PREDICT_FALSE(_internal_metadata_.have_unknown_fields())) {
+    total_size += _internal_metadata_.unknown_fields<std::string>(::PROTOBUF_NAMESPACE_ID::internal::GetEmptyString).size();
+  }
+  int cached_size = ::_pbi::ToCachedSize(total_size);
+  SetCachedSize(cached_size);
+  return total_size;
 }
 
-const ::PROTOBUF_NAMESPACE_ID::Message::ClassData OsmAndRoutingIndex_RouteDataBlock::_class_data_ = {
-    ::PROTOBUF_NAMESPACE_ID::Message::CopyWithSourceCheck,
-    OsmAndRoutingIndex_RouteDataBlock::MergeImpl
-};
-const ::PROTOBUF_NAMESPACE_ID::Message::ClassData*OsmAndRoutingIndex_RouteDataBlock::GetClassData() const { return &_class_data_; }
+void OsmAndRoutingIndex_RouteDataBlock::CheckTypeAndMergeFrom(
+    const ::PROTOBUF_NAMESPACE_ID::MessageLite& from) {
+  MergeFrom(*::_pbi::DownCast<const OsmAndRoutingIndex_RouteDataBlock*>(
+      &from));
+}
 
-
-void OsmAndRoutingIndex_RouteDataBlock::MergeImpl(::PROTOBUF_NAMESPACE_ID::Message& to_msg, const ::PROTOBUF_NAMESPACE_ID::Message& from_msg) {
-  auto* const _this = static_cast<OsmAndRoutingIndex_RouteDataBlock*>(&to_msg);
-  auto& from = static_cast<const OsmAndRoutingIndex_RouteDataBlock&>(from_msg);
+void OsmAndRoutingIndex_RouteDataBlock::MergeFrom(const OsmAndRoutingIndex_RouteDataBlock& from) {
+  OsmAndRoutingIndex_RouteDataBlock* const _this = this;
   // @@protoc_insertion_point(class_specific_merge_from_start:OsmAnd.OBF.OsmAndRoutingIndex.RouteDataBlock)
   GOOGLE_DCHECK_NE(&from, _this);
   uint32_t cached_has_bits = 0;
@@ -21738,7 +20202,7 @@ void OsmAndRoutingIndex_RouteDataBlock::MergeImpl(::PROTOBUF_NAMESPACE_ID::Messa
           from._internal_stringtable());
     }
   }
-  _this->_internal_metadata_.MergeFrom<::PROTOBUF_NAMESPACE_ID::UnknownFieldSet>(from._internal_metadata_);
+  _this->_internal_metadata_.MergeFrom<std::string>(from._internal_metadata_);
 }
 
 void OsmAndRoutingIndex_RouteDataBlock::CopyFrom(const OsmAndRoutingIndex_RouteDataBlock& from) {
@@ -21770,11 +20234,10 @@ void OsmAndRoutingIndex_RouteDataBlock::InternalSwap(OsmAndRoutingIndex_RouteDat
           reinterpret_cast<char*>(&other->_impl_.idtable_));
 }
 
-::PROTOBUF_NAMESPACE_ID::Metadata OsmAndRoutingIndex_RouteDataBlock::GetMetadata() const {
-  return ::_pbi::AssignDescriptors(
-      &descriptor_table_OBF_2eproto_getter, &descriptor_table_OBF_2eproto_once,
-      file_level_metadata_OBF_2eproto[49]);
+std::string OsmAndRoutingIndex_RouteDataBlock::GetTypeName() const {
+  return "OsmAnd.OBF.OsmAndRoutingIndex.RouteDataBlock";
 }
+
 
 // ===================================================================
 
@@ -21791,12 +20254,12 @@ class OsmAndRoutingIndex::_Internal {
 
 OsmAndRoutingIndex::OsmAndRoutingIndex(::PROTOBUF_NAMESPACE_ID::Arena* arena,
                          bool is_message_owned)
-  : ::PROTOBUF_NAMESPACE_ID::Message(arena, is_message_owned) {
+  : ::PROTOBUF_NAMESPACE_ID::MessageLite(arena, is_message_owned) {
   SharedCtor(arena, is_message_owned);
   // @@protoc_insertion_point(arena_constructor:OsmAnd.OBF.OsmAndRoutingIndex)
 }
 OsmAndRoutingIndex::OsmAndRoutingIndex(const OsmAndRoutingIndex& from)
-  : ::PROTOBUF_NAMESPACE_ID::Message() {
+  : ::PROTOBUF_NAMESPACE_ID::MessageLite() {
   OsmAndRoutingIndex* const _this = this; (void)_this;
   new (&_impl_) Impl_{
       decltype(_impl_._has_bits_){from._impl_._has_bits_}
@@ -21807,7 +20270,7 @@ OsmAndRoutingIndex::OsmAndRoutingIndex(const OsmAndRoutingIndex& from)
     , decltype(_impl_.blocks_){from._impl_.blocks_}
     , decltype(_impl_.name_){}};
 
-  _internal_metadata_.MergeFrom<::PROTOBUF_NAMESPACE_ID::UnknownFieldSet>(from._internal_metadata_);
+  _internal_metadata_.MergeFrom<std::string>(from._internal_metadata_);
   _impl_.name_.InitDefault();
   #ifdef PROTOBUF_FORCE_COPY_DEFAULT_STRING
     _impl_.name_.Set("", GetArenaForAllocation());
@@ -21840,7 +20303,7 @@ inline void OsmAndRoutingIndex::SharedCtor(
 
 OsmAndRoutingIndex::~OsmAndRoutingIndex() {
   // @@protoc_insertion_point(destructor:OsmAnd.OBF.OsmAndRoutingIndex)
-  if (auto *arena = _internal_metadata_.DeleteReturnArena<::PROTOBUF_NAMESPACE_ID::UnknownFieldSet>()) {
+  if (auto *arena = _internal_metadata_.DeleteReturnArena<std::string>()) {
   (void)arena;
     return;
   }
@@ -21875,7 +20338,7 @@ void OsmAndRoutingIndex::Clear() {
     _impl_.name_.ClearNonDefaultToEmpty();
   }
   _impl_._has_bits_.Clear();
-  _internal_metadata_.Clear<::PROTOBUF_NAMESPACE_ID::UnknownFieldSet>();
+  _internal_metadata_.Clear<std::string>();
 }
 
 const char* OsmAndRoutingIndex::_InternalParse(const char* ptr, ::_pbi::ParseContext* ctx) {
@@ -21891,9 +20354,6 @@ const char* OsmAndRoutingIndex::_InternalParse(const char* ptr, ::_pbi::ParseCon
           auto str = _internal_mutable_name();
           ptr = ::_pbi::InlineGreedyStringParser(str, ptr, ctx);
           CHK_(ptr);
-          #ifndef NDEBUG
-          ::_pbi::VerifyUTF8(str, "OsmAnd.OBF.OsmAndRoutingIndex.name");
-          #endif  // !NDEBUG
         } else
           goto handle_unusual;
         continue;
@@ -21960,7 +20420,7 @@ const char* OsmAndRoutingIndex::_InternalParse(const char* ptr, ::_pbi::ParseCon
     }
     ptr = UnknownFieldParse(
         tag,
-        _internal_metadata_.mutable_unknown_fields<::PROTOBUF_NAMESPACE_ID::UnknownFieldSet>(),
+        _internal_metadata_.mutable_unknown_fields<std::string>(),
         ptr, ctx);
     CHK_(ptr != nullptr);
   }  // while
@@ -21982,10 +20442,6 @@ uint8_t* OsmAndRoutingIndex::_InternalSerialize(
   cached_has_bits = _impl_._has_bits_[0];
   // required string name = 1;
   if (cached_has_bits & 0x00000001u) {
-    ::PROTOBUF_NAMESPACE_ID::internal::WireFormat::VerifyUTF8StringNamedField(
-      this->_internal_name().data(), static_cast<int>(this->_internal_name().length()),
-      ::PROTOBUF_NAMESPACE_ID::internal::WireFormat::SERIALIZE,
-      "OsmAnd.OBF.OsmAndRoutingIndex.name");
     target = stream->WriteStringMaybeAliased(
         1, this->_internal_name(), target);
   }
@@ -22023,8 +20479,8 @@ uint8_t* OsmAndRoutingIndex::_InternalSerialize(
   }
 
   if (PROTOBUF_PREDICT_FALSE(_internal_metadata_.have_unknown_fields())) {
-    target = ::_pbi::WireFormat::InternalSerializeUnknownFieldsToArray(
-        _internal_metadata_.unknown_fields<::PROTOBUF_NAMESPACE_ID::UnknownFieldSet>(::PROTOBUF_NAMESPACE_ID::UnknownFieldSet::default_instance), target, stream);
+    target = stream->WriteRaw(_internal_metadata_.unknown_fields<std::string>(::PROTOBUF_NAMESPACE_ID::internal::GetEmptyString).data(),
+        static_cast<int>(_internal_metadata_.unknown_fields<std::string>(::PROTOBUF_NAMESPACE_ID::internal::GetEmptyString).size()), target);
   }
   // @@protoc_insertion_point(serialize_to_array_end:OsmAnd.OBF.OsmAndRoutingIndex)
   return target;
@@ -22072,19 +20528,22 @@ size_t OsmAndRoutingIndex::ByteSizeLong() const {
       ::PROTOBUF_NAMESPACE_ID::internal::WireFormatLite::MessageSize(msg);
   }
 
-  return MaybeComputeUnknownFieldsSize(total_size, &_impl_._cached_size_);
+  if (PROTOBUF_PREDICT_FALSE(_internal_metadata_.have_unknown_fields())) {
+    total_size += _internal_metadata_.unknown_fields<std::string>(::PROTOBUF_NAMESPACE_ID::internal::GetEmptyString).size();
+  }
+  int cached_size = ::_pbi::ToCachedSize(total_size);
+  SetCachedSize(cached_size);
+  return total_size;
 }
 
-const ::PROTOBUF_NAMESPACE_ID::Message::ClassData OsmAndRoutingIndex::_class_data_ = {
-    ::PROTOBUF_NAMESPACE_ID::Message::CopyWithSourceCheck,
-    OsmAndRoutingIndex::MergeImpl
-};
-const ::PROTOBUF_NAMESPACE_ID::Message::ClassData*OsmAndRoutingIndex::GetClassData() const { return &_class_data_; }
+void OsmAndRoutingIndex::CheckTypeAndMergeFrom(
+    const ::PROTOBUF_NAMESPACE_ID::MessageLite& from) {
+  MergeFrom(*::_pbi::DownCast<const OsmAndRoutingIndex*>(
+      &from));
+}
 
-
-void OsmAndRoutingIndex::MergeImpl(::PROTOBUF_NAMESPACE_ID::Message& to_msg, const ::PROTOBUF_NAMESPACE_ID::Message& from_msg) {
-  auto* const _this = static_cast<OsmAndRoutingIndex*>(&to_msg);
-  auto& from = static_cast<const OsmAndRoutingIndex&>(from_msg);
+void OsmAndRoutingIndex::MergeFrom(const OsmAndRoutingIndex& from) {
+  OsmAndRoutingIndex* const _this = this;
   // @@protoc_insertion_point(class_specific_merge_from_start:OsmAnd.OBF.OsmAndRoutingIndex)
   GOOGLE_DCHECK_NE(&from, _this);
   uint32_t cached_has_bits = 0;
@@ -22097,7 +20556,7 @@ void OsmAndRoutingIndex::MergeImpl(::PROTOBUF_NAMESPACE_ID::Message& to_msg, con
   if (from._internal_has_name()) {
     _this->_internal_set_name(from._internal_name());
   }
-  _this->_internal_metadata_.MergeFrom<::PROTOBUF_NAMESPACE_ID::UnknownFieldSet>(from._internal_metadata_);
+  _this->_internal_metadata_.MergeFrom<std::string>(from._internal_metadata_);
 }
 
 void OsmAndRoutingIndex::CopyFrom(const OsmAndRoutingIndex& from) {
@@ -22136,11 +20595,10 @@ void OsmAndRoutingIndex::InternalSwap(OsmAndRoutingIndex* other) {
   );
 }
 
-::PROTOBUF_NAMESPACE_ID::Metadata OsmAndRoutingIndex::GetMetadata() const {
-  return ::_pbi::AssignDescriptors(
-      &descriptor_table_OBF_2eproto_getter, &descriptor_table_OBF_2eproto_once,
-      file_level_metadata_OBF_2eproto[50]);
+std::string OsmAndRoutingIndex::GetTypeName() const {
+  return "OsmAnd.OBF.OsmAndRoutingIndex";
 }
+
 
 // ===================================================================
 
@@ -22166,12 +20624,12 @@ class OsmAndHHRoutingIndex_HHRoutePointsBox::_Internal {
 
 OsmAndHHRoutingIndex_HHRoutePointsBox::OsmAndHHRoutingIndex_HHRoutePointsBox(::PROTOBUF_NAMESPACE_ID::Arena* arena,
                          bool is_message_owned)
-  : ::PROTOBUF_NAMESPACE_ID::Message(arena, is_message_owned) {
+  : ::PROTOBUF_NAMESPACE_ID::MessageLite(arena, is_message_owned) {
   SharedCtor(arena, is_message_owned);
   // @@protoc_insertion_point(arena_constructor:OsmAnd.OBF.OsmAndHHRoutingIndex.HHRoutePointsBox)
 }
 OsmAndHHRoutingIndex_HHRoutePointsBox::OsmAndHHRoutingIndex_HHRoutePointsBox(const OsmAndHHRoutingIndex_HHRoutePointsBox& from)
-  : ::PROTOBUF_NAMESPACE_ID::Message() {
+  : ::PROTOBUF_NAMESPACE_ID::MessageLite() {
   OsmAndHHRoutingIndex_HHRoutePointsBox* const _this = this; (void)_this;
   new (&_impl_) Impl_{
       decltype(_impl_._has_bits_){from._impl_._has_bits_}
@@ -22183,7 +20641,7 @@ OsmAndHHRoutingIndex_HHRoutePointsBox::OsmAndHHRoutingIndex_HHRoutePointsBox(con
     , decltype(_impl_.top_){}
     , decltype(_impl_.bottom_){}};
 
-  _internal_metadata_.MergeFrom<::PROTOBUF_NAMESPACE_ID::UnknownFieldSet>(from._internal_metadata_);
+  _internal_metadata_.MergeFrom<std::string>(from._internal_metadata_);
   ::memcpy(&_impl_.left_, &from._impl_.left_,
     static_cast<size_t>(reinterpret_cast<char*>(&_impl_.bottom_) -
     reinterpret_cast<char*>(&_impl_.left_)) + sizeof(_impl_.bottom_));
@@ -22208,7 +20666,7 @@ inline void OsmAndHHRoutingIndex_HHRoutePointsBox::SharedCtor(
 
 OsmAndHHRoutingIndex_HHRoutePointsBox::~OsmAndHHRoutingIndex_HHRoutePointsBox() {
   // @@protoc_insertion_point(destructor:OsmAnd.OBF.OsmAndHHRoutingIndex.HHRoutePointsBox)
-  if (auto *arena = _internal_metadata_.DeleteReturnArena<::PROTOBUF_NAMESPACE_ID::UnknownFieldSet>()) {
+  if (auto *arena = _internal_metadata_.DeleteReturnArena<std::string>()) {
   (void)arena;
     return;
   }
@@ -22240,7 +20698,7 @@ void OsmAndHHRoutingIndex_HHRoutePointsBox::Clear() {
         reinterpret_cast<char*>(&_impl_.left_)) + sizeof(_impl_.bottom_));
   }
   _impl_._has_bits_.Clear();
-  _internal_metadata_.Clear<::PROTOBUF_NAMESPACE_ID::UnknownFieldSet>();
+  _internal_metadata_.Clear<std::string>();
 }
 
 const char* OsmAndHHRoutingIndex_HHRoutePointsBox::_InternalParse(const char* ptr, ::_pbi::ParseContext* ctx) {
@@ -22323,7 +20781,7 @@ const char* OsmAndHHRoutingIndex_HHRoutePointsBox::_InternalParse(const char* pt
     }
     ptr = UnknownFieldParse(
         tag,
-        _internal_metadata_.mutable_unknown_fields<::PROTOBUF_NAMESPACE_ID::UnknownFieldSet>(),
+        _internal_metadata_.mutable_unknown_fields<std::string>(),
         ptr, ctx);
     CHK_(ptr != nullptr);
   }  // while
@@ -22384,8 +20842,8 @@ uint8_t* OsmAndHHRoutingIndex_HHRoutePointsBox::_InternalSerialize(
   }
 
   if (PROTOBUF_PREDICT_FALSE(_internal_metadata_.have_unknown_fields())) {
-    target = ::_pbi::WireFormat::InternalSerializeUnknownFieldsToArray(
-        _internal_metadata_.unknown_fields<::PROTOBUF_NAMESPACE_ID::UnknownFieldSet>(::PROTOBUF_NAMESPACE_ID::UnknownFieldSet::default_instance), target, stream);
+    target = stream->WriteRaw(_internal_metadata_.unknown_fields<std::string>(::PROTOBUF_NAMESPACE_ID::internal::GetEmptyString).data(),
+        static_cast<int>(_internal_metadata_.unknown_fields<std::string>(::PROTOBUF_NAMESPACE_ID::internal::GetEmptyString).size()), target);
   }
   // @@protoc_insertion_point(serialize_to_array_end:OsmAnd.OBF.OsmAndHHRoutingIndex.HHRoutePointsBox)
   return target;
@@ -22455,19 +20913,22 @@ size_t OsmAndHHRoutingIndex_HHRoutePointsBox::ByteSizeLong() const {
       ::PROTOBUF_NAMESPACE_ID::internal::WireFormatLite::MessageSize(msg);
   }
 
-  return MaybeComputeUnknownFieldsSize(total_size, &_impl_._cached_size_);
+  if (PROTOBUF_PREDICT_FALSE(_internal_metadata_.have_unknown_fields())) {
+    total_size += _internal_metadata_.unknown_fields<std::string>(::PROTOBUF_NAMESPACE_ID::internal::GetEmptyString).size();
+  }
+  int cached_size = ::_pbi::ToCachedSize(total_size);
+  SetCachedSize(cached_size);
+  return total_size;
 }
 
-const ::PROTOBUF_NAMESPACE_ID::Message::ClassData OsmAndHHRoutingIndex_HHRoutePointsBox::_class_data_ = {
-    ::PROTOBUF_NAMESPACE_ID::Message::CopyWithSourceCheck,
-    OsmAndHHRoutingIndex_HHRoutePointsBox::MergeImpl
-};
-const ::PROTOBUF_NAMESPACE_ID::Message::ClassData*OsmAndHHRoutingIndex_HHRoutePointsBox::GetClassData() const { return &_class_data_; }
+void OsmAndHHRoutingIndex_HHRoutePointsBox::CheckTypeAndMergeFrom(
+    const ::PROTOBUF_NAMESPACE_ID::MessageLite& from) {
+  MergeFrom(*::_pbi::DownCast<const OsmAndHHRoutingIndex_HHRoutePointsBox*>(
+      &from));
+}
 
-
-void OsmAndHHRoutingIndex_HHRoutePointsBox::MergeImpl(::PROTOBUF_NAMESPACE_ID::Message& to_msg, const ::PROTOBUF_NAMESPACE_ID::Message& from_msg) {
-  auto* const _this = static_cast<OsmAndHHRoutingIndex_HHRoutePointsBox*>(&to_msg);
-  auto& from = static_cast<const OsmAndHHRoutingIndex_HHRoutePointsBox&>(from_msg);
+void OsmAndHHRoutingIndex_HHRoutePointsBox::MergeFrom(const OsmAndHHRoutingIndex_HHRoutePointsBox& from) {
+  OsmAndHHRoutingIndex_HHRoutePointsBox* const _this = this;
   // @@protoc_insertion_point(class_specific_merge_from_start:OsmAnd.OBF.OsmAndHHRoutingIndex.HHRoutePointsBox)
   GOOGLE_DCHECK_NE(&from, _this);
   uint32_t cached_has_bits = 0;
@@ -22491,7 +20952,7 @@ void OsmAndHHRoutingIndex_HHRoutePointsBox::MergeImpl(::PROTOBUF_NAMESPACE_ID::M
     }
     _this->_impl_._has_bits_[0] |= cached_has_bits;
   }
-  _this->_internal_metadata_.MergeFrom<::PROTOBUF_NAMESPACE_ID::UnknownFieldSet>(from._internal_metadata_);
+  _this->_internal_metadata_.MergeFrom<std::string>(from._internal_metadata_);
 }
 
 void OsmAndHHRoutingIndex_HHRoutePointsBox::CopyFrom(const OsmAndHHRoutingIndex_HHRoutePointsBox& from) {
@@ -22524,11 +20985,10 @@ void OsmAndHHRoutingIndex_HHRoutePointsBox::InternalSwap(OsmAndHHRoutingIndex_HH
           reinterpret_cast<char*>(&other->_impl_.left_));
 }
 
-::PROTOBUF_NAMESPACE_ID::Metadata OsmAndHHRoutingIndex_HHRoutePointsBox::GetMetadata() const {
-  return ::_pbi::AssignDescriptors(
-      &descriptor_table_OBF_2eproto_getter, &descriptor_table_OBF_2eproto_once,
-      file_level_metadata_OBF_2eproto[51]);
+std::string OsmAndHHRoutingIndex_HHRoutePointsBox::GetTypeName() const {
+  return "OsmAnd.OBF.OsmAndHHRoutingIndex.HHRoutePointsBox";
 }
+
 
 // ===================================================================
 
@@ -22572,12 +21032,12 @@ class OsmAndHHRoutingIndex_HHRouteNetworkPoint::_Internal {
 
 OsmAndHHRoutingIndex_HHRouteNetworkPoint::OsmAndHHRoutingIndex_HHRouteNetworkPoint(::PROTOBUF_NAMESPACE_ID::Arena* arena,
                          bool is_message_owned)
-  : ::PROTOBUF_NAMESPACE_ID::Message(arena, is_message_owned) {
+  : ::PROTOBUF_NAMESPACE_ID::MessageLite(arena, is_message_owned) {
   SharedCtor(arena, is_message_owned);
   // @@protoc_insertion_point(arena_constructor:OsmAnd.OBF.OsmAndHHRoutingIndex.HHRouteNetworkPoint)
 }
 OsmAndHHRoutingIndex_HHRouteNetworkPoint::OsmAndHHRoutingIndex_HHRouteNetworkPoint(const OsmAndHHRoutingIndex_HHRouteNetworkPoint& from)
-  : ::PROTOBUF_NAMESPACE_ID::Message() {
+  : ::PROTOBUF_NAMESPACE_ID::MessageLite() {
   OsmAndHHRoutingIndex_HHRouteNetworkPoint* const _this = this; (void)_this;
   new (&_impl_) Impl_{
       decltype(_impl_._has_bits_){from._impl_._has_bits_}
@@ -22596,7 +21056,7 @@ OsmAndHHRoutingIndex_HHRouteNetworkPoint::OsmAndHHRoutingIndex_HHRouteNetworkPoi
     , decltype(_impl_.dualclusterid_){}
     , decltype(_impl_.partialind_){}};
 
-  _internal_metadata_.MergeFrom<::PROTOBUF_NAMESPACE_ID::UnknownFieldSet>(from._internal_metadata_);
+  _internal_metadata_.MergeFrom<std::string>(from._internal_metadata_);
   ::memcpy(&_impl_.id_, &from._impl_.id_,
     static_cast<size_t>(reinterpret_cast<char*>(&_impl_.partialind_) -
     reinterpret_cast<char*>(&_impl_.id_)) + sizeof(_impl_.partialind_));
@@ -22628,7 +21088,7 @@ inline void OsmAndHHRoutingIndex_HHRouteNetworkPoint::SharedCtor(
 
 OsmAndHHRoutingIndex_HHRouteNetworkPoint::~OsmAndHHRoutingIndex_HHRouteNetworkPoint() {
   // @@protoc_insertion_point(destructor:OsmAnd.OBF.OsmAndHHRoutingIndex.HHRouteNetworkPoint)
-  if (auto *arena = _internal_metadata_.DeleteReturnArena<::PROTOBUF_NAMESPACE_ID::UnknownFieldSet>()) {
+  if (auto *arena = _internal_metadata_.DeleteReturnArena<std::string>()) {
   (void)arena;
     return;
   }
@@ -22665,7 +21125,7 @@ void OsmAndHHRoutingIndex_HHRouteNetworkPoint::Clear() {
         reinterpret_cast<char*>(&_impl_.dualclusterid_)) + sizeof(_impl_.partialind_));
   }
   _impl_._has_bits_.Clear();
-  _internal_metadata_.Clear<::PROTOBUF_NAMESPACE_ID::UnknownFieldSet>();
+  _internal_metadata_.Clear<std::string>();
 }
 
 const char* OsmAndHHRoutingIndex_HHRouteNetworkPoint::_InternalParse(const char* ptr, ::_pbi::ParseContext* ctx) {
@@ -22803,7 +21263,7 @@ const char* OsmAndHHRoutingIndex_HHRouteNetworkPoint::_InternalParse(const char*
     }
     ptr = UnknownFieldParse(
         tag,
-        _internal_metadata_.mutable_unknown_fields<::PROTOBUF_NAMESPACE_ID::UnknownFieldSet>(),
+        _internal_metadata_.mutable_unknown_fields<std::string>(),
         ptr, ctx);
     CHK_(ptr != nullptr);
   }  // while
@@ -22899,8 +21359,8 @@ uint8_t* OsmAndHHRoutingIndex_HHRouteNetworkPoint::_InternalSerialize(
   }
 
   if (PROTOBUF_PREDICT_FALSE(_internal_metadata_.have_unknown_fields())) {
-    target = ::_pbi::WireFormat::InternalSerializeUnknownFieldsToArray(
-        _internal_metadata_.unknown_fields<::PROTOBUF_NAMESPACE_ID::UnknownFieldSet>(::PROTOBUF_NAMESPACE_ID::UnknownFieldSet::default_instance), target, stream);
+    target = stream->WriteRaw(_internal_metadata_.unknown_fields<std::string>(::PROTOBUF_NAMESPACE_ID::internal::GetEmptyString).data(),
+        static_cast<int>(_internal_metadata_.unknown_fields<std::string>(::PROTOBUF_NAMESPACE_ID::internal::GetEmptyString).size()), target);
   }
   // @@protoc_insertion_point(serialize_to_array_end:OsmAnd.OBF.OsmAndHHRoutingIndex.HHRouteNetworkPoint)
   return target;
@@ -23020,19 +21480,22 @@ size_t OsmAndHHRoutingIndex_HHRouteNetworkPoint::ByteSizeLong() const {
     }
 
   }
-  return MaybeComputeUnknownFieldsSize(total_size, &_impl_._cached_size_);
+  if (PROTOBUF_PREDICT_FALSE(_internal_metadata_.have_unknown_fields())) {
+    total_size += _internal_metadata_.unknown_fields<std::string>(::PROTOBUF_NAMESPACE_ID::internal::GetEmptyString).size();
+  }
+  int cached_size = ::_pbi::ToCachedSize(total_size);
+  SetCachedSize(cached_size);
+  return total_size;
 }
 
-const ::PROTOBUF_NAMESPACE_ID::Message::ClassData OsmAndHHRoutingIndex_HHRouteNetworkPoint::_class_data_ = {
-    ::PROTOBUF_NAMESPACE_ID::Message::CopyWithSourceCheck,
-    OsmAndHHRoutingIndex_HHRouteNetworkPoint::MergeImpl
-};
-const ::PROTOBUF_NAMESPACE_ID::Message::ClassData*OsmAndHHRoutingIndex_HHRouteNetworkPoint::GetClassData() const { return &_class_data_; }
+void OsmAndHHRoutingIndex_HHRouteNetworkPoint::CheckTypeAndMergeFrom(
+    const ::PROTOBUF_NAMESPACE_ID::MessageLite& from) {
+  MergeFrom(*::_pbi::DownCast<const OsmAndHHRoutingIndex_HHRouteNetworkPoint*>(
+      &from));
+}
 
-
-void OsmAndHHRoutingIndex_HHRouteNetworkPoint::MergeImpl(::PROTOBUF_NAMESPACE_ID::Message& to_msg, const ::PROTOBUF_NAMESPACE_ID::Message& from_msg) {
-  auto* const _this = static_cast<OsmAndHHRoutingIndex_HHRouteNetworkPoint*>(&to_msg);
-  auto& from = static_cast<const OsmAndHHRoutingIndex_HHRouteNetworkPoint&>(from_msg);
+void OsmAndHHRoutingIndex_HHRouteNetworkPoint::MergeFrom(const OsmAndHHRoutingIndex_HHRouteNetworkPoint& from) {
+  OsmAndHHRoutingIndex_HHRouteNetworkPoint* const _this = this;
   // @@protoc_insertion_point(class_specific_merge_from_start:OsmAnd.OBF.OsmAndHHRoutingIndex.HHRouteNetworkPoint)
   GOOGLE_DCHECK_NE(&from, _this);
   uint32_t cached_has_bits = 0;
@@ -23077,7 +21540,7 @@ void OsmAndHHRoutingIndex_HHRouteNetworkPoint::MergeImpl(::PROTOBUF_NAMESPACE_ID
     }
     _this->_impl_._has_bits_[0] |= cached_has_bits;
   }
-  _this->_internal_metadata_.MergeFrom<::PROTOBUF_NAMESPACE_ID::UnknownFieldSet>(from._internal_metadata_);
+  _this->_internal_metadata_.MergeFrom<std::string>(from._internal_metadata_);
 }
 
 void OsmAndHHRoutingIndex_HHRouteNetworkPoint::CopyFrom(const OsmAndHHRoutingIndex_HHRouteNetworkPoint& from) {
@@ -23106,11 +21569,10 @@ void OsmAndHHRoutingIndex_HHRouteNetworkPoint::InternalSwap(OsmAndHHRoutingIndex
           reinterpret_cast<char*>(&other->_impl_.id_));
 }
 
-::PROTOBUF_NAMESPACE_ID::Metadata OsmAndHHRoutingIndex_HHRouteNetworkPoint::GetMetadata() const {
-  return ::_pbi::AssignDescriptors(
-      &descriptor_table_OBF_2eproto_getter, &descriptor_table_OBF_2eproto_once,
-      file_level_metadata_OBF_2eproto[52]);
+std::string OsmAndHHRoutingIndex_HHRouteNetworkPoint::GetTypeName() const {
+  return "OsmAnd.OBF.OsmAndHHRoutingIndex.HHRouteNetworkPoint";
 }
+
 
 // ===================================================================
 
@@ -23133,12 +21595,12 @@ class OsmAndHHRoutingIndex_HHRouteBlockSegments::_Internal {
 
 OsmAndHHRoutingIndex_HHRouteBlockSegments::OsmAndHHRoutingIndex_HHRouteBlockSegments(::PROTOBUF_NAMESPACE_ID::Arena* arena,
                          bool is_message_owned)
-  : ::PROTOBUF_NAMESPACE_ID::Message(arena, is_message_owned) {
+  : ::PROTOBUF_NAMESPACE_ID::MessageLite(arena, is_message_owned) {
   SharedCtor(arena, is_message_owned);
   // @@protoc_insertion_point(arena_constructor:OsmAnd.OBF.OsmAndHHRoutingIndex.HHRouteBlockSegments)
 }
 OsmAndHHRoutingIndex_HHRouteBlockSegments::OsmAndHHRoutingIndex_HHRouteBlockSegments(const OsmAndHHRoutingIndex_HHRouteBlockSegments& from)
-  : ::PROTOBUF_NAMESPACE_ID::Message() {
+  : ::PROTOBUF_NAMESPACE_ID::MessageLite() {
   OsmAndHHRoutingIndex_HHRouteBlockSegments* const _this = this; (void)_this;
   new (&_impl_) Impl_{
       decltype(_impl_._has_bits_){from._impl_._has_bits_}
@@ -23149,7 +21611,7 @@ OsmAndHHRoutingIndex_HHRouteBlockSegments::OsmAndHHRoutingIndex_HHRouteBlockSegm
     , decltype(_impl_.idrangelength_){}
     , decltype(_impl_.profileid_){}};
 
-  _internal_metadata_.MergeFrom<::PROTOBUF_NAMESPACE_ID::UnknownFieldSet>(from._internal_metadata_);
+  _internal_metadata_.MergeFrom<std::string>(from._internal_metadata_);
   ::memcpy(&_impl_.idrangestart_, &from._impl_.idrangestart_,
     static_cast<size_t>(reinterpret_cast<char*>(&_impl_.profileid_) -
     reinterpret_cast<char*>(&_impl_.idrangestart_)) + sizeof(_impl_.profileid_));
@@ -23173,7 +21635,7 @@ inline void OsmAndHHRoutingIndex_HHRouteBlockSegments::SharedCtor(
 
 OsmAndHHRoutingIndex_HHRouteBlockSegments::~OsmAndHHRoutingIndex_HHRouteBlockSegments() {
   // @@protoc_insertion_point(destructor:OsmAnd.OBF.OsmAndHHRoutingIndex.HHRouteBlockSegments)
-  if (auto *arena = _internal_metadata_.DeleteReturnArena<::PROTOBUF_NAMESPACE_ID::UnknownFieldSet>()) {
+  if (auto *arena = _internal_metadata_.DeleteReturnArena<std::string>()) {
   (void)arena;
     return;
   }
@@ -23205,7 +21667,7 @@ void OsmAndHHRoutingIndex_HHRouteBlockSegments::Clear() {
         reinterpret_cast<char*>(&_impl_.idrangestart_)) + sizeof(_impl_.profileid_));
   }
   _impl_._has_bits_.Clear();
-  _internal_metadata_.Clear<::PROTOBUF_NAMESPACE_ID::UnknownFieldSet>();
+  _internal_metadata_.Clear<std::string>();
 }
 
 const char* OsmAndHHRoutingIndex_HHRouteBlockSegments::_InternalParse(const char* ptr, ::_pbi::ParseContext* ctx) {
@@ -23279,7 +21741,7 @@ const char* OsmAndHHRoutingIndex_HHRouteBlockSegments::_InternalParse(const char
     }
     ptr = UnknownFieldParse(
         tag,
-        _internal_metadata_.mutable_unknown_fields<::PROTOBUF_NAMESPACE_ID::UnknownFieldSet>(),
+        _internal_metadata_.mutable_unknown_fields<std::string>(),
         ptr, ctx);
     CHK_(ptr != nullptr);
   }  // while
@@ -23334,8 +21796,8 @@ uint8_t* OsmAndHHRoutingIndex_HHRouteBlockSegments::_InternalSerialize(
   }
 
   if (PROTOBUF_PREDICT_FALSE(_internal_metadata_.have_unknown_fields())) {
-    target = ::_pbi::WireFormat::InternalSerializeUnknownFieldsToArray(
-        _internal_metadata_.unknown_fields<::PROTOBUF_NAMESPACE_ID::UnknownFieldSet>(::PROTOBUF_NAMESPACE_ID::UnknownFieldSet::default_instance), target, stream);
+    target = stream->WriteRaw(_internal_metadata_.unknown_fields<std::string>(::PROTOBUF_NAMESPACE_ID::internal::GetEmptyString).data(),
+        static_cast<int>(_internal_metadata_.unknown_fields<std::string>(::PROTOBUF_NAMESPACE_ID::internal::GetEmptyString).size()), target);
   }
   // @@protoc_insertion_point(serialize_to_array_end:OsmAnd.OBF.OsmAndHHRoutingIndex.HHRouteBlockSegments)
   return target;
@@ -23395,19 +21857,22 @@ size_t OsmAndHHRoutingIndex_HHRouteBlockSegments::ByteSizeLong() const {
     total_size += ::_pbi::WireFormatLite::Int32SizePlusOne(this->_internal_profileid());
   }
 
-  return MaybeComputeUnknownFieldsSize(total_size, &_impl_._cached_size_);
+  if (PROTOBUF_PREDICT_FALSE(_internal_metadata_.have_unknown_fields())) {
+    total_size += _internal_metadata_.unknown_fields<std::string>(::PROTOBUF_NAMESPACE_ID::internal::GetEmptyString).size();
+  }
+  int cached_size = ::_pbi::ToCachedSize(total_size);
+  SetCachedSize(cached_size);
+  return total_size;
 }
 
-const ::PROTOBUF_NAMESPACE_ID::Message::ClassData OsmAndHHRoutingIndex_HHRouteBlockSegments::_class_data_ = {
-    ::PROTOBUF_NAMESPACE_ID::Message::CopyWithSourceCheck,
-    OsmAndHHRoutingIndex_HHRouteBlockSegments::MergeImpl
-};
-const ::PROTOBUF_NAMESPACE_ID::Message::ClassData*OsmAndHHRoutingIndex_HHRouteBlockSegments::GetClassData() const { return &_class_data_; }
+void OsmAndHHRoutingIndex_HHRouteBlockSegments::CheckTypeAndMergeFrom(
+    const ::PROTOBUF_NAMESPACE_ID::MessageLite& from) {
+  MergeFrom(*::_pbi::DownCast<const OsmAndHHRoutingIndex_HHRouteBlockSegments*>(
+      &from));
+}
 
-
-void OsmAndHHRoutingIndex_HHRouteBlockSegments::MergeImpl(::PROTOBUF_NAMESPACE_ID::Message& to_msg, const ::PROTOBUF_NAMESPACE_ID::Message& from_msg) {
-  auto* const _this = static_cast<OsmAndHHRoutingIndex_HHRouteBlockSegments*>(&to_msg);
-  auto& from = static_cast<const OsmAndHHRoutingIndex_HHRouteBlockSegments&>(from_msg);
+void OsmAndHHRoutingIndex_HHRouteBlockSegments::MergeFrom(const OsmAndHHRoutingIndex_HHRouteBlockSegments& from) {
+  OsmAndHHRoutingIndex_HHRouteBlockSegments* const _this = this;
   // @@protoc_insertion_point(class_specific_merge_from_start:OsmAnd.OBF.OsmAndHHRoutingIndex.HHRouteBlockSegments)
   GOOGLE_DCHECK_NE(&from, _this);
   uint32_t cached_has_bits = 0;
@@ -23428,7 +21893,7 @@ void OsmAndHHRoutingIndex_HHRouteBlockSegments::MergeImpl(::PROTOBUF_NAMESPACE_I
     }
     _this->_impl_._has_bits_[0] |= cached_has_bits;
   }
-  _this->_internal_metadata_.MergeFrom<::PROTOBUF_NAMESPACE_ID::UnknownFieldSet>(from._internal_metadata_);
+  _this->_internal_metadata_.MergeFrom<std::string>(from._internal_metadata_);
 }
 
 void OsmAndHHRoutingIndex_HHRouteBlockSegments::CopyFrom(const OsmAndHHRoutingIndex_HHRouteBlockSegments& from) {
@@ -23461,11 +21926,10 @@ void OsmAndHHRoutingIndex_HHRouteBlockSegments::InternalSwap(OsmAndHHRoutingInde
           reinterpret_cast<char*>(&other->_impl_.idrangestart_));
 }
 
-::PROTOBUF_NAMESPACE_ID::Metadata OsmAndHHRoutingIndex_HHRouteBlockSegments::GetMetadata() const {
-  return ::_pbi::AssignDescriptors(
-      &descriptor_table_OBF_2eproto_getter, &descriptor_table_OBF_2eproto_once,
-      file_level_metadata_OBF_2eproto[53]);
+std::string OsmAndHHRoutingIndex_HHRouteBlockSegments::GetTypeName() const {
+  return "OsmAnd.OBF.OsmAndHHRoutingIndex.HHRouteBlockSegments";
 }
+
 
 // ===================================================================
 
@@ -23485,12 +21949,12 @@ class OsmAndHHRoutingIndex_HHRoutePointSegments::_Internal {
 
 OsmAndHHRoutingIndex_HHRoutePointSegments::OsmAndHHRoutingIndex_HHRoutePointSegments(::PROTOBUF_NAMESPACE_ID::Arena* arena,
                          bool is_message_owned)
-  : ::PROTOBUF_NAMESPACE_ID::Message(arena, is_message_owned) {
+  : ::PROTOBUF_NAMESPACE_ID::MessageLite(arena, is_message_owned) {
   SharedCtor(arena, is_message_owned);
   // @@protoc_insertion_point(arena_constructor:OsmAnd.OBF.OsmAndHHRoutingIndex.HHRoutePointSegments)
 }
 OsmAndHHRoutingIndex_HHRoutePointSegments::OsmAndHHRoutingIndex_HHRoutePointSegments(const OsmAndHHRoutingIndex_HHRoutePointSegments& from)
-  : ::PROTOBUF_NAMESPACE_ID::Message() {
+  : ::PROTOBUF_NAMESPACE_ID::MessageLite() {
   OsmAndHHRoutingIndex_HHRoutePointSegments* const _this = this; (void)_this;
   new (&_impl_) Impl_{
       decltype(_impl_._has_bits_){from._impl_._has_bits_}
@@ -23498,7 +21962,7 @@ OsmAndHHRoutingIndex_HHRoutePointSegments::OsmAndHHRoutingIndex_HHRoutePointSegm
     , decltype(_impl_.segmentsin_){}
     , decltype(_impl_.segmentsout_){}};
 
-  _internal_metadata_.MergeFrom<::PROTOBUF_NAMESPACE_ID::UnknownFieldSet>(from._internal_metadata_);
+  _internal_metadata_.MergeFrom<std::string>(from._internal_metadata_);
   _impl_.segmentsin_.InitDefault();
   #ifdef PROTOBUF_FORCE_COPY_DEFAULT_STRING
     _impl_.segmentsin_.Set("", GetArenaForAllocation());
@@ -23540,7 +22004,7 @@ inline void OsmAndHHRoutingIndex_HHRoutePointSegments::SharedCtor(
 
 OsmAndHHRoutingIndex_HHRoutePointSegments::~OsmAndHHRoutingIndex_HHRoutePointSegments() {
   // @@protoc_insertion_point(destructor:OsmAnd.OBF.OsmAndHHRoutingIndex.HHRoutePointSegments)
-  if (auto *arena = _internal_metadata_.DeleteReturnArena<::PROTOBUF_NAMESPACE_ID::UnknownFieldSet>()) {
+  if (auto *arena = _internal_metadata_.DeleteReturnArena<std::string>()) {
   (void)arena;
     return;
   }
@@ -23573,7 +22037,7 @@ void OsmAndHHRoutingIndex_HHRoutePointSegments::Clear() {
     }
   }
   _impl_._has_bits_.Clear();
-  _internal_metadata_.Clear<::PROTOBUF_NAMESPACE_ID::UnknownFieldSet>();
+  _internal_metadata_.Clear<std::string>();
 }
 
 const char* OsmAndHHRoutingIndex_HHRoutePointSegments::_InternalParse(const char* ptr, ::_pbi::ParseContext* ctx) {
@@ -23612,7 +22076,7 @@ const char* OsmAndHHRoutingIndex_HHRoutePointSegments::_InternalParse(const char
     }
     ptr = UnknownFieldParse(
         tag,
-        _internal_metadata_.mutable_unknown_fields<::PROTOBUF_NAMESPACE_ID::UnknownFieldSet>(),
+        _internal_metadata_.mutable_unknown_fields<std::string>(),
         ptr, ctx);
     CHK_(ptr != nullptr);
   }  // while
@@ -23645,8 +22109,8 @@ uint8_t* OsmAndHHRoutingIndex_HHRoutePointSegments::_InternalSerialize(
   }
 
   if (PROTOBUF_PREDICT_FALSE(_internal_metadata_.have_unknown_fields())) {
-    target = ::_pbi::WireFormat::InternalSerializeUnknownFieldsToArray(
-        _internal_metadata_.unknown_fields<::PROTOBUF_NAMESPACE_ID::UnknownFieldSet>(::PROTOBUF_NAMESPACE_ID::UnknownFieldSet::default_instance), target, stream);
+    target = stream->WriteRaw(_internal_metadata_.unknown_fields<std::string>(::PROTOBUF_NAMESPACE_ID::internal::GetEmptyString).data(),
+        static_cast<int>(_internal_metadata_.unknown_fields<std::string>(::PROTOBUF_NAMESPACE_ID::internal::GetEmptyString).size()), target);
   }
   // @@protoc_insertion_point(serialize_to_array_end:OsmAnd.OBF.OsmAndHHRoutingIndex.HHRoutePointSegments)
   return target;
@@ -23694,19 +22158,22 @@ size_t OsmAndHHRoutingIndex_HHRoutePointSegments::ByteSizeLong() const {
   // Prevent compiler warnings about cached_has_bits being unused
   (void) cached_has_bits;
 
-  return MaybeComputeUnknownFieldsSize(total_size, &_impl_._cached_size_);
+  if (PROTOBUF_PREDICT_FALSE(_internal_metadata_.have_unknown_fields())) {
+    total_size += _internal_metadata_.unknown_fields<std::string>(::PROTOBUF_NAMESPACE_ID::internal::GetEmptyString).size();
+  }
+  int cached_size = ::_pbi::ToCachedSize(total_size);
+  SetCachedSize(cached_size);
+  return total_size;
 }
 
-const ::PROTOBUF_NAMESPACE_ID::Message::ClassData OsmAndHHRoutingIndex_HHRoutePointSegments::_class_data_ = {
-    ::PROTOBUF_NAMESPACE_ID::Message::CopyWithSourceCheck,
-    OsmAndHHRoutingIndex_HHRoutePointSegments::MergeImpl
-};
-const ::PROTOBUF_NAMESPACE_ID::Message::ClassData*OsmAndHHRoutingIndex_HHRoutePointSegments::GetClassData() const { return &_class_data_; }
+void OsmAndHHRoutingIndex_HHRoutePointSegments::CheckTypeAndMergeFrom(
+    const ::PROTOBUF_NAMESPACE_ID::MessageLite& from) {
+  MergeFrom(*::_pbi::DownCast<const OsmAndHHRoutingIndex_HHRoutePointSegments*>(
+      &from));
+}
 
-
-void OsmAndHHRoutingIndex_HHRoutePointSegments::MergeImpl(::PROTOBUF_NAMESPACE_ID::Message& to_msg, const ::PROTOBUF_NAMESPACE_ID::Message& from_msg) {
-  auto* const _this = static_cast<OsmAndHHRoutingIndex_HHRoutePointSegments*>(&to_msg);
-  auto& from = static_cast<const OsmAndHHRoutingIndex_HHRoutePointSegments&>(from_msg);
+void OsmAndHHRoutingIndex_HHRoutePointSegments::MergeFrom(const OsmAndHHRoutingIndex_HHRoutePointSegments& from) {
+  OsmAndHHRoutingIndex_HHRoutePointSegments* const _this = this;
   // @@protoc_insertion_point(class_specific_merge_from_start:OsmAnd.OBF.OsmAndHHRoutingIndex.HHRoutePointSegments)
   GOOGLE_DCHECK_NE(&from, _this);
   uint32_t cached_has_bits = 0;
@@ -23721,7 +22188,7 @@ void OsmAndHHRoutingIndex_HHRoutePointSegments::MergeImpl(::PROTOBUF_NAMESPACE_I
       _this->_internal_set_segmentsout(from._internal_segmentsout());
     }
   }
-  _this->_internal_metadata_.MergeFrom<::PROTOBUF_NAMESPACE_ID::UnknownFieldSet>(from._internal_metadata_);
+  _this->_internal_metadata_.MergeFrom<std::string>(from._internal_metadata_);
 }
 
 void OsmAndHHRoutingIndex_HHRoutePointSegments::CopyFrom(const OsmAndHHRoutingIndex_HHRoutePointSegments& from) {
@@ -23752,11 +22219,10 @@ void OsmAndHHRoutingIndex_HHRoutePointSegments::InternalSwap(OsmAndHHRoutingInde
   );
 }
 
-::PROTOBUF_NAMESPACE_ID::Metadata OsmAndHHRoutingIndex_HHRoutePointSegments::GetMetadata() const {
-  return ::_pbi::AssignDescriptors(
-      &descriptor_table_OBF_2eproto_getter, &descriptor_table_OBF_2eproto_once,
-      file_level_metadata_OBF_2eproto[54]);
+std::string OsmAndHHRoutingIndex_HHRoutePointSegments::GetTypeName() const {
+  return "OsmAnd.OBF.OsmAndHHRoutingIndex.HHRoutePointSegments";
 }
+
 
 // ===================================================================
 
@@ -23792,12 +22258,12 @@ OsmAndHHRoutingIndex::_Internal::pointboxes(const OsmAndHHRoutingIndex* msg) {
 }
 OsmAndHHRoutingIndex::OsmAndHHRoutingIndex(::PROTOBUF_NAMESPACE_ID::Arena* arena,
                          bool is_message_owned)
-  : ::PROTOBUF_NAMESPACE_ID::Message(arena, is_message_owned) {
+  : ::PROTOBUF_NAMESPACE_ID::MessageLite(arena, is_message_owned) {
   SharedCtor(arena, is_message_owned);
   // @@protoc_insertion_point(arena_constructor:OsmAnd.OBF.OsmAndHHRoutingIndex)
 }
 OsmAndHHRoutingIndex::OsmAndHHRoutingIndex(const OsmAndHHRoutingIndex& from)
-  : ::PROTOBUF_NAMESPACE_ID::Message() {
+  : ::PROTOBUF_NAMESPACE_ID::MessageLite() {
   OsmAndHHRoutingIndex* const _this = this; (void)_this;
   new (&_impl_) Impl_{
       decltype(_impl_._has_bits_){from._impl_._has_bits_}
@@ -23809,7 +22275,7 @@ OsmAndHHRoutingIndex::OsmAndHHRoutingIndex(const OsmAndHHRoutingIndex& from)
     , decltype(_impl_.pointboxes_){nullptr}
     , decltype(_impl_.edition_){}};
 
-  _internal_metadata_.MergeFrom<::PROTOBUF_NAMESPACE_ID::UnknownFieldSet>(from._internal_metadata_);
+  _internal_metadata_.MergeFrom<std::string>(from._internal_metadata_);
   _impl_.profile_.InitDefault();
   #ifdef PROTOBUF_FORCE_COPY_DEFAULT_STRING
     _impl_.profile_.Set("", GetArenaForAllocation());
@@ -23850,7 +22316,7 @@ inline void OsmAndHHRoutingIndex::SharedCtor(
 
 OsmAndHHRoutingIndex::~OsmAndHHRoutingIndex() {
   // @@protoc_insertion_point(destructor:OsmAnd.OBF.OsmAndHHRoutingIndex)
-  if (auto *arena = _internal_metadata_.DeleteReturnArena<::PROTOBUF_NAMESPACE_ID::UnknownFieldSet>()) {
+  if (auto *arena = _internal_metadata_.DeleteReturnArena<std::string>()) {
   (void)arena;
     return;
   }
@@ -23894,7 +22360,7 @@ void OsmAndHHRoutingIndex::Clear() {
   }
   _impl_.edition_ = int64_t{0};
   _impl_._has_bits_.Clear();
-  _internal_metadata_.Clear<::PROTOBUF_NAMESPACE_ID::UnknownFieldSet>();
+  _internal_metadata_.Clear<std::string>();
 }
 
 const char* OsmAndHHRoutingIndex::_InternalParse(const char* ptr, ::_pbi::ParseContext* ctx) {
@@ -23919,9 +22385,6 @@ const char* OsmAndHHRoutingIndex::_InternalParse(const char* ptr, ::_pbi::ParseC
           auto str = _internal_mutable_profile();
           ptr = ::_pbi::InlineGreedyStringParser(str, ptr, ctx);
           CHK_(ptr);
-          #ifndef NDEBUG
-          ::_pbi::VerifyUTF8(str, "OsmAnd.OBF.OsmAndHHRoutingIndex.profile");
-          #endif  // !NDEBUG
         } else
           goto handle_unusual;
         continue;
@@ -23934,9 +22397,6 @@ const char* OsmAndHHRoutingIndex::_InternalParse(const char* ptr, ::_pbi::ParseC
             auto str = _internal_add_profileparams();
             ptr = ::_pbi::InlineGreedyStringParser(str, ptr, ctx);
             CHK_(ptr);
-            #ifndef NDEBUG
-            ::_pbi::VerifyUTF8(str, "OsmAnd.OBF.OsmAndHHRoutingIndex.profileParams");
-            #endif  // !NDEBUG
             if (!ctx->DataAvailable(ptr)) break;
           } while (::PROTOBUF_NAMESPACE_ID::internal::ExpectTag<26>(ptr));
         } else
@@ -23982,7 +22442,7 @@ const char* OsmAndHHRoutingIndex::_InternalParse(const char* ptr, ::_pbi::ParseC
     }
     ptr = UnknownFieldParse(
         tag,
-        _internal_metadata_.mutable_unknown_fields<::PROTOBUF_NAMESPACE_ID::UnknownFieldSet>(),
+        _internal_metadata_.mutable_unknown_fields<std::string>(),
         ptr, ctx);
     CHK_(ptr != nullptr);
   }  // while
@@ -24010,10 +22470,6 @@ uint8_t* OsmAndHHRoutingIndex::_InternalSerialize(
 
   // required string profile = 2;
   if (cached_has_bits & 0x00000001u) {
-    ::PROTOBUF_NAMESPACE_ID::internal::WireFormat::VerifyUTF8StringNamedField(
-      this->_internal_profile().data(), static_cast<int>(this->_internal_profile().length()),
-      ::PROTOBUF_NAMESPACE_ID::internal::WireFormat::SERIALIZE,
-      "OsmAnd.OBF.OsmAndHHRoutingIndex.profile");
     target = stream->WriteStringMaybeAliased(
         2, this->_internal_profile(), target);
   }
@@ -24021,10 +22477,6 @@ uint8_t* OsmAndHHRoutingIndex::_InternalSerialize(
   // repeated string profileParams = 3;
   for (int i = 0, n = this->_internal_profileparams_size(); i < n; i++) {
     const auto& s = this->_internal_profileparams(i);
-    ::PROTOBUF_NAMESPACE_ID::internal::WireFormat::VerifyUTF8StringNamedField(
-      s.data(), static_cast<int>(s.length()),
-      ::PROTOBUF_NAMESPACE_ID::internal::WireFormat::SERIALIZE,
-      "OsmAnd.OBF.OsmAndHHRoutingIndex.profileParams");
     target = stream->WriteString(3, s, target);
   }
 
@@ -24051,8 +22503,8 @@ uint8_t* OsmAndHHRoutingIndex::_InternalSerialize(
   }
 
   if (PROTOBUF_PREDICT_FALSE(_internal_metadata_.have_unknown_fields())) {
-    target = ::_pbi::WireFormat::InternalSerializeUnknownFieldsToArray(
-        _internal_metadata_.unknown_fields<::PROTOBUF_NAMESPACE_ID::UnknownFieldSet>(::PROTOBUF_NAMESPACE_ID::UnknownFieldSet::default_instance), target, stream);
+    target = stream->WriteRaw(_internal_metadata_.unknown_fields<std::string>(::PROTOBUF_NAMESPACE_ID::internal::GetEmptyString).data(),
+        static_cast<int>(_internal_metadata_.unknown_fields<std::string>(::PROTOBUF_NAMESPACE_ID::internal::GetEmptyString).size()), target);
   }
   // @@protoc_insertion_point(serialize_to_array_end:OsmAnd.OBF.OsmAndHHRoutingIndex)
   return target;
@@ -24131,19 +22583,22 @@ size_t OsmAndHHRoutingIndex::ByteSizeLong() const {
         *_impl_.tagvaluestable_);
   }
 
-  return MaybeComputeUnknownFieldsSize(total_size, &_impl_._cached_size_);
+  if (PROTOBUF_PREDICT_FALSE(_internal_metadata_.have_unknown_fields())) {
+    total_size += _internal_metadata_.unknown_fields<std::string>(::PROTOBUF_NAMESPACE_ID::internal::GetEmptyString).size();
+  }
+  int cached_size = ::_pbi::ToCachedSize(total_size);
+  SetCachedSize(cached_size);
+  return total_size;
 }
 
-const ::PROTOBUF_NAMESPACE_ID::Message::ClassData OsmAndHHRoutingIndex::_class_data_ = {
-    ::PROTOBUF_NAMESPACE_ID::Message::CopyWithSourceCheck,
-    OsmAndHHRoutingIndex::MergeImpl
-};
-const ::PROTOBUF_NAMESPACE_ID::Message::ClassData*OsmAndHHRoutingIndex::GetClassData() const { return &_class_data_; }
+void OsmAndHHRoutingIndex::CheckTypeAndMergeFrom(
+    const ::PROTOBUF_NAMESPACE_ID::MessageLite& from) {
+  MergeFrom(*::_pbi::DownCast<const OsmAndHHRoutingIndex*>(
+      &from));
+}
 
-
-void OsmAndHHRoutingIndex::MergeImpl(::PROTOBUF_NAMESPACE_ID::Message& to_msg, const ::PROTOBUF_NAMESPACE_ID::Message& from_msg) {
-  auto* const _this = static_cast<OsmAndHHRoutingIndex*>(&to_msg);
-  auto& from = static_cast<const OsmAndHHRoutingIndex&>(from_msg);
+void OsmAndHHRoutingIndex::MergeFrom(const OsmAndHHRoutingIndex& from) {
+  OsmAndHHRoutingIndex* const _this = this;
   // @@protoc_insertion_point(class_specific_merge_from_start:OsmAnd.OBF.OsmAndHHRoutingIndex)
   GOOGLE_DCHECK_NE(&from, _this);
   uint32_t cached_has_bits = 0;
@@ -24169,7 +22624,7 @@ void OsmAndHHRoutingIndex::MergeImpl(::PROTOBUF_NAMESPACE_ID::Message& to_msg, c
     }
     _this->_impl_._has_bits_[0] |= cached_has_bits;
   }
-  _this->_internal_metadata_.MergeFrom<::PROTOBUF_NAMESPACE_ID::UnknownFieldSet>(from._internal_metadata_);
+  _this->_internal_metadata_.MergeFrom<std::string>(from._internal_metadata_);
 }
 
 void OsmAndHHRoutingIndex::CopyFrom(const OsmAndHHRoutingIndex& from) {
@@ -24209,11 +22664,10 @@ void OsmAndHHRoutingIndex::InternalSwap(OsmAndHHRoutingIndex* other) {
           reinterpret_cast<char*>(&other->_impl_.tagvaluestable_));
 }
 
-::PROTOBUF_NAMESPACE_ID::Metadata OsmAndHHRoutingIndex::GetMetadata() const {
-  return ::_pbi::AssignDescriptors(
-      &descriptor_table_OBF_2eproto_getter, &descriptor_table_OBF_2eproto_once,
-      file_level_metadata_OBF_2eproto[55]);
+std::string OsmAndHHRoutingIndex::GetTypeName() const {
+  return "OsmAnd.OBF.OsmAndHHRoutingIndex";
 }
+
 
 // ===================================================================
 
@@ -24239,12 +22693,12 @@ class OsmAndOwner::_Internal {
 
 OsmAndOwner::OsmAndOwner(::PROTOBUF_NAMESPACE_ID::Arena* arena,
                          bool is_message_owned)
-  : ::PROTOBUF_NAMESPACE_ID::Message(arena, is_message_owned) {
+  : ::PROTOBUF_NAMESPACE_ID::MessageLite(arena, is_message_owned) {
   SharedCtor(arena, is_message_owned);
   // @@protoc_insertion_point(arena_constructor:OsmAnd.OBF.OsmAndOwner)
 }
 OsmAndOwner::OsmAndOwner(const OsmAndOwner& from)
-  : ::PROTOBUF_NAMESPACE_ID::Message() {
+  : ::PROTOBUF_NAMESPACE_ID::MessageLite() {
   OsmAndOwner* const _this = this; (void)_this;
   new (&_impl_) Impl_{
       decltype(_impl_._has_bits_){from._impl_._has_bits_}
@@ -24254,7 +22708,7 @@ OsmAndOwner::OsmAndOwner(const OsmAndOwner& from)
     , decltype(_impl_.description_){}
     , decltype(_impl_.pluginid_){}};
 
-  _internal_metadata_.MergeFrom<::PROTOBUF_NAMESPACE_ID::UnknownFieldSet>(from._internal_metadata_);
+  _internal_metadata_.MergeFrom<std::string>(from._internal_metadata_);
   _impl_.name_.InitDefault();
   #ifdef PROTOBUF_FORCE_COPY_DEFAULT_STRING
     _impl_.name_.Set("", GetArenaForAllocation());
@@ -24322,7 +22776,7 @@ inline void OsmAndOwner::SharedCtor(
 
 OsmAndOwner::~OsmAndOwner() {
   // @@protoc_insertion_point(destructor:OsmAnd.OBF.OsmAndOwner)
-  if (auto *arena = _internal_metadata_.DeleteReturnArena<::PROTOBUF_NAMESPACE_ID::UnknownFieldSet>()) {
+  if (auto *arena = _internal_metadata_.DeleteReturnArena<std::string>()) {
   (void)arena;
     return;
   }
@@ -24363,7 +22817,7 @@ void OsmAndOwner::Clear() {
     }
   }
   _impl_._has_bits_.Clear();
-  _internal_metadata_.Clear<::PROTOBUF_NAMESPACE_ID::UnknownFieldSet>();
+  _internal_metadata_.Clear<std::string>();
 }
 
 const char* OsmAndOwner::_InternalParse(const char* ptr, ::_pbi::ParseContext* ctx) {
@@ -24379,9 +22833,6 @@ const char* OsmAndOwner::_InternalParse(const char* ptr, ::_pbi::ParseContext* c
           auto str = _internal_mutable_name();
           ptr = ::_pbi::InlineGreedyStringParser(str, ptr, ctx);
           CHK_(ptr);
-          #ifndef NDEBUG
-          ::_pbi::VerifyUTF8(str, "OsmAnd.OBF.OsmAndOwner.name");
-          #endif  // !NDEBUG
         } else
           goto handle_unusual;
         continue;
@@ -24391,9 +22842,6 @@ const char* OsmAndOwner::_InternalParse(const char* ptr, ::_pbi::ParseContext* c
           auto str = _internal_mutable_resource();
           ptr = ::_pbi::InlineGreedyStringParser(str, ptr, ctx);
           CHK_(ptr);
-          #ifndef NDEBUG
-          ::_pbi::VerifyUTF8(str, "OsmAnd.OBF.OsmAndOwner.resource");
-          #endif  // !NDEBUG
         } else
           goto handle_unusual;
         continue;
@@ -24403,9 +22851,6 @@ const char* OsmAndOwner::_InternalParse(const char* ptr, ::_pbi::ParseContext* c
           auto str = _internal_mutable_description();
           ptr = ::_pbi::InlineGreedyStringParser(str, ptr, ctx);
           CHK_(ptr);
-          #ifndef NDEBUG
-          ::_pbi::VerifyUTF8(str, "OsmAnd.OBF.OsmAndOwner.description");
-          #endif  // !NDEBUG
         } else
           goto handle_unusual;
         continue;
@@ -24415,9 +22860,6 @@ const char* OsmAndOwner::_InternalParse(const char* ptr, ::_pbi::ParseContext* c
           auto str = _internal_mutable_pluginid();
           ptr = ::_pbi::InlineGreedyStringParser(str, ptr, ctx);
           CHK_(ptr);
-          #ifndef NDEBUG
-          ::_pbi::VerifyUTF8(str, "OsmAnd.OBF.OsmAndOwner.pluginid");
-          #endif  // !NDEBUG
         } else
           goto handle_unusual;
         continue;
@@ -24432,7 +22874,7 @@ const char* OsmAndOwner::_InternalParse(const char* ptr, ::_pbi::ParseContext* c
     }
     ptr = UnknownFieldParse(
         tag,
-        _internal_metadata_.mutable_unknown_fields<::PROTOBUF_NAMESPACE_ID::UnknownFieldSet>(),
+        _internal_metadata_.mutable_unknown_fields<std::string>(),
         ptr, ctx);
     CHK_(ptr != nullptr);
   }  // while
@@ -24454,47 +22896,31 @@ uint8_t* OsmAndOwner::_InternalSerialize(
   cached_has_bits = _impl_._has_bits_[0];
   // required string name = 1;
   if (cached_has_bits & 0x00000001u) {
-    ::PROTOBUF_NAMESPACE_ID::internal::WireFormat::VerifyUTF8StringNamedField(
-      this->_internal_name().data(), static_cast<int>(this->_internal_name().length()),
-      ::PROTOBUF_NAMESPACE_ID::internal::WireFormat::SERIALIZE,
-      "OsmAnd.OBF.OsmAndOwner.name");
     target = stream->WriteStringMaybeAliased(
         1, this->_internal_name(), target);
   }
 
   // optional string resource = 2;
   if (cached_has_bits & 0x00000002u) {
-    ::PROTOBUF_NAMESPACE_ID::internal::WireFormat::VerifyUTF8StringNamedField(
-      this->_internal_resource().data(), static_cast<int>(this->_internal_resource().length()),
-      ::PROTOBUF_NAMESPACE_ID::internal::WireFormat::SERIALIZE,
-      "OsmAnd.OBF.OsmAndOwner.resource");
     target = stream->WriteStringMaybeAliased(
         2, this->_internal_resource(), target);
   }
 
   // optional string description = 3;
   if (cached_has_bits & 0x00000004u) {
-    ::PROTOBUF_NAMESPACE_ID::internal::WireFormat::VerifyUTF8StringNamedField(
-      this->_internal_description().data(), static_cast<int>(this->_internal_description().length()),
-      ::PROTOBUF_NAMESPACE_ID::internal::WireFormat::SERIALIZE,
-      "OsmAnd.OBF.OsmAndOwner.description");
     target = stream->WriteStringMaybeAliased(
         3, this->_internal_description(), target);
   }
 
   // optional string pluginid = 4;
   if (cached_has_bits & 0x00000008u) {
-    ::PROTOBUF_NAMESPACE_ID::internal::WireFormat::VerifyUTF8StringNamedField(
-      this->_internal_pluginid().data(), static_cast<int>(this->_internal_pluginid().length()),
-      ::PROTOBUF_NAMESPACE_ID::internal::WireFormat::SERIALIZE,
-      "OsmAnd.OBF.OsmAndOwner.pluginid");
     target = stream->WriteStringMaybeAliased(
         4, this->_internal_pluginid(), target);
   }
 
   if (PROTOBUF_PREDICT_FALSE(_internal_metadata_.have_unknown_fields())) {
-    target = ::_pbi::WireFormat::InternalSerializeUnknownFieldsToArray(
-        _internal_metadata_.unknown_fields<::PROTOBUF_NAMESPACE_ID::UnknownFieldSet>(::PROTOBUF_NAMESPACE_ID::UnknownFieldSet::default_instance), target, stream);
+    target = stream->WriteRaw(_internal_metadata_.unknown_fields<std::string>(::PROTOBUF_NAMESPACE_ID::internal::GetEmptyString).data(),
+        static_cast<int>(_internal_metadata_.unknown_fields<std::string>(::PROTOBUF_NAMESPACE_ID::internal::GetEmptyString).size()), target);
   }
   // @@protoc_insertion_point(serialize_to_array_end:OsmAnd.OBF.OsmAndOwner)
   return target;
@@ -24538,19 +22964,22 @@ size_t OsmAndOwner::ByteSizeLong() const {
     }
 
   }
-  return MaybeComputeUnknownFieldsSize(total_size, &_impl_._cached_size_);
+  if (PROTOBUF_PREDICT_FALSE(_internal_metadata_.have_unknown_fields())) {
+    total_size += _internal_metadata_.unknown_fields<std::string>(::PROTOBUF_NAMESPACE_ID::internal::GetEmptyString).size();
+  }
+  int cached_size = ::_pbi::ToCachedSize(total_size);
+  SetCachedSize(cached_size);
+  return total_size;
 }
 
-const ::PROTOBUF_NAMESPACE_ID::Message::ClassData OsmAndOwner::_class_data_ = {
-    ::PROTOBUF_NAMESPACE_ID::Message::CopyWithSourceCheck,
-    OsmAndOwner::MergeImpl
-};
-const ::PROTOBUF_NAMESPACE_ID::Message::ClassData*OsmAndOwner::GetClassData() const { return &_class_data_; }
+void OsmAndOwner::CheckTypeAndMergeFrom(
+    const ::PROTOBUF_NAMESPACE_ID::MessageLite& from) {
+  MergeFrom(*::_pbi::DownCast<const OsmAndOwner*>(
+      &from));
+}
 
-
-void OsmAndOwner::MergeImpl(::PROTOBUF_NAMESPACE_ID::Message& to_msg, const ::PROTOBUF_NAMESPACE_ID::Message& from_msg) {
-  auto* const _this = static_cast<OsmAndOwner*>(&to_msg);
-  auto& from = static_cast<const OsmAndOwner&>(from_msg);
+void OsmAndOwner::MergeFrom(const OsmAndOwner& from) {
+  OsmAndOwner* const _this = this;
   // @@protoc_insertion_point(class_specific_merge_from_start:OsmAnd.OBF.OsmAndOwner)
   GOOGLE_DCHECK_NE(&from, _this);
   uint32_t cached_has_bits = 0;
@@ -24571,7 +23000,7 @@ void OsmAndOwner::MergeImpl(::PROTOBUF_NAMESPACE_ID::Message& to_msg, const ::PR
       _this->_internal_set_pluginid(from._internal_pluginid());
     }
   }
-  _this->_internal_metadata_.MergeFrom<::PROTOBUF_NAMESPACE_ID::UnknownFieldSet>(from._internal_metadata_);
+  _this->_internal_metadata_.MergeFrom<std::string>(from._internal_metadata_);
 }
 
 void OsmAndOwner::CopyFrom(const OsmAndOwner& from) {
@@ -24610,11 +23039,10 @@ void OsmAndOwner::InternalSwap(OsmAndOwner* other) {
   );
 }
 
-::PROTOBUF_NAMESPACE_ID::Metadata OsmAndOwner::GetMetadata() const {
-  return ::_pbi::AssignDescriptors(
-      &descriptor_table_OBF_2eproto_getter, &descriptor_table_OBF_2eproto_once,
-      file_level_metadata_OBF_2eproto[56]);
+std::string OsmAndOwner::GetTypeName() const {
+  return "OsmAnd.OBF.OsmAndOwner";
 }
+
 
 // @@protoc_insertion_point(namespace_scope)
 }  // namespace OBF
